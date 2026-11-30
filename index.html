@@ -1,0 +1,2582 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玉見好日子：玉里地方創生模擬器</title>
+<style>/* Tailwind 樣式已內嵌（離線也能正常顯示）*/
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.visible{visibility:visible}.fixed{position:fixed}.mt-2{margin-top:.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.min-w-0{min-width:0}.grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.resize{resize:both}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.border{border-width:1px}.opacity-50{opacity:.5}.opacity-60{opacity:.6}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.grayscale{--tw-grayscale:grayscale(100%)}.filter,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F7F3E8;--green:#7D8C69;--gold:#E5A952;--brown:#6E473B;--red:#B85D43;}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;color:var(--brown);
+  font-family:"Noto Sans TC","PingFang TC","Heiti TC","Microsoft JhengHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+body{background:var(--paper) radial-gradient(rgba(110,71,59,.06) 1px,transparent 1.3px) 0 0/14px 14px}
+button{font-family:inherit;color:inherit;cursor:pointer}
+/* Tailwind 備援（CDN 失效時仍可用） */
+.opacity-50{opacity:.5}.opacity-60{opacity:.6}.grayscale{filter:grayscale(1)}.cursor-not-allowed{cursor:not-allowed!important}
+
+/* ===== 主畫面版面（刻意不使用 fixed / z-index，確保新手引導高亮可穿透遮罩） ===== */
+#app{height:100vh;height:100dvh;max-width:560px;margin:0 auto;display:flex;flex-direction:column}
+.hud{padding:10px 12px 8px;border-bottom:2.5px dashed rgba(110,71,59,.3)}
+.brand-logo{width:40px;height:40px;flex:none}
+.brand-logo svg,.brand-logo img{width:100%;height:100%}
+.time-pill{background:var(--brown);color:var(--paper);border-radius:999px;padding:4px 12px;font-weight:900;font-size:13px;white-space:nowrap;box-shadow:0 3px 0 rgba(110,71,59,.35)}
+.stat{background:#FBF8F0;border:2px solid var(--brown);border-radius:14px;padding:5px 8px 6px;box-shadow:0 2px 0 rgba(110,71,59,.25);min-width:0}
+.stat .lb{font-size:10.5px;font-weight:700;display:flex;align-items:center;gap:3px;white-space:nowrap}
+.stat .lb svg{width:15px;height:15px;flex:none}
+.stat .vv{font-size:17px;font-weight:900;line-height:1.15;display:inline-block}
+.bar{height:7px;border-radius:9px;background:#E9E1CC;overflow:hidden;border:1.5px solid rgba(110,71,59,.45);margin-top:2px}
+.bar>i{display:block;height:100%;border-radius:9px;transition:width .5s}
+.bump{animation:bump .5s}
+@keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.45)}100%{transform:scale(1)}}
+.low{color:var(--red)!important}
+
+#mapArea{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px}
+#mapWrap{position:relative}
+#mapWrap>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.layer{position:absolute;inset:0}
+
+#actRow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 12px 6px}
+#actInfo{font-size:11px;font-weight:700;line-height:1.35}
+#nextBtn{background:var(--green);color:var(--paper);border:2.5px solid var(--brown);border-radius:14px;padding:7px 12px;font-weight:900;font-size:13.5px;box-shadow:0 3px 0 var(--brown);display:flex;align-items:center;gap:4px;white-space:nowrap}
+#nextBtn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--brown)}
+#nextBtn.warn{background:var(--red)}
+#nextBtn svg{width:16px;height:16px}
+
+#bldBar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:4px 10px 12px}
+.bbtn{position:relative;background:#FBF8F0;border:2.5px solid var(--brown);border-radius:16px;padding:6px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 3px 0 var(--brown);transition:transform .1s}
+.bbtn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--brown)}
+.bbtn .ic{width:38px;height:38px}
+.bbtn .ic svg{width:100%;height:100%}
+.bbtn .nm{font-size:10px;letter-spacing:-.3px;font-weight:900;line-height:1.15;text-align:center;min-height:24px;display:flex;align-items:center}
+.bbtn .lv{font-size:10px;font-weight:900;color:var(--green)}
+.bbtn .cost{font-size:10px;font-weight:900;background:var(--gold);border:1.5px solid var(--brown);border-radius:9px;padding:0 5px;white-space:nowrap}
+.bbtn .cost.no{background:#EDE4D0;color:var(--red)}
+.bbtn .cost.max{background:var(--green);color:var(--paper)}
+
+/* ===== 地圖建築 ===== */
+.bmap{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
+.bmap .disc{width:44px;height:44px;border-radius:50%;background:#FFFDF6;border:2.5px solid var(--brown);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 rgba(110,71,59,.35)}
+.bmap .disc{position:relative}
+.bmap .disc svg{width:76%;height:76%;display:block}
+.bmap .lvb{position:absolute;right:-7px;top:-6px;background:var(--gold);border:2px solid var(--brown);border-radius:10px;font-size:9.5px;font-weight:900;padding:0 4px;line-height:14px}
+.bmap .plot{width:22px;height:22px;border-radius:50%;border:2px dashed rgba(110,71,59,.3)}
+.bmap.pop .disc{animation:popB .75s cubic-bezier(.3,1.6,.5,1)}
+@keyframes popB{0%{transform:scale(.3)}50%{transform:scale(1.4)}100%{transform:scale(1)}}
+
+/* ===== 互動氣泡（縮小約 35%）===== */
+.bubble{position:absolute;cursor:pointer}
+.bubble.gold{transform:translate(-50%,-50%)}
+.bubble.pin{transform:translate(-50%,calc(-100% - 7px))}
+.bob{animation:bob 2.4s ease-in-out infinite}
+.fresh .bob{animation:popIn .55s cubic-bezier(.3,1.6,.5,1),bob 2.4s .55s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes popIn{0%{transform:scale(0)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+.shape{display:flex;align-items:center;justify-content:center;border:2.5px solid #F7F3E8;box-shadow:0 3px 0 rgba(110,71,59,.4)}
+.shape svg{display:block}
+.gold .shape{width:30px;height:30px;border-radius:50%;background:#E5A952}
+.gold .shape svg{width:22px;height:22px}
+.pin .shape{width:32px;height:32px;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.pin .shape svg{width:20px;height:20px;transform:rotate(45deg)}
+.dev .shape{background:#6E473B}
+.crisis .shape{background:#B85D43}
+.persist .shape{animation:pulseRed 1.3s ease-in-out infinite}
+@keyframes pulseRed{0%,100%{box-shadow:0 3px 0 rgba(110,71,59,.4),0 0 0 0 rgba(184,93,67,.6)}50%{box-shadow:0 3px 0 rgba(110,71,59,.4),0 0 0 8px rgba(184,93,67,0)}}
+.btag{position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%);white-space:nowrap;font-size:9px;font-weight:900;color:#fff;background:var(--red);padding:0 5px;border-radius:8px;border:1.5px solid #F7F3E8;line-height:15px;pointer-events:none}
+.btag.soft{background:var(--brown)}
+
+/* ===== 第 0 回合 新手引導 ===== */
+#tutMask{position:fixed;inset:0;z-index:40;background:rgba(45,35,28,0.72);display:none}
+body.tut-lock #app,body.tut-lock #app *{pointer-events:none}
+body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-events:auto}
+.tutorial-highlight{position:relative;z-index:50;box-shadow:0 0 0 6px #E5A952,0 0 25px rgba(229,169,82,0.8);filter:none!important;opacity:1!important}
+.bubble.tutorial-highlight{position:absolute;box-shadow:none}
+.bubble.tutorial-highlight .shape{box-shadow:0 0 0 6px #E5A952,0 0 25px rgba(229,169,82,0.8)}
+#tutRing{position:fixed;z-index:55;border:2px dashed #E5A952;pointer-events:none;display:none;border-radius:18px;
+  box-shadow:0 0 14px rgba(229,169,82,.6),inset 0 0 10px rgba(229,169,82,.35);animation:ringGlow 1.3s ease-in-out infinite}
+@keyframes ringGlow{0%,100%{opacity:1}50%{opacity:.45}}
+#tutBox{position:fixed;left:50%;transform:translateX(-50%);width:min(92vw,460px);z-index:60;pointer-events:auto;
+  background:rgba(247,243,232,0.92);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  color:#6E473B;font-weight:700;border:3px solid #6E473B;border-radius:22px;padding:14px 18px 10px;cursor:pointer;display:none;
+  box-shadow:0 6px 0 rgba(45,35,28,.35)}
+#tutBox p{margin:0 0 8px;line-height:1.6;font-size:14.5px}
+#tutBox b{color:#B85D43}
+#tutBox .hint{text-align:center;font-size:12px;opacity:.75;margin-top:2px;animation:ringGlow 1.4s infinite}
+#tutBox .stepn{font-size:11px;font-weight:900;color:var(--green);margin-bottom:4px;letter-spacing:.1em}
+
+/* ===== 事件視窗 ===== */
+#modal{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;background:rgba(45,35,28,.55);padding:14px}
+#modal.show{display:flex}
+.mcard{width:min(94vw,460px);max-height:88vh;overflow:auto;background:var(--paper);border:3px solid var(--brown);border-radius:24px;box-shadow:0 8px 0 rgba(110,71,59,.35);animation:mIn .35s cubic-bezier(.3,1.4,.5,1)}
+.mcard.red{border-color:var(--red);box-shadow:0 8px 0 rgba(184,93,67,.45)}
+@keyframes mIn{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+.mhead{display:flex;gap:10px;align-items:center;padding:14px 16px 8px}
+.mbadge{width:44px;height:44px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;border:2.5px solid var(--paper);box-shadow:0 0 0 2.5px var(--brown)}
+.mbadge svg{width:26px;height:26px}
+.mtag{display:inline-block;font-size:11px;font-weight:900;padding:1px 8px;border-radius:999px;background:var(--green);color:var(--paper)}
+.mtitle{font-size:17px;font-weight:900;line-height:1.3;margin-top:3px}
+.mdesc{padding:0 16px;font-size:13.5px;line-height:1.65;font-weight:500}
+.mwarn{margin:8px 16px 0;padding:7px 10px;border-radius:12px;background:rgba(184,93,67,.12);color:var(--red);font-size:12.5px;font-weight:700;line-height:1.5}
+.opts{padding:4px 16px 8px}
+.opt{width:100%;text-align:left;background:#FFFDF6;border:2.5px solid var(--brown);border-radius:16px;padding:10px 12px;margin-top:10px;box-shadow:0 3px 0 var(--brown);display:block}
+.opt:not(:disabled):active{transform:translateY(2px);box-shadow:0 1px 0 var(--brown)}
+.opt .ot{font-size:14px;font-weight:900;line-height:1.45}
+.chip{display:inline-block;font-size:11.5px;font-weight:900;padding:1px 8px;border-radius:999px;margin:5px 4px 0 0;border:1.5px solid var(--brown);background:var(--paper)}
+.chip.cost{background:var(--gold)}
+.chip.neg{color:var(--red);border-color:var(--red)}
+.chip.pos{color:#56683F;border-color:#7D8C69}
+.chip.bld{background:var(--green);color:var(--paper)}
+.nomoney{font-size:11px;font-weight:900;color:var(--red);margin-top:4px}
+.mfoot{text-align:center;padding:4px 0 14px}
+.mfoot button{background:none;border:none;font-size:12.5px;font-weight:700;text-decoration:underline;opacity:.75}
+
+/* ===== 特效 ===== */
+#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
+.coin-dot{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:#E5A952;border:1.5px solid #6E473B}
+.spark{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#E5A952;animation:spark .6s ease-out forwards}
+@keyframes spark{from{transform:translate(0,0) scale(1);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.ripple{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;border:3px solid #E5A952;animation:ripple 1s ease-out forwards}
+.ripple.r2{animation-delay:.18s;opacity:0}
+@keyframes ripple{0%{transform:scale(1);opacity:1}100%{transform:scale(6);opacity:0}}
+.floatTxt{position:absolute;transform:translate(-50%,-50%);font-weight:900;font-size:16px;white-space:nowrap;animation:floatUp 1.4s ease-out forwards;
+  text-shadow:0 2px 0 #F7F3E8,0 -2px 0 #F7F3E8,2px 0 0 #F7F3E8,-2px 0 0 #F7F3E8}
+@keyframes floatUp{0%{opacity:0;transform:translate(-50%,-30%) scale(.6)}15%{opacity:1;transform:translate(-50%,-60%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-230%) scale(1)}}
+#app.shake{animation:shake .7s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shake{10%,90%{transform:translateX(-5px)}20%,80%{transform:translateX(9px)}30%,50%,70%{transform:translateX(-16px)}40%,60%{transform:translateX(16px)}}
+#redFlash{position:fixed;inset:0;pointer-events:none;z-index:75;opacity:0;box-shadow:inset 0 0 70px 26px rgba(184,93,67,.9)}
+#redFlash.on{animation:redBlink 1.5s ease-out}
+@keyframes redBlink{0%{opacity:0}12%{opacity:1}30%{opacity:.25}48%{opacity:1}66%{opacity:.3}84%{opacity:.8}100%{opacity:0}}
+
+/* ===== 月份過場 ===== */
+#trans{position:fixed;inset:0;z-index:85;display:none;align-items:center;justify-content:center;flex-direction:column;
+  background:linear-gradient(180deg,#F7F3E8 0%,#F0F0E2 55%,#D7DEC6 100%);overflow:hidden}
+#trans.show{display:flex;animation:transFade 2.6s ease forwards}
+@keyframes transFade{0%{opacity:0}14%{opacity:1}84%{opacity:1}100%{opacity:0}}
+#trans .mm{display:flex;align-items:center;gap:14px;font-size:38px;font-weight:900}
+#trans .mm svg{width:34px;height:34px}
+#trans .mm .to{color:var(--green)}
+#trans .sum{width:min(86vw,440px);text-align:center;font-size:15px;font-weight:700;line-height:1.7;margin-top:14px;animation:sumIn .6s .25s both}
+#trans ul{list-style:none;padding:0;margin:10px 0 0;width:min(86vw,440px);font-size:12.5px;line-height:1.7;text-align:center;opacity:.85;animation:sumIn .6s .45s both}
+@keyframes sumIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#trans .hills{position:absolute;left:0;right:0;bottom:0;height:24vh}
+
+/* ===== 開場 / 結局 ===== */
+.screen{position:fixed;inset:0;background:var(--paper) radial-gradient(rgba(110,71,59,.06) 1px,transparent 1.3px) 0 0/14px 14px;display:none}
+#startScreen{z-index:95;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+.bigbtn{background:var(--gold);border:3px solid var(--brown);border-radius:18px;padding:12px 34px;font-size:18px;font-weight:900;box-shadow:0 5px 0 var(--brown)}
+.bigbtn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--brown)}
+#endScreen{z-index:90;overflow:hidden}
+.roll{position:absolute;left:50%;width:min(88vw,480px);transform:translate(-50%,100vh);text-align:center;padding-bottom:40px}
+.roll.go{animation:roll 10s linear forwards}
+@keyframes roll{from{transform:translate(-50%,100vh)}to{transform:translate(-50%,-100%)}}
+.roll h2{font-size:24px;font-weight:900;margin:12px 0 4px}
+.roll .mline{font-size:14px;line-height:1.7;margin:10px 0;font-weight:500}
+.roll .mline b{display:block;color:var(--green);font-weight:900}
+#skipBtn{position:absolute;right:14px;bottom:14px;background:rgba(247,243,232,.85);border:1.5px solid rgba(110,71,59,.5);border-radius:12px;font-size:12px;font-weight:700;padding:5px 10px;opacity:.8;z-index:2}
+#postView{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:14px;overflow:auto}
+#pc{width:min(94vw,760px);height:auto;max-width:94vw;border-radius:12px;box-shadow:0 8px 0 rgba(110,71,59,.3),0 0 0 3px var(--brown)}
+.tip{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 8px;font-size:14px;max-width:92vw;font-weight:900;color:var(--brown);text-align:center}
+.tip svg{width:26px;height:26px;flex:none}
+#toast{position:fixed;left:50%;top:18%;transform:translateX(-50%);z-index:96;background:var(--brown);color:var(--paper);font-weight:900;font-size:13.5px;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .25s;pointer-events:none;white-space:nowrap}
+#toast.on{opacity:1}
+
+/* ===== v2：季節、動畫、人物、成就 ===== */
+#mapWrap{--pa:#EFE2BB;--pb:#E2E6D0;--mt:#7D8C69;--mt2:#8E9B78;--leaf:#E5A952}
+#mapWrap[data-season=spring]{--pa:#D9E3BE;--pb:#C8D6A6;--leaf:#A6B092}
+#mapWrap[data-season=summer]{--pa:#E9CF86;--pb:#DCE2B6}
+#mapWrap[data-season=autumn]{--pa:#EFE0B4;--pb:#E3D3A4}
+#mapWrap[data-season=winter]{--pa:#E9E5D8;--pb:#DEDDCD;--mt:#87917A;--mt2:#949C86}
+.pd{transition:fill 1.2s}.pa{fill:var(--pa)}.pb{fill:var(--pb)}
+.mtW{fill:var(--mt);transition:fill 1.2s}.mtE{fill:var(--mt2);transition:fill 1.2s}
+#daylily{opacity:0;transition:opacity 1.2s}
+#mapWrap[data-m="8"] #daylily,#mapWrap[data-m="9"] #daylily{opacity:1}
+.flow{animation:flow 2.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-26}}
+#seasonFx{pointer-events:none;border-radius:24px;overflow:hidden}
+#seasonFx>*{display:none}
+#seasonFx .mist{position:absolute;left:-40%;width:180%;height:26%;background:radial-gradient(ellipse at center,rgba(255,255,255,.8),rgba(255,255,255,0) 68%);animation:mist 16s ease-in-out infinite alternate}
+#seasonFx .m1{top:16%}#seasonFx .m2{top:58%;animation-duration:21s;animation-direction:alternate-reverse}
+@keyframes mist{from{transform:translateX(-12%)}to{transform:translateX(12%)}}
+#seasonFx .glare{position:absolute;right:-25%;top:-25%;width:90%;height:60%;background:radial-gradient(circle,rgba(229,169,82,.4),rgba(229,169,82,0) 65%);animation:glare 3.5s ease-in-out infinite alternate}
+@keyframes glare{from{opacity:.5}to{opacity:1}}
+#seasonFx .leaves{position:absolute;inset:0}
+#seasonFx .leaves i{position:absolute;top:-6%;width:9px;height:6px;border-radius:0 80% 0 80%;background:var(--leaf);border:1px solid rgba(110,71,59,.5);animation:fall linear infinite}
+@keyframes fall{from{top:-6%;transform:translateX(0) rotate(0)}50%{transform:translateX(16px) rotate(180deg)}to{top:106%;transform:translateX(-4px) rotate(360deg)}}
+#mapWrap[data-season=winter] #seasonFx .mist{display:block}
+#mapWrap[data-season=summer] #seasonFx .glare{display:block}
+#mapWrap[data-season=autumn] #seasonFx .leaves,#mapWrap[data-season=spring] #seasonFx .leaves{display:block}
+#cloudLayer{pointer-events:none;overflow:hidden;border-radius:24px}
+.cloud{position:absolute;left:-90px;width:66px;opacity:.78;animation:cloud linear infinite}
+.cloud svg{width:100%;display:block}
+@keyframes cloud{from{left:-90px}to{left:105%}}
+#dzLayer{pointer-events:none}
+.dz{position:absolute;transform:translate(-50%,-50%)}
+@keyframes dzPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.12)}}
+@keyframes spinC{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dz-cold{width:112px;height:112px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(222,228,218,.75) 45%,rgba(222,228,218,0) 72%);animation:dzPulse 3s ease-in-out infinite}
+.dz-cold span{position:absolute;width:16px;height:16px;margin:-8px;animation:spin 6s linear infinite}
+.dz-cold span svg{width:100%;height:100%;display:block}
+.dz-heat{width:112px;height:112px;border-radius:50%;background:radial-gradient(circle,rgba(229,169,82,.6),rgba(229,169,82,0) 70%);animation:dzPulse 1.6s ease-in-out infinite}
+.dz-heat svg{position:absolute;left:25%;top:22%;width:50%;height:50%}
+.dz-quake{width:100px;height:72px}
+.dz-quake svg{width:100%;height:100%;display:block}
+.dz-single{width:64px;height:64px;border-radius:50%;border:2.5px dashed rgba(184,93,67,.65);animation:spinC 10s linear infinite}
+.bmap .disc.lv4{border-color:#E5A952;border-width:3px;box-shadow:0 3px 0 rgba(110,71,59,.35),0 0 0 3px rgba(229,169,82,.35),0 0 14px rgba(229,169,82,.65)}
+.bmap .fence{position:absolute;left:50%;top:calc(100% - 9px);transform:translateX(-50%);width:68px;height:14px}
+.bmap .fence svg{width:100%;height:100%;display:block}
+.bmap .smoke{position:absolute;right:0;top:-12px;width:16px;height:20px}
+.bmap .smoke i{position:absolute;left:4px;bottom:0;width:7px;height:7px;border-radius:50%;background:#FFFDF6;border:1.5px solid rgba(110,71,59,.5);animation:smoke 2.4s ease-out infinite;opacity:0}
+.bmap .smoke i:nth-child(2){animation-delay:.8s}.bmap .smoke i:nth-child(3){animation-delay:1.6s}
+@keyframes smoke{0%{transform:translate(0,0) scale(.5);opacity:0}20%{opacity:.9}100%{transform:translate(8px,-22px) scale(1.5);opacity:0}}
+.bmap .walker{position:absolute;left:50%;top:calc(100% + 1px);width:12px;height:16px;margin-left:-6px;animation:walk 5s ease-in-out infinite}
+.bmap .walker svg{width:100%;height:100%;display:block}
+@keyframes walk{0%,100%{transform:translateX(-24px)}50%{transform:translateX(24px)}}
+.bmap .synb{position:absolute;left:-12px;top:-7px;background:#7D8C69;color:#F7F3E8;border:2px solid #6E473B;border-radius:10px;font-size:9px;font-weight:900;padding:0 4px;line-height:14px}
+.gift .shape{background:#7D8C69}
+#forecast{position:absolute;left:8px;top:8px;max-width:44%;background:rgba(255,253,246,.93);border:2px solid #6E473B;border-radius:12px;padding:3px 8px;font-size:10px;font-weight:700;line-height:1.4;pointer-events:none;display:none;box-shadow:0 2px 0 rgba(110,71,59,.3)}
+#forecast b{color:#B85D43;font-weight:900}
+.hbtn{width:32px;height:32px;border-radius:50%;background:#FFFDF6;border:2px solid #6E473B;align-items:center;justify-content:center;box-shadow:0 2px 0 rgba(110,71,59,.35);flex:none;padding:0}
+.hbtn svg{width:19px;height:19px}
+.mbadge.face svg{width:44px;height:44px}
+.chip.npc{background:#F3E3C0;border-color:#E5A952}
+.ptabs{display:flex;gap:6px;padding:12px 14px 6px;align-items:center}
+.ptabs .t{flex:1;border:2px solid #6E473B;border-radius:12px;padding:5px 0;font-weight:900;font-size:12.5px;background:#FFFDF6;white-space:nowrap}
+.ptabs .t.on{background:#6E473B;color:#F7F3E8}
+.pclose{border:none;background:none;font-weight:900;font-size:12.5px;text-decoration:underline;padding:0 4px}
+.pbody{padding:2px 14px 16px}
+.prow{display:flex;gap:10px;padding:10px 0;border-bottom:2px dashed rgba(110,71,59,.2);align-items:center}
+.pface{width:54px;height:54px;flex:none}.pface svg{width:100%;height:100%}
+.pinfo{flex:1;min-width:0}
+.pn{font-weight:900;font-size:15px}.pn span{font-size:11px;font-weight:700;color:#7D8C69;margin-left:6px}
+.pp{font-size:11.5px;font-weight:700;margin-top:3px;opacity:.75;line-height:1.45}.pp.on{opacity:1;color:#56683F}
+.syn-ic{display:flex;align-items:center;gap:1px;flex:none;font-weight:900}.syn-ic svg{width:30px;height:30px}
+.achg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.achc{border:2px solid #6E473B;border-radius:14px;padding:7px;background:#FFFDF6;display:flex;gap:7px;align-items:center}
+.achc.lock{opacity:.45;filter:grayscale(1)}
+.achc svg{width:28px;height:28px;flex:none}
+.achc b{font-size:12.5px;display:block}.achc span{font-size:10.5px;font-weight:700;line-height:1.35;display:block}
+.ends{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.ends div{font-size:11px;font-weight:900;border:1.5px dashed rgba(110,71,59,.5);border-radius:10px;padding:5px 6px;text-align:center}
+.ends div.got{border-style:solid;background:#F3E3C0}
+.sec{font-size:13px;font-weight:900;margin:12px 0 2px;color:#7D8C69}
+#achPop{position:fixed;left:50%;top:10px;transform:translate(-50%,-220%);z-index:97;background:#FFFDF6;border:2.5px solid #6E473B;border-radius:16px;padding:8px 14px;display:flex;gap:10px;align-items:center;box-shadow:0 4px 0 rgba(110,71,59,.35);transition:transform .45s cubic-bezier(.3,1.4,.5,1);pointer-events:none;min-width:220px}
+#achPop.on{transform:translate(-50%,0)}
+#achPop svg{width:36px;height:36px;flex:none}
+.diff{display:flex;gap:8px;margin:0 0 6px}
+.diff button{border:2.5px solid #6E473B;border-radius:14px;padding:6px 14px;background:#FFFDF6;font-weight:900;font-size:14px;box-shadow:0 3px 0 #6E473B}
+.diff button.on{background:#7D8C69;color:#F7F3E8}
+.rep{width:min(80vw,360px);margin-top:14px;animation:sumIn .6s .35s both}
+.rrow{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:900;margin-top:6px}
+.rrow .rl{width:30px}.rrow .rv{width:58px;text-align:right}
+.rbar{flex:1;height:11px;border-radius:6px;background:#E9E1CC;border:1.5px solid rgba(110,71,59,.4);overflow:hidden}
+.rbar i{display:block;height:100%;width:0;border-radius:6px;animation:grow .9s .5s forwards}
+@keyframes grow{to{width:var(--w)}}
+.rchips{text-align:center;margin-top:6px}
+
+/* ===== v2.1：壓縮上下介面，讓地圖更大 ===== */
+.hud{padding:6px 10px 6px}
+.brand-logo{width:32px;height:32px}
+.hud .gap-2.mt-2{margin-top:6px;gap:6px}
+.time-pill{font-size:12px;padding:3px 10px}
+.hbtn{width:28px;height:28px}.hbtn svg{width:16px;height:16px}
+.stat{padding:3px 7px 4px;border-radius:12px}
+.stat .lb{font-size:10px}
+.stat .vv{font-size:15px;line-height:1.1}
+.bar{height:6px;margin-top:1px}
+#mapArea{padding:2px 4px}
+#actRow{padding:0 10px 4px}
+#actInfo{font-size:10.5px}
+#nextBtn{padding:5px 10px;font-size:13px}
+#bldBar{gap:5px;padding:2px 8px 8px}
+.bbtn{padding:4px 1px 4px;border-radius:14px;gap:1px}
+.bbtn .ic{width:30px;height:30px}
+.bbtn .nm{font-size:9.5px;min-height:0;white-space:nowrap;letter-spacing:-.4px}
+.bbtn .lv{font-size:9px;line-height:1.1}
+.bbtn .cost{font-size:9.5px;line-height:1.35}
+@media (max-width:400px){.brand-sub{display:none}}
+
+/* ===== v2.2：建築可解鎖／可升級提示與確認視窗 ===== */
+.bbtn .bwrap{display:flex;flex-direction:column;align-items:center;gap:1px;width:100%}
+.bbtn .ubadge{display:none;position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#B85D43;color:#fff;font-size:9.5px;font-weight:900;padding:0 7px;border-radius:9px;border:1.5px solid #F7F3E8;white-space:nowrap;line-height:16px;z-index:1;animation:badgeBob 1.1s ease-in-out infinite}
+@keyframes badgeBob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-3px)}}
+.bbtn.canbuild{border-color:#E5A952;border-style:dashed}
+.bbtn.canbuild .bwrap{opacity:.85}
+.bbtn.canup{animation:upGlow 1.1s ease-in-out infinite}
+.bbtn.canup .ic{animation:icPulse 1.1s ease-in-out infinite}
+@keyframes upGlow{0%,100%{box-shadow:0 3px 0 #6E473B,0 0 0 0 rgba(229,169,82,0)}50%{box-shadow:0 3px 0 #6E473B,0 0 0 4px rgba(229,169,82,.95),0 0 16px rgba(229,169,82,.85)}}
+@keyframes icPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.brows{margin-top:10px;border:2px dashed rgba(110,71,59,.3);border-radius:12px;padding:2px 10px}
+.brow{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;font-size:12.5px;padding:5px 0;border-bottom:1px dashed rgba(110,71,59,.2)}
+.brow:last-child{border-bottom:none}
+.brow>span:first-child{font-weight:900;white-space:nowrap}
+.brow>span:last-child{text-align:right;font-weight:700}
+.brow b{color:#56683F;font-size:14px}
+.bnew{margin-top:8px;padding:6px 10px;border-radius:10px;background:rgba(125,140,105,.16);color:#56683F;font-weight:900;font-size:12.5px;line-height:1.5}
+
+/* ===== v2.3：互動小遊戲 ===== */
+.mini .shape{background:#F7F3E8;border-color:#E5A952}
+#mini{z-index:98;flex-direction:column;touch-action:none;display:none}
+.mhead2{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 6px;gap:10px}
+#mTitle{font-size:17px;font-weight:900}
+#mScore{font-size:14px;font-weight:900;color:#B85D43;white-space:nowrap}
+#mTime{height:10px;margin:0 16px 8px;border-radius:6px;background:#E9E1CC;border:2px solid #6E473B;overflow:hidden;flex:none}
+#mTime i{display:block;height:100%;background:#7D8C69;width:100%}
+#mStage{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 14px 16px;position:relative}
+.mintro{text-align:center;max-width:380px;display:flex;flex-direction:column;align-items:center}
+.mintro h3{font-size:22px;font-weight:900;margin:8px 0 6px}
+.mintro p{font-size:14px;line-height:1.7;font-weight:500;margin:0 0 10px}
+.mbig{width:104px;height:104px}.mbig svg{width:100%;height:100%}
+.mrw{font-size:12.5px;font-weight:900;background:#F3E3C0;border:2px solid #E5A952;border-radius:12px;padding:6px 10px;margin-bottom:10px;line-height:1.55}
+.mbest{font-size:12px;font-weight:700;margin-bottom:14px;opacity:.8}
+.mskip{margin-top:12px;background:none;border:none;font-weight:900;text-decoration:underline;font-size:13px}
+.mcount{font-size:96px;font-weight:900;color:#E5A952;text-shadow:0 5px 0 #6E473B;animation:popIn .5s}
+.mgrid{display:grid;gap:8px;width:min(100%,400px)}
+.mgrid.g4{grid-template-columns:repeat(4,1fr)}.mgrid.g3{grid-template-columns:repeat(3,1fr)}
+.plot{aspect-ratio:1;border:2.5px solid #6E473B;border-radius:16px;background:#DCE2B6;padding:4px;position:relative;box-shadow:0 3px 0 rgba(110,71,59,.35);display:flex;align-items:center;justify-content:center;touch-action:manipulation}
+.plot svg{width:100%;height:100%;pointer-events:none;display:block}
+.p-ripe{background:#EFD99A;animation:ripeGlow .7s ease-in-out infinite alternate}
+.p-bird{background:#EFD99A}
+.p-cut,.p-eaten{background:#E6DCC4}
+.plot .bird{position:absolute;inset:0;pointer-events:none;animation:birdHop .35s ease-in-out infinite alternate}
+@keyframes ripeGlow{to{box-shadow:0 3px 0 rgba(110,71,59,.35),0 0 0 4px rgba(229,169,82,.75)}}
+@keyframes birdHop{to{transform:translateY(-5px)}}
+.lp-idle,.lp-bud,.lp-wither{background:#D9E3BE}
+.lp-gold{background:#F3E3C0;animation:ripeGlow .45s ease-in-out infinite alternate}
+.lp-bloom{background:#F1DCC9}
+.mhint{margin-top:12px;font-size:12.5px;font-weight:900;opacity:.75;text-align:center}
+.mchips{margin:2px 0 14px}
+.mstars{display:flex;gap:6px}.mstars svg{width:48px;height:48px}
+.mstars svg:nth-child(2){transform:translateY(-8px)}
+.rideWrap{position:relative;width:min(100%,420px);flex:1;min-height:0;border:3px solid #6E473B;border-radius:20px;overflow:hidden}
+.rideWrap.rshake{animation:shake .45s}
+#rideCv{width:100%;height:100%;display:block;touch-action:none}
+.rideHud{position:absolute;left:8px;top:8px;display:flex;align-items:center;gap:3px;background:rgba(255,253,246,.9);border:2px solid #6E473B;border-radius:12px;padding:3px 8px;font-size:12px;font-weight:900}
+.rideHud svg{width:18px;height:18px}
+.rideHud span{margin-left:6px}
+.rideSay{position:absolute;bottom:118px;transform:translateX(-50%);background:#FFFDF6;border:2px solid #6E473B;border-radius:12px;padding:2px 8px;font-size:12px;font-weight:900;white-space:nowrap;pointer-events:none}
+.rideSay::after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-6px;border:6px solid transparent;border-top-color:#6E473B;border-bottom:0}
+.rbtn{position:absolute;bottom:10px;width:58px;height:58px;border-radius:50%;background:rgba(255,253,246,.88);border:2.5px solid #6E473B;display:flex;align-items:center;justify-content:center;color:#6E473B;box-shadow:0 3px 0 #6E473B;touch-action:manipulation}
+.rbtn svg{width:26px;height:26px}
+.rbtn.l{left:10px}.rbtn.l svg{transform:scaleX(-1)}.rbtn.r{right:10px}
+.mplay{margin-top:6px;background:#E5A952;border:2px solid #6E473B;border-radius:10px;padding:2px 14px;font-weight:900;font-size:12.5px;box-shadow:0 2px 0 #6E473B}
+.pp svg{width:13px;height:13px;display:inline-block;vertical-align:-2px}
+#achPop{z-index:99}
+
+/* ===== v2.4：破產提示、可愛稻田、手機貼合 ===== */
+.after{font-size:11.5px;font-weight:700;color:#7D8C69;margin-top:5px}
+.bust{margin-top:6px;font-size:12px;font-weight:900;color:#fff;background:#B85D43;border-radius:10px;padding:4px 8px;line-height:1.45}
+.bust.soft{background:rgba(184,93,67,.12);color:#B85D43}
+.opt.risky{border-color:#B85D43;box-shadow:0 3px 0 #B85D43}
+.plot.p-grow,.plot.p-eaten{background:radial-gradient(ellipse at 50% 92%,#BCD3C0 0 28%,transparent 30%),linear-gradient(#E4EDD2,#D6E4C6)}
+.plot.p-ripe{background:radial-gradient(circle at 50% 40%,#FFF3D2,#F3D891 75%);animation:ripeGlow .7s ease-in-out infinite alternate,wiggle 1.2s ease-in-out infinite}
+.plot.p-bird{background:radial-gradient(circle at 50% 40%,#FFF3D2,#F3D891 75%);animation:shakeS .3s linear infinite}
+.plot.p-cut{background:linear-gradient(#FBF2DC,#F1E3BE);animation:popIn .35s}
+.plot{border-radius:20px}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-2.5deg)}75%{transform:rotate(2.5deg)}}
+@keyframes shakeS{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}75%{transform:translateX(2px)}}
+.screen#startScreen{overflow-y:auto;justify-content:safe center}
+#startScreen h1{margin-top:8px!important}
+@media (max-height:640px){#startScreen [data-logo-slot]{width:84px!important;height:84px!important}#startScreen p{margin:10px 0 14px!important;font-size:13px!important}}
+.mgrid.g4{width:min(100%,400px,calc(100dvh - 190px))}
+.mgrid.g3{width:min(100%,400px,calc((100dvh - 200px) * .75))}
+.mintro{max-height:100%;overflow-y:auto;padding-bottom:6px}
+#mStage{overflow:hidden}
+.bbtn .nm{font-size:min(9.5px,2.6vw)}
+.bbtn .cost{font-size:min(9.5px,2.6vw);padding:0 3px}
+#actInfo{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mcard{max-height:calc(100dvh - 28px)}
+#tutBox{max-height:46dvh;overflow-y:auto}
+@media (max-width:360px){
+  .time-pill{font-size:11px;padding:3px 8px}
+  .hud .flex.items-center.gap-2>div:last-child>div:first-child{font-size:15px!important}
+  .stat .lb{font-size:9px}.stat .lb svg{width:12px;height:12px}
+  .stat .vv{font-size:14px}
+  #nextBtn{font-size:12px;padding:5px 8px}
+}
+
+.tip{text-wrap:balance}
+.mcard.single .opts{position:sticky;bottom:0;background:linear-gradient(rgba(247,243,232,0),#F7F3E8 14px);padding-top:6px;margin-top:-4px}
+@media (max-height:700px){.brow{font-size:11.5px;padding:3px 0}.brow b{font-size:13px}.mdesc{font-size:12.5px;line-height:1.55}.mhead{padding:10px 14px 6px}.bnew{font-size:11.5px;padding:4px 8px}}
+#postView{justify-content:safe center}
+@media (max-width:360px){.brand-title{font-size:14px!important}.brand-logo{width:28px;height:28px}}
+
+/* ===== v2.5：預報移出地圖、強烈破產警告 ===== */
+#forecast{position:static;flex:none;margin:5px 10px 0;max-width:none;border-radius:10px;padding:2px 9px;font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:none;background:#FFFDF6}
+.opt{position:relative}
+.opt.risky{border-color:#B85D43;border-width:3px;box-shadow:0 3px 0 #B85D43;background:#FFF4EE}
+.bustTag{position:absolute;top:-11px;right:12px;background:#B85D43;color:#fff;font-size:11px;font-weight:900;padding:1px 9px;border-radius:9px;border:2px solid #F7F3E8;line-height:16px;animation:tagBob 1s ease-in-out infinite}
+@keyframes tagBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.bustBanner{display:flex;align-items:center;gap:8px;margin-top:8px;background:#B85D43;color:#fff;border-radius:12px;padding:6px 10px;font-size:12.5px;font-weight:900;line-height:1.45;animation:bannerPulse 1.2s ease-in-out infinite}
+.bustBanner svg{width:18px;height:18px;flex:none}
+.bustBanner b{color:#FFE7B8}
+@keyframes bannerPulse{50%{box-shadow:0 0 0 4px rgba(184,93,67,.3)}}
+#bustDlg{position:fixed;inset:0;z-index:92;display:none;align-items:center;justify-content:center;background:rgba(70,25,15,.68);padding:16px}
+#bustDlg.show{display:flex}
+.bcard{width:min(92vw,380px);max-height:calc(100dvh - 60px);overflow-y:auto;background:#FFF8F2;border:4px solid #B85D43;border-radius:24px;padding:18px 18px 14px;text-align:center;box-shadow:0 8px 0 rgba(184,93,67,.55),0 0 46px rgba(184,93,67,.7);animation:bustIn .45s cubic-bezier(.3,1.5,.5,1),bustShake .5s .45s}
+@keyframes bustIn{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes bustShake{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+.bicon{width:62px;height:62px;border-radius:50%;background:#B85D43;margin:0 auto 6px;border:4px solid #FFF8F2;display:flex;align-items:center;justify-content:center;animation:pulseRed 1s infinite}
+.bicon svg{width:36px;height:36px}
+.bcard h3{font-size:22px;font-weight:900;color:#B85D43;margin:4px 0 6px}
+.bcard p{font-size:13.5px;line-height:1.65;font-weight:700;margin:0 0 10px}
+.bcard p b{color:#B85D43;font-size:15px}
+.bcalc{background:#F7F3E8;border:2px dashed rgba(184,93,67,.55);border-radius:14px;padding:6px 12px;margin-bottom:8px;text-align:left}
+.bcalc div{display:flex;justify-content:space-between;font-size:13px;font-weight:700;padding:3px 0}
+.bcalc .tot{border-top:2px solid rgba(110,71,59,.3);margin-top:4px;padding-top:6px;font-size:16px;font-weight:900}
+.bcalc .neg{color:#B85D43}
+.btip{font-size:12px;font-weight:700;color:#7D8C69;margin-bottom:12px}
+.bustYes{display:block;margin:12px auto 0;background:none;border:2px solid #B85D43;color:#B85D43;border-radius:12px;padding:6px 14px;font-weight:900;font-size:13px}
+
+/* ===== v2.6：保存明信片 ===== */
+#pcImg{display:none;height:auto;max-width:94vw;border-radius:12px;box-shadow:0 8px 0 rgba(110,71,59,.3),0 0 0 3px #6E473B;-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto;cursor:zoom-in}
+.savebtn{background:#E5A952;border:2.5px solid #6E473B;border-radius:16px;padding:8px 14px;box-shadow:0 3px 0 #6E473B}
+.savebtn:active{transform:translateY(2px);box-shadow:0 1px 0 #6E473B}
+#saveView{position:fixed;inset:0;z-index:93;display:none;align-items:center;justify-content:center;background:rgba(45,35,28,.75);padding:14px}
+#saveView.show{display:flex}
+.svcard{width:min(94vw,520px);max-height:calc(100dvh - 28px);overflow-y:auto;background:#F7F3E8;border:3px solid #6E473B;border-radius:22px;padding:14px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.svtitle{font-size:18px;font-weight:900}
+#svImg{width:100%;max-height:55dvh;object-fit:contain;border-radius:10px;border:2px solid #6E473B;-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto}
+.svhow{font-size:13px;font-weight:700;line-height:1.7;background:#FFFDF6;border:2px dashed rgba(110,71,59,.35);border-radius:12px;padding:8px 10px;text-align:left}
+.svhow b{color:#B85D43}
+.svbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.svbtns .bigbtn{font-size:15px;padding:8px 18px}
+</style>
+</head>
+<body>
+
+<!-- ================= 遊戲主畫面 ================= -->
+<div id="app">
+  <header class="hud">
+    <div class="flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <!-- 品牌 Logo：若同資料夾放入 yuli-logo.png，程式會自動偵測並替換為圖片 -->
+        <div class="brand-logo" data-logo-slot></div>
+        <div class="min-w-0">
+          <div class="brand-title" style="font-size:17px;font-weight:900;line-height:1.1;white-space:nowrap">玉見好日子</div>
+          <div class="brand-sub" style="font-size:10px;font-weight:700;color:var(--green)">玉里地方創生模擬器</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5" style="flex:none">
+        <button id="infoBtn" class="hbtn" type="button" aria-label="小鎮情報" data-ic="book"></button>
+        <button id="sndBtn" class="hbtn" type="button" aria-label="音效開關" data-ic="sndOn"></button>
+        <div id="timeLbl" class="time-pill">創立初期（新手引導）</div>
+      </div>
+    </div>
+    <div class="grid grid-cols-3 gap-2 mt-2">
+      <div class="stat" id="stMoney">
+        <div class="lb"><span data-ic="coin"></span>營運資金</div>
+        <div><span id="moneyVal" class="vv">500</span></div>
+      </div>
+      <div class="stat" id="stCare">
+        <div class="lb"><span data-ic="care"></span>偏鄉照護力</div>
+        <div class="flex items-baseline gap-1"><span id="careVal" class="vv">30</span><span style="font-size:10px;font-weight:700">/100</span></div>
+        <div class="bar"><i id="careBar" style="background:#7D8C69;width:30%"></i></div>
+      </div>
+      <div class="stat" id="stSus">
+        <div class="lb"><span data-ic="sprout"></span>青創永續值</div>
+        <div class="flex items-baseline gap-1"><span id="susVal" class="vv">30</span><span style="font-size:10px;font-weight:700">/100</span></div>
+        <div class="bar"><i id="susBar" style="background:#E5A952;width:30%"></i></div>
+      </div>
+    </div>
+  </header>
+  <div id="forecast"></div>
+
+  <main id="mapArea">
+    <div id="mapWrap">
+      <div id="mapSvgHost" class="layer"></div>
+      <div id="seasonFx" class="layer"><div class="mist m1"></div><div class="mist m2"></div><div class="glare"></div><div class="leaves"></div></div>
+      <div id="dzLayer" class="layer"></div>
+      <div id="bldLayer" class="layer"></div>
+      <div id="cloudLayer" class="layer"></div>
+      <div id="bubbleLayer" class="layer"></div>
+    </div>
+  </main>
+
+  <div id="actRow">
+    <div id="actInfo"></div>
+    <button id="nextBtn" type="button"></button>
+  </div>
+  <nav id="bldBar"></nav>
+</div>
+
+<!-- ================= 覆蓋層 ================= -->
+<div id="tutMask"></div>
+<div id="tutRing"></div>
+<div id="tutBox" role="button" tabindex="0"></div>
+<div id="modal"><div class="mcard" id="mcard"></div></div>
+<div id="saveView">
+  <div class="svcard">
+    <div class="svtitle">保存你的明信片</div>
+    <img id="svImg" alt="玉見好日子明信片">
+    <div class="svhow"><b>手機</b>：長按上面的明信片，選「儲存圖片」或「加入照片」<br><b>電腦</b>：在明信片上按右鍵，選「另存圖片」</div>
+    <div class="svbtns"><button type="button" class="bigbtn" id="svCopy">複製圖片</button><button type="button" class="bigbtn" id="svDl" style="background:#7D8C69;color:#F7F3E8">下載圖片</button></div>
+    <button type="button" class="mskip" id="svClose">關閉</button>
+  </div>
+</div>
+<div id="bustDlg"></div>
+<div id="redFlash"></div>
+<div id="fx"></div>
+<div id="trans"></div>
+
+<div id="startScreen" class="screen">
+  <div style="width:120px;height:120px" data-logo-slot></div>
+  <h1 style="font-size:30px;font-weight:900;margin:14px 0 2px">玉見好日子</h1>
+  <div style="font-size:15px;font-weight:700;color:var(--green)">玉里地方創生模擬器</div>
+  <p style="max-width:340px;font-size:14px;line-height:1.75;margin:18px 0 26px;font-weight:500">
+    花東縱谷中段的玉里，有秀姑巒溪、湧泉與金針花海，也有越來越多需要照顧的長輩。<br>
+    帶著一筆創業資金，經營一間社會企業，陪小鎮走過一整年。
+  </p>
+  <div class="diff" id="diffBox"><button type="button" data-d="easy">輕鬆</button><button type="button" data-d="normal" class="on">標準</button><button type="button" data-d="hard">挑戰</button></div>
+  <div id="diffDesc" style="font-size:12px;font-weight:700;margin:0 0 20px;color:#7D8C69">原汁原味的玉里一年</div>
+  <button id="startBtn" class="bigbtn" type="button">開始經營</button>
+  <button id="achBtn" type="button" style="margin-top:16px;background:none;border:none;font-weight:900;text-decoration:underline;font-size:13.5px">成就與結局收集</button>
+</div>
+
+<div id="endScreen" class="screen">
+  <div id="rollBox"></div>
+  <button id="skipBtn" type="button">直接查看明信片</button>
+  <div id="postView">
+    <canvas id="pc" width="1200" height="800"></canvas>
+    <img id="pcImg" alt="玉見好日子・玉里地方創生體驗明信片">
+    <button id="saveBtn" class="tip savebtn" type="button"><span data-ic="camera"></span>保存明信片，分享你的玉里創生故事！</button>
+    <button id="againBtn" class="bigbtn" type="button">再玩一次</button>
+  </div>
+</div>
+<div id="mini" class="screen">
+  <div class="mhead2"><div id="mTitle"></div><div id="mScore"></div></div>
+  <div id="mTime"><i></i></div>
+  <div id="mStage"></div>
+</div>
+<div id="achPop"></div>
+<div id="toast"></div>
+
+<script>
+/* =========================================================
+   《玉見好日子：玉里地方創生模擬器》
+   ========================================================= */
+const $ = s => document.querySelector(s);
+const rnd = (a, b) => a + Math.random() * (b - a);
+const ri = (a, b) => Math.floor(rnd(a, b + 1));
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const MAP_W = 380, MAP_H = 500;
+
+/* ---------------- 手繪 SVG 圖示（無 Emoji） ---------------- */
+const SW = 'stroke="#6E473B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"';
+const ICON = {
+  logo: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <g stroke="#E5A952" stroke-width="3"><path d="M50 3v4M61 14h-4M58 6l-3 3M42 6l3 3M58 22l-3-3"/></g>
+    <circle cx="50" cy="14" r="6" fill="#E5A952"/>
+    <path d="M2 52L19 26l12 14 12-18 19 30z" fill="#A6B092"/>
+    <path d="M2 56l12-15 12 10 12-14 24 19z" fill="#7D8C69"/>
+    <path d="M20 59V43l11-9 11 9v16z" fill="#6E473B"/>
+    <path d="M16 45l15-13 15 13" fill="none" stroke-width="4.5"/>
+    <rect x="26" y="45" width="10" height="9" rx="1.5" fill="#E5A952"/>
+    <path d="M31 45v9M26 49.5h10" stroke-width="2"/>
+    <path d="M3 59h58" fill="none"/></g></svg>`,
+  elder: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <path d="M48 54V38" fill="none"/>
+    <path d="M48 40c-9 0-13-6-12-12 1-7 7-10 12-10s11 3 12 10c1 6-3 12-12 12z" fill="#7D8C69"/>
+    <path d="M7 54V33l15-12 15 12v21z" fill="#F7F3E8"/>
+    <path d="M4 35l18-16 18 16" fill="none" stroke-width="4.5"/>
+    <rect x="17" y="40" width="10" height="14" rx="2" fill="#6E473B"/>
+    <path d="M38 47h20M40 47v7M56 47v7M39 43h18" fill="none" stroke-width="2.6"/>
+    <path d="M3 56h58" fill="none"/></g></svg>`,
+  clinic: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <path d="M9 55V31Q32 9 55 31v24z" fill="#F7F3E8"/>
+    <path d="M6 33Q32 6 58 33" fill="none" stroke="#7D8C69" stroke-width="5"/>
+    <circle cx="32" cy="34" r="10" fill="#7D8C69"/>
+    <path d="M32 28.5v11M26.5 34h11" stroke="#F7F3E8" stroke-width="3.6"/>
+    <rect x="14" y="44" width="9" height="11" rx="2" fill="#6E473B"/>
+    <path d="M44 54c-6-4-8-8-6-10.5 1.6-2 4.4-1.4 6 .8 1.6-2.2 4.4-2.8 6-.8 2 2.5 0 6.5-6 10.5z" fill="#E5A952" stroke-width="2.4"/>
+    <path d="M4 56h56" fill="none"/></g></svg>`,
+  workshop: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <path d="M5 35L27 13l22 22z" fill="#E5A952"/>
+    <path d="M12 31l5-5 5 5 5-5 5 5 5-5 5 5" fill="none" stroke-width="2.4"/>
+    <path d="M27 13V6M23 9l4-4 4 4" fill="none" stroke-width="2.4"/>
+    <path d="M11 35v19h32V35" fill="#F7F3E8"/>
+    <rect x="22" y="41" width="10" height="13" rx="2" fill="#6E473B"/>
+    <path d="M55 56c0-15 0-26-8-29-4-1.5-7 1-7 5" fill="none" stroke-width="2.6"/>
+    <g fill="#E5A952" stroke-width="2">
+      <ellipse cx="50" cy="28" rx="2.6" ry="4" transform="rotate(50 50 28)"/>
+      <ellipse cx="45" cy="27" rx="2.6" ry="4" transform="rotate(-70 45 27)"/>
+      <ellipse cx="40.5" cy="31" rx="2.6" ry="4" transform="rotate(-20 40.5 31)"/>
+      <ellipse cx="41" cy="37.5" rx="2.6" ry="4" transform="rotate(10 41 37.5)"/>
+      <ellipse cx="53.5" cy="34" rx="2.6" ry="4" transform="rotate(20 53.5 34)"/></g>
+    <path d="M55 52c5-3 8-8 6-14-5 2-7 8-6 14z" fill="#7D8C69" stroke-width="2.4"/>
+    <path d="M3 56h58" fill="none"/></g></svg>`,
+  fishery: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <g transform="rotate(-18 32 24)">
+      <path d="M16 26c6-11 22-13 30-3-7 8-22 10-30 3z" fill="#F7F3E8"/>
+      <path d="M16 26l-9-7 2 14z" fill="#F7F3E8"/>
+      <circle cx="39" cy="22" r="1.8" fill="#6E473B" stroke="none"/>
+      <path d="M28 20c2 3 2 6 0 9" fill="none" stroke-width="2.2"/></g>
+    <path d="M5 41q6.5-6 13 0t13 0 13 0 13 0" fill="none" stroke="#7D8C69" stroke-width="4"/>
+    <path d="M9 49q6.5-6 13 0t13 0 13 0" fill="none" stroke="#7D8C69" stroke-width="4"/>
+    <path d="M5 57q6.5-6 13 0t13 0 13 0 13 0" fill="none" stroke="#7D8C69" stroke-width="4"/>
+    <circle cx="53" cy="30" r="2.2" fill="#7D8C69" stroke="none"/><circle cx="11" cy="33" r="1.8" fill="#7D8C69" stroke="none"/></g></svg>`,
+  cohouse: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <path d="M5 55V33l13-11 13 11v22z" fill="#E5A952"/>
+    <path d="M31 55V31l14-12 14 12v24z" fill="#F7F3E8"/>
+    <path d="M2 35l16-14 13 11M28 33l17-15 17 15" fill="none" stroke-width="4"/>
+    <rect x="13" y="42" width="9" height="13" rx="2" fill="#6E473B"/>
+    <rect x="40" y="42" width="10" height="13" rx="2" fill="#6E473B"/>
+    <rect x="39" y="28" width="12" height="8" rx="1.5" fill="#E5A952" stroke-width="2"/>
+    <path d="M45 18V9" fill="none" stroke="#7D8C69" stroke-width="2.8"/>
+    <path d="M45 13c-5 0-8-3-8-7 4 0 8 3 8 7z" fill="#7D8C69" stroke-width="2"/>
+    <path d="M45 11c4 0 7-3 7-6-4 0-7 2-7 6z" fill="#7D8C69" stroke-width="2"/>
+    <path d="M2 56h60" fill="none"/></g></svg>`,
+  coinRice: `<svg viewBox="0 0 64 64"><g ${SW}>
+    <circle cx="32" cy="32" r="23" fill="#F7F3E8" stroke-width="4"/>
+    <path d="M27 49c0-12 3-21 11-26" fill="none" stroke-width="3.4"/>
+    <g fill="#E5A952" stroke-width="2.4">
+      <ellipse cx="39" cy="21" rx="3" ry="5" transform="rotate(40 39 21)"/>
+      <ellipse cx="33" cy="25" rx="3" ry="5" transform="rotate(-40 33 25)"/>
+      <ellipse cx="41" cy="29" rx="3" ry="5" transform="rotate(60 41 29)"/>
+      <ellipse cx="30" cy="32" rx="3" ry="5" transform="rotate(-30 30 32)"/>
+      <ellipse cx="37" cy="36" rx="3" ry="5" transform="rotate(50 37 36)"/></g></g></svg>`,
+  house: `<svg viewBox="0 0 64 64"><g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 52V31l18-15 18 15v21z" fill="#F7F3E8" stroke="#F7F3E8" stroke-width="3"/>
+    <path d="M9 33l23-20 23 20" fill="none" stroke="#E5A952" stroke-width="6"/>
+    <rect x="26" y="35" width="12" height="17" rx="2" fill="#6E473B"/></g></svg>`,
+  exclaim: `<svg viewBox="0 0 64 64"><g stroke-linecap="round" fill="none">
+    <path d="M32 10c-1.5 10 1 19-1 29" stroke="#F7F3E8" stroke-width="9"/>
+    <circle cx="31" cy="52" r="5.5" fill="#F7F3E8"/></g></svg>`,
+  coin: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="5"><circle cx="32" cy="32" r="25" fill="#E5A952"/>
+    <path d="M28 46c0-10 3-17 9-21" fill="none" stroke-width="4"/><path d="M30 33c-5-1-7-5-7-8 4 0 7 3 7 8zM34 27c4-1 7-4 7-8-4 0-7 3-7 8z" fill="#F7F3E8" stroke-width="3"/></g></svg>`,
+  care: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="4"><path d="M32 56C12 42 4 30 9 19c4-8 15-9 23 1 8-10 19-9 23-1 5 11-3 23-23 37z" fill="#7D8C69"/>
+    <path d="M32 24v16M24 32h16" stroke="#F7F3E8" stroke-width="5"/></g></svg>`,
+  sprout: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="4"><path d="M32 58V28" fill="none"/>
+    <path d="M32 34C18 34 9 25 9 12c13 0 23 8 23 22z" fill="#7D8C69"/><path d="M32 28c0-12 9-20 23-20 0 13-9 20-23 20z" fill="#E5A952"/></g></svg>`,
+  camera: `<svg viewBox="0 0 64 64"><g ${SW}><rect x="6" y="18" width="52" height="36" rx="8" fill="#E5A952"/>
+    <path d="M22 18l4-7h12l4 7" fill="#F7F3E8"/><circle cx="32" cy="36" r="10" fill="#F7F3E8"/><circle cx="32" cy="36" r="4" fill="#7D8C69"/><circle cx="49" cy="26" r="2" fill="#6E473B"/></g></svg>`,
+  arrow: `<svg viewBox="0 0 64 64"><path d="M8 32h44M36 14l18 18-18 18" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+};
+
+Object.assign(ICON, {
+  book: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="4"><path d="M8 14c8-3 16-3 24 3v36c-8-6-16-6-24-3z" fill="#F7F3E8"/><path d="M56 14c-8-3-16-3-24 3v36c8-6 16-6 24-3z" fill="#E5A952"/></g></svg>`,
+  sndOn: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="4"><path d="M8 26h10l14-11v34L18 38H8z" fill="#E5A952"/><path d="M41 24c4 4 4 12 0 16M48 17c8 8 8 22 0 30" fill="none"/></g></svg>`,
+  sndAll: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="4"><path d="M6 26h9l12-10v32L15 38H6z" fill="#E5A952"/><path d="M33 25c3 4 3 10 0 14" fill="none"/><path d="M44 44V16l14-4v28" fill="none" stroke-width="3.5"/><circle cx="40" cy="45" r="5" fill="#7D8C69" stroke-width="3"/><circle cx="54" cy="41" r="5" fill="#7D8C69" stroke-width="3"/></g></svg>`,
+  sndOff: `<svg viewBox="0 0 64 64"><g ${SW} stroke-width="4"><path d="M8 26h10l14-11v34L18 38H8z" fill="#E9E1CC"/><path d="M42 24l14 16M56 24L42 40" fill="none" stroke="#B85D43"/></g></svg>`,
+  heart: `<svg viewBox="0 0 64 64"><path d="M32 54C14 41 7 31 11 21c3-8 14-9 21 0 7-9 18-8 21 0 4 10-3 20-21 33z" fill="#F7F3E8" stroke="#F7F3E8" stroke-width="3" stroke-linejoin="round"/></svg>`,
+  medal: `<svg viewBox="0 0 64 64"><g ${SW}><path d="M22 4l8 22M42 4l-8 22" stroke="#7D8C69" stroke-width="7"/><circle cx="32" cy="40" r="18" fill="#E5A952"/><circle cx="32" cy="40" r="10" fill="#F7F3E8" stroke-width="2.5"/><path d="M32 34l2 4 4 .6-3 3 .8 4.4-3.8-2-3.8 2 .8-4.4-3-3 4-.6z" fill="#E5A952" stroke-width="1.6"/></g></svg>`,
+  fence: `<svg viewBox="0 0 68 14"><g stroke="#6E473B" stroke-width="2" stroke-linecap="round" fill="none"><path d="M3 4v9M13 4v9M23 4v9M45 4v9M55 4v9M65 4v9M2 6.5h22M44 6.5h22M2 11h22M44 11h22"/></g></svg>`,
+  walker: `<svg viewBox="0 0 12 16"><circle cx="6" cy="3.5" r="2.6" fill="#F0D3A0" stroke="#6E473B" stroke-width="1.2"/><path d="M6 6.5v5M6 11.5l-2.5 3.5M6 11.5l2.5 3.5M3 8.5h6" stroke="#6E473B" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>`,
+  cloud: `<svg viewBox="0 0 80 40"><path d="M14 34c-8 0-11-9-5-13 0-8 10-11 15-6 3-9 18-10 22-1 7-4 16 1 15 9 7 1 8 11 0 11z" fill="#FFFDF6" stroke="#6E473B" stroke-width="2" stroke-linejoin="round"/></svg>`,
+  flake: `<svg viewBox="0 0 16 16"><path d="M8 1v14M2 4.5l12 7M2 11.5l12-7" stroke="#7D8C69" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+  heatwave: `<svg viewBox="0 0 40 40"><g fill="none" stroke="#B85D43" stroke-width="2.4" stroke-linecap="round" opacity=".7"><path d="M10 36c-4-5 4-8 0-13s4-8 0-13"/><path d="M20 36c-4-5 4-8 0-13s4-8 0-13"/><path d="M30 36c-4-5 4-8 0-13s4-8 0-13"/></g></svg>`,
+  crack: `<svg viewBox="0 0 100 72"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 38l15-7 9 10 13-15 10 13 15-9 10 11 20-5" stroke="#6E473B" stroke-width="4.5"/><path d="M41 26l-4-15M66 32l6 17M28 41l-7 15M81 41l3 13" stroke="#6E473B" stroke-width="3"/><path d="M4 38l15-7 9 10 13-15 10 13 15-9 10 11 20-5" stroke="#B85D43" stroke-width="1.6"/></g><g fill="#C9B59F" stroke="#6E473B" stroke-width="1.5"><circle cx="16" cy="52" r="4"/><circle cx="78" cy="22" r="3.2"/><circle cx="55" cy="55" r="3.6"/></g></svg>`
+});
+const FACE = (body, front) => `<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#FBF8F0" stroke="#6E473B" stroke-width="3"/>${body}
+  <circle cx="32" cy="34" r="14" fill="#F0D3A0" stroke="#6E473B" stroke-width="2.5"/>
+  <circle cx="27" cy="34" r="1.8" fill="#6E473B"/><circle cx="37" cy="34" r="1.8" fill="#6E473B"/>
+  <path d="M27.5 39.5q4.5 3.5 9 0" fill="none" stroke="#6E473B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="23.5" cy="38.5" r="2.2" fill="#E5A952" opacity=".6"/><circle cx="40.5" cy="38.5" r="2.2" fill="#E5A952" opacity=".6"/>${front}</svg>`;
+const BODY = c => `<path d="M12 60c2-9 10-14 20-14s18 5 20 14" fill="${c}" stroke="#6E473B" stroke-width="2.5" stroke-linejoin="round"/>`;
+
+/* ---------------- 建築設定 ---------------- */
+const COSTS = [250, 400, 650, 950];          // Lv0→1, 1→2, 2→3, 3→4
+const BLD = {
+  elder:    { name: '養老村',       pos: [36, 53], prod: [0, 150, 250, 350, 450], bonus: { care: 6 } },
+  clinic:   { name: '偏鄉醫療站',   pos: [63, 75], prod: [0, 90, 150, 210, 270],  bonus: { care: 10 } },
+  workshop: { name: '部落創生工坊', pos: [22, 34], prod: [0, 120, 200, 280, 350], bonus: { sus: 10 } },
+  fishery:  { name: '湧泉生態漁場', pos: [40, 18], prod: [0, 120, 200, 280, 350], bonus: { sus: 8 } },
+  cohouse:  { name: '青銀共居社宅', pos: [57, 51], prod: [0, 100, 160, 220, 280], bonus: { care: 5, sus: 5 } }
+};
+const BKEYS = Object.keys(BLD);
+const LOCNAME = { city: '市區中心', jiluo: '織羅部落', sanmin: '三民湧泉區', chike: '赤科山', lehe: '樂合／觀音偏鄉聚落' };
+const ZONES = { city: [46, 38, 9], jiluo: [24, 22, 8], sanmin: [62, 20, 7], chike: [82, 24, 7], lehe: [45, 72, 9] };
+const LABEL_PTS = [[46, 61], [22, 43], [56, 7], [80, 37], [56, 92]];
+
+/* ---------------- 棕色發展事件題庫 EV（不標正邪，只列作為與數值）---------------- */
+const EV = [
+  { id: 'qimo', title: '啟模濕地生態導覽', loc: 'lehe',
+    desc: '啟模濕地是玉里少見的低海拔濕地，水鳥與水生植物豐富，近年遊客明顯增加，地方開始討論怎麼經營。',
+    opts: [{ t: '培訓在地青年擔任濕地環境解說員', cost: 200, eff: { sus: 15, care: 5 } },
+           { t: '開放外地廠商在濕地旁搭建大型商業帳篷區', cost: 0, eff: { money: 450, sus: -25 } }] },
+  { id: 'dongfeng', title: '東豐有機文旦柚與黑米契作', loc: 'lehe',
+    desc: '東豐有機農業區的文旦柚與黑米品質穩定，但小農缺乏通路，收成季總被壓價。',
+    opts: [{ t: '與東豐有機農業區簽訂產銷履歷契作', cost: 250, eff: { money: 150, sus: 15 } },
+           { t: '交由盤商統包低價收購', cost: 0, eff: { money: 350, sus: -15 } }] },
+  { id: 'mi86', title: '織羅部落「米86」與 Alida 葛鬱金節', loc: 'jiluo',
+    desc: '織羅部落以「米86」品牌推動復耕，Alida 葛鬱金節即將登場，部落希望找到合作夥伴。',
+    opts: [{ t: '協助部落復耕葛鬱金、金多兒筍並推出「舞米」禮盒', cost: 250, eff: { money: 150, sus: 20 } },
+           { t: '要求部落簡化祭儀以配合觀光客拍照時間', cost: 0, eff: { money: 400, sus: -25 } }] },
+  { id: 'yokan', title: '百年玉里羊羹減糖健康轉型', loc: 'city',
+    desc: '玉里羊羹是日治時期延續至今的老味道，老店第三代想轉型，但成本壓力不小。',
+    opts: [{ t: '與老店研發低糖紅豆羊羹，並結合日治神社遺跡文史小旅行', cost: 180, eff: { money: 120, sus: 15 } },
+           { t: '改用廉價人工香精大量批發', cost: 0, eff: { money: 350, sus: -15 } }] },
+  { id: 'hakka', title: '客家五穀宮與藍染／璞石畫工坊', loc: 'city',
+    desc: '五穀宮周邊的客家長輩擅長歌謠與手作，璞石畫與藍染社團也在找教學空間。',
+    opts: [{ t: '邀請客家歌謠班與藍染社團進駐社區，讓長輩擔任工藝講師', cost: 150, eff: { care: 15, sus: 10 } },
+           { t: '暫緩文化活動以節省經費', cost: 0, eff: {}, skip: true }] },
+  { id: 'noodle', title: '玉里麵與橋頭臭豆腐在地食材聯盟', loc: 'city',
+    desc: '玉里麵與橋頭臭豆腐是遊客必吃，外地連鎖集團開始接觸老店，談品牌收購。',
+    opts: [{ t: '輔導市區老店全面採用玉里米與在地契作黃豆', cost: 200, eff: { money: 150, sus: 15 } },
+           { t: '開放外地連鎖集團收購品牌配方', cost: 0, eff: { money: 500, sus: -25 } }] },
+  { id: 'sanminFish', title: '三民湧泉香魚與冷泉吳郭魚推廣', loc: 'sanmin',
+    desc: '三民湧泉終年水溫偏低，養出的香魚與吳郭魚沒有泥腥味，但知名度還不高。',
+    opts: [{ t: '建立無泥腥味冷泉水產冷鏈品牌', cost: 220, eff: { money: 180, sus: 12 } },
+           { t: '過度抽取地下水擴建養殖池', cost: 0, eff: { money: 450, sus: -25 } }] },
+  { id: 'bike', title: '秀姑巒溪泛舟與自行車慢活路線', loc: 'lehe',
+    desc: '秀姑巒溪泛舟與玉富自行車道各有客群，旅行社提出了不同的串聯方案。',
+    opts: [{ t: '串聯玉富自行車道（跨歐亞與菲律賓海板塊）與農村體驗', cost: 200, eff: { money: 150, sus: 15 } },
+           { t: '放任大型遊覽車湧入農村小路造成塞車', cost: 0, eff: { money: 380, sus: -20 } }] },
+  { id: 'harvest', title: '阿美族豐年祭（Ilisin）', loc: 'jiluo', months: [7, 8],
+    desc: '七、八月是阿美族豐年祭，部落裡有不少祭儀禁忌與年齡階層規範，旅行業者紛紛詢問合作。',
+    opts: [{ t: '規劃尊重傳統禁忌、由部落青年帶路的小旅行', cost: 150, eff: { money: 100, sus: 20 } },
+           { t: '安排每天定時演出的商業歌舞秀', cost: 0, eff: { money: 450, sus: -25 } }] },
+  { id: 'temple', title: '協天宮與五穀宮文史導覽', loc: 'city',
+    desc: '協天宮與五穀宮見證了玉里的開墾歷史，廟方希望讓更多人認識。',
+    opts: [{ t: '培訓社區長輩擔任廟宇文史導覽員', cost: 120, eff: { care: 8, sus: 10 } },
+           { t: '交給外地旅行社包裝成快速打卡行程', cost: 0, eff: { money: 250, sus: -12 } }] },
+  { id: 'daylily', title: '赤科山金針花季', loc: 'chike', months: [8, 9],
+    desc: '八、九月赤科山金針花盛開，假日車潮湧入山路，農友也面臨加工方式的選擇。',
+    opts: [{ t: '實施遊客總量管制，並輔導農友無硫加工', cost: 200, eff: { money: 150, sus: 18 } },
+           { t: '砍除山坡林木，興建大型停車場', cost: 0, eff: { money: 500, sus: -30 } }] },
+  { id: 'newWorkshop', title: '織羅部落米86工坊據點', loc: 'jiluo', bld: 'workshop',
+    desc: '部落有一間閒置穀倉，可改建成復耕葛鬱金與金多兒筍的加工工坊（設備補助八折）。',
+    opts: [{ t: '投資擴建部落創生工坊據點', costBld: 'workshop', eff: { sus: 5 }, bld: 'workshop' },
+           { t: '暫不投資，維持現狀', cost: 0, eff: {}, skip: true }] },
+  { id: 'newFish', title: '三民湧泉冷泉吳郭魚養殖場', loc: 'sanmin', bld: 'fishery',
+    desc: '湧泉旁有一塊休耕地，適合設置生態養殖池（設備補助八折）。',
+    opts: [{ t: '投資建置／升級湧泉生態漁場', costBld: 'fishery', eff: { sus: 5 }, bld: 'fishery' },
+           { t: '暫不投資，維持現狀', cost: 0, eff: {}, skip: true }] },
+  { id: 'newClinic', title: '偏鄉遠距醫療站', loc: 'lehe', bld: 'clinic',
+    desc: '樂合、觀音一帶的長輩看診要搭很久的車，遠距醫療設備有一筆補助可申請（八折）。',
+    opts: [{ t: '投資建置／升級偏鄉醫療站', costBld: 'clinic', eff: { care: 5 }, bld: 'clinic' },
+           { t: '暫不投資，維持現狀', cost: 0, eff: {}, skip: true }] },
+  { id: 'newElder', title: '養老村設備升級', loc: 'city', bld: 'elder',
+    desc: '養老村的長輩希望有無障礙浴室與共餐廚房，廠商提出了設備升級方案（八折）。',
+    opts: [{ t: '投資升級養老村設備', costBld: 'elder', eff: { care: 5 }, bld: 'elder' },
+           { t: '暫不投資，維持現狀', cost: 0, eff: {}, skip: true }] },
+  { id: 'newCohouse', title: '青銀共居社宅擴建', loc: 'city', bld: 'cohouse',
+    desc: '市區有一排老宿舍可整修，讓返鄉青年與長輩比鄰而居（八折）。',
+    opts: [{ t: '投資建置／升級青銀共居社宅', costBld: 'cohouse', eff: { sus: 5 }, bld: 'cohouse' },
+           { t: '暫不投資，維持現狀', cost: 0, eff: {}, skip: true }] },
+  { id: 'meals', title: '青銀共餐食堂', loc: 'city',
+    desc: '不少獨居長輩三餐隨便吃，社區媽媽提議開設共餐食堂，由返鄉青年協助備餐。',
+    opts: [{ t: '開辦每週三天的青銀共餐', cost: 120, eff: { care: 10, sus: 5 } },
+           { t: '暫不辦理', cost: 0, eff: {}, skip: true }] },
+  { id: 'healthBus', title: '偏鄉巡迴健檢車', loc: 'chike',
+    desc: '赤科山上的農家距離醫院超過一小時車程，衛生所建議增加巡迴健檢班次。',
+    opts: [{ t: '每月派健檢車上山巡迴', cost: 200, eff: { care: 18 } },
+           { t: '改為每季一次以節省經費', cost: 0, eff: { money: 100, care: -8 } }] },
+  { id: 'solar', title: '縱谷屋頂太陽能', loc: 'city',
+    desc: '縱谷日照充足，社企據點的屋頂可以加裝太陽能板。',
+    opts: [{ t: '加裝太陽能板與節能設備', cost: 200, eff: { sus: 12, care: 3 } },
+           { t: '暫不投資', cost: 0, eff: {}, skip: true }] },
+  { id: 'youth', title: '青年返鄉創業育成', loc: 'city',
+    desc: '幾位玉里出身的年輕人想回鄉創業，同時也有外地網紅行銷公司來談合作。',
+    opts: [{ t: '開設返鄉青年創業育成班', cost: 180, eff: { money: 60, sus: 12 } },
+           { t: '承接外地網紅行銷案，把老街包裝成打卡景點', cost: 0, eff: { money: 300, sus: -15 } }] }
+];
+
+/* ---------------- 紅色危機 ---------------- */
+const CR = {
+  cold:    { kind: 'cold', short: '寒流', title: '寒流來襲：獨居長輩失溫危機', loc: 'lehe', cost: 300,
+             desc: '強烈大陸冷氣團南下，偏鄉獨居長輩家中沒有保暖設備，就醫交通也中斷了。',
+             fix: '花費 300 金幣購置恆溫醫療接駁與防護物資' },
+  heat:    { kind: 'heat', short: '暑熱', title: '極端暑熱：長輩中暑送醫潮', loc: 'city', cost: 300,
+             desc: '縱谷連日高溫，田間工作的長輩接連中暑，偏鄉缺乏降溫空間與即時接駁。',
+             fix: '花費 300 金幣購置恆溫醫療接駁與防護物資' },
+  quake:   { kind: 'quake', short: '強震道路中斷', title: '板塊交界強震：偏鄉道路中斷', loc: 'chike', cost: 400,
+             desc: '玉里位在歐亞與菲律賓海板塊交界，一場強震震垮了通往偏鄉聚落的道路。',
+             fix: '花費 400 金幣緊急搶修道路' },
+  typhoon: { kind: 'quake', short: '颱風道路阻斷', title: '颱風豪雨：偏鄉聯外道路坍方', loc: 'lehe', cost: 400,
+             desc: '颱風帶來豪雨，山區土石滑落，樂合、觀音一帶的聯外道路全面阻斷。',
+             fix: '花費 400 金幣緊急搶修道路' }
+};
+const SINGLES = [
+  { id: 'melon', short: '西瓜收購價', title: '盤商惡意壓低西瓜收購價', loc: 'lehe', cost: 250, penalty: { sus: -25 },
+    desc: '秀姑巒溪沙洲的西瓜正值產季，盤商聯手把收購價壓到成本以下，小農打算放棄採收。',
+    fix: '花費 250 金幣協助小農自建共同運銷與冷藏', give: '無力介入，任由盤商定價' },
+  { id: 'rice', short: '稻米收購價', title: '稻米收購價崩跌', loc: 'sanmin', cost: 250, penalty: { sus: -25 },
+    desc: '外地米大量傾銷，玉里米收購價崩跌，年輕農友考慮離開農村。',
+    fix: '花費 250 金幣保價收購，並推出玉里米禮盒', give: '無力介入，讓市場自行調整' },
+  { id: 'school', short: '小校廢校', title: '偏鄉小校廢校危機', loc: 'lehe', cost: 250, penalty: { sus: -25 },
+    desc: '觀音國小學生人數持續減少，縣府評估裁併，部落與客家庄的孩子將要每天通勤。',
+    fix: '花費 250 金幣推動在地實驗教育與青銀共學', give: '無力介入，接受裁併結果' },
+  { id: 'fall', short: '獨居長輩跌倒', title: '獨居長輩跌倒無人發現', loc: 'chike', cost: 250, penalty: { care: -25 },
+    desc: '赤科山上一位獨居阿嬤跌倒兩天才被鄰居發現，社區要求建立通報機制。',
+    fix: '花費 250 金幣建置緊急通報與關懷訪視', give: '無力介入，請家屬自行照應' },
+  { id: 'doctor', short: '偏鄉醫師荒', title: '偏鄉醫師荒：衛生所門診停診', loc: 'lehe', cost: 250, penalty: { care: -25 },
+    desc: '唯一的駐診醫師退休，偏鄉衛生所門診停擺，長輩看病得跨鄉鎮。',
+    fix: '花費 250 金幣補助巡迴醫師交通與住宿', give: '無力介入，等待縣府調度' }
+];
+
+/* ---------------- 結局 ---------------- */
+const ENDINGS = {
+  money:     { t: '資金斷鏈的熱血社企', c: '理想很熱，現金流很冷。帳戶歸零的那天，你才明白永續經營也包含讓自己活下去。' },
+  sus:       { t: '失去靈魂的觀光大亨', c: '遊覽車塞滿了農路，祭儀變成了表演。玉里還在，但那些讓人想留下來的理由不見了。' },
+  care:      { t: '失守的縱谷銀髮防線', c: '偏鄉長輩等不到接駁車，也等不到醫師。照護網破了洞，社企的初衷也跟著失守。' },
+  miracle:   { t: '玉里地方創生奇蹟', c: '資金穩健、文化永續、長輩安心，你證明了地方創生可以三者兼得。縱谷的稻浪見證，玉里真的迎來了好日子。' },
+  guardian:  { t: '燃燒熱血的縱谷守護者', c: '你把每一分錢都花在長輩與土地上，帳上所剩不多，但小鎮的人情與山水都被好好守住了。' },
+  green:     { t: '花東綠色經濟領航員', c: '有機契作、湧泉漁場與部落工坊都成了能賺錢的品牌，你示範了環境與經濟可以並肩前行。' },
+  silver:    { t: '南花蓮銀髮幸福大亨', c: '醫療站與養老村撐起了南花蓮最溫暖的照護網，事業也經營得有聲有色。' },
+  landlord:  { t: '精明冷酷的縱谷地主', c: '帳面漂亮、營收亮眼，但部落的歌聲與長輩的笑容，似乎在報表之外漸漸淡去。' },
+  culture:   { t: '璞石閣文化復興推手', c: '璞石閣是玉里的舊名。你讓客家歌謠、阿美族祭儀與老街文史重新被看見。' },
+  lamp:      { t: '暖心偏鄉提燈人', c: '在最偏遠的聚落，你點亮了一盞盞燈；接駁車與關懷路線，就是長輩們的安全感。' },
+  steady:    { t: '穩紮穩打的小鎮耕耘者', c: '沒有驚天動地，但每個月都踏實前進。小鎮的改變，正從你的穩定經營慢慢發芽。' },
+  struggle:  { t: '風雨飄搖的苦撐創生者', c: '天災與危機一波波襲來，你咬牙撐過了十二個月。雖然傷痕累累，但你沒有離開玉里。' }
+};
+
+/* ---------------- 人物 NPC ---------------- */
+const NPC = {
+  chief: { name: '馬耀頭目', role: '織羅部落頭目', loc: 'jiluo', passive: '地震／颱風的持續扣點減半',
+    gift: { t: '部落族人自發來換工，幫忙整理據點與田地', eff: { sus: 15, money: 150 } },
+    face: FACE(BODY('#B85D43') + '<path d="M22 54h20" stroke="#E5A952" stroke-width="3"/>',
+      `<g stroke="#6E473B" stroke-width="2" stroke-linejoin="round"><ellipse cx="20" cy="15" rx="3.5" ry="9" transform="rotate(-25 20 15)" fill="#E5A952"/><ellipse cx="27" cy="11" rx="3.5" ry="9" transform="rotate(-8 27 11)" fill="#7D8C69"/><ellipse cx="37" cy="11" rx="3.5" ry="9" transform="rotate(8 37 11)" fill="#E5A952"/><ellipse cx="44" cy="15" rx="3.5" ry="9" transform="rotate(25 44 15)" fill="#7D8C69"/><path d="M17 26q15-8 30 0v5q-15-7-30 0z" fill="#B85D43"/></g><path d="M22 27.5l3 2 3-2 3 2 3-2 3 2 3-2 3 2" fill="none" stroke="#F7F3E8" stroke-width="1.4"/>`) },
+  grandma: { name: '阿英嬤', role: '五穀宮旁的客家阿嬤', loc: 'city', passive: '單次危機的扣點減半',
+    gift: { t: '阿英嬤號召姊妹淘，組成偏鄉關懷志工隊', eff: { care: 15, sus: 5 } },
+    face: FACE(BODY('#7D8C69'),
+      `<circle cx="32" cy="16" r="6.5" fill="#D8D2C2" stroke="#6E473B" stroke-width="2"/><path d="M18 32c0-10 6-15 14-15s14 5 14 15c-4-5-9-7-14-7s-10 2-14 7z" fill="#D8D2C2" stroke="#6E473B" stroke-width="2" stroke-linejoin="round"/><g fill="none" stroke="#6E473B" stroke-width="1.6"><circle cx="27" cy="34" r="4"/><circle cx="37" cy="34" r="4"/><path d="M31 34h2"/></g>`) },
+  youth: { name: '阿哲', role: '返鄉青年・咖啡店老闆', loc: 'city', passive: '每月固定營運開銷 -30%',
+    gift: { t: '阿哲幫社企發起群眾募資，網友熱烈響應', eff: { money: 300 } },
+    face: FACE(BODY('#E5A952'),
+      `<path d="M18 32c0-10 6-15 14-15s14 5 14 15c-4-4-9-6-14-6s-10 2-14 6z" fill="#6E473B"/><path d="M17 27c2-9 8-13 15-13s13 4 15 13z" fill="#7D8C69" stroke="#6E473B" stroke-width="2" stroke-linejoin="round"/><path d="M45 26h10" stroke="#6E473B" stroke-width="4" stroke-linecap="round"/>`) },
+  doctor: { name: '林醫師', role: '偏鄉衛生所醫師', loc: 'lehe', passive: '寒流／暑熱的持續扣點減半',
+    gift: { t: '林醫師自願在週末加開偏鄉巡迴門診', eff: { care: 20 } },
+    face: FACE(BODY('#FFFDF6') + '<path d="M32 50v8M28 54h8" stroke="#7D8C69" stroke-width="2.6" stroke-linecap="round"/>',
+      `<path d="M18 32c0-10 6-16 14-16s14 6 14 16c-3-6-8-9-14-9s-11 3-14 9z" fill="#6E473B"/><circle cx="32" cy="20" r="4.5" fill="#F7F3E8" stroke="#6E473B" stroke-width="2"/><circle cx="32" cy="20" r="1.6" fill="#E5A952"/>`) }
+};
+const NPC_KEYS = Object.keys(NPC);
+
+/* ---------------- 建築加乘 ---------------- */
+const SYN = [
+  { id: 'medcare', name: '醫養結合', a: 'elder', b: 'clinic', desc: '養老村與醫療站產出 +20%' },
+  { id: 'table', name: '在地餐桌', a: 'workshop', b: 'fishery', desc: '工坊與漁場產出 +20%' },
+  { id: 'gen', name: '青銀共好', a: 'elder', b: 'cohouse', desc: '養老村與社宅產出 +20%' },
+  { id: 'craft', name: '返鄉工藝', a: 'workshop', b: 'cohouse', desc: '工坊與社宅產出 +20%' }
+];
+const activeSyn = () => SYN.filter(x => S.lv[x.a] >= 1 && S.lv[x.b] >= 1);
+const synMult = k => 1 + 0.2 * activeSyn().filter(x => x.a === k || x.b === k).length;
+const prodOf = k => Math.round(BLD[k].prod[S.lv[k]] * synMult(k) / 10) * 10;
+
+/* ---------------- 選擇的後續發展 ---------------- */
+const FOLLOW = {
+  tutRice: { title: '後續｜小農送來第一批新米', loc: 'city', desc: '當初簽約的小農收成了，特地扛了幾袋新米到社企道謝。',
+    opts: [{ t: '收下心意，分送給養老村的長輩', cost: 0, eff: { money: 120, care: 5 }, npc: { grandma: 5 } }] },
+  birdFest: { title: '後續｜啟模濕地賞鳥季', loc: 'lehe', desc: '你培訓的青年解說員已經能獨當一面，提議辦一場賞鳥季。',
+    opts: [{ t: '由青年解說員帶隊舉辦賞鳥季', cost: 0, eff: { money: 250, sus: 5 }, npc: { youth: 5 } }] },
+  pomeloBoom: { title: '後續｜東豐文旦禮盒熱賣', loc: 'lehe', desc: '有產銷履歷的文旦禮盒在網路上賣到缺貨，小農笑得合不攏嘴。',
+    opts: [{ t: '追加訂單，擴大契作', cost: 0, eff: { money: 300, sus: 5 } }] },
+  farmerLeave: { title: '後續｜小農收入縮水，考慮離農', loc: 'lehe', desc: '盤商統包後收購價一年比一年低，幾位年輕農友打算去外地打工。',
+    opts: [{ t: '花費 150 金幣開辦農產加工課程', cost: 150, eff: { sus: 10 } }, { t: '尊重小農的決定', cost: 0, eff: { sus: -12 } }] },
+  alidaThanks: { title: '後續｜部落回贈舞米新酒', loc: 'jiluo', desc: '葛鬱金復耕成功，部落用今年第一批小米釀了酒送給你。',
+    opts: [{ t: '收下並參加部落的感恩聚會', cost: 0, eff: { sus: 10, care: 5 }, npc: { chief: 10 } }] },
+  tribeProtest: { title: '後續｜部落青年發聲抗議', loc: 'jiluo', desc: '被簡化的祭儀引發部落青年不滿，網路上出現批評聲浪。',
+    opts: [{ t: '花費 200 金幣公開致歉，並協助恢復完整祭儀', cost: 200, eff: { sus: 8 }, npc: { chief: 10 } }, { t: '不回應', cost: 0, eff: { sus: -15 }, npc: { chief: -10 } }] },
+  noodleFame: { title: '後續｜玉里麵登上美食節目', loc: 'city', desc: '採用在地食材的玉里麵被美食節目報導，週末排隊排到街角。',
+    opts: [{ t: '趁勢推出在地食材小旅行', cost: 0, eff: { money: 350 } }] },
+  shopClose: { title: '後續｜傳承三代的老店熄燈', loc: 'city', desc: '品牌被收購後，老店改成標準化連鎖，老師傅黯然退休。',
+    opts: [{ t: '花費 200 金幣協助老師傅開設傳承教室', cost: 200, eff: { sus: 8 }, npc: { grandma: 10 } }, { t: '接受改變', cost: 0, eff: { sus: -15 } }] },
+  springDry: { title: '後續｜湧泉水位明顯下降', loc: 'sanmin', desc: '大量抽取地下水後，三民湧泉的出水量少了一半，下游稻田也受影響。',
+    opts: [{ t: '花費 250 金幣復育湧泉並減量抽水', cost: 250, eff: { sus: 10 } }, { t: '繼續抽水維持產量', cost: 0, eff: { money: 150, sus: -20 } }] },
+  trafficComplaint: { title: '後續｜居民抱怨遊覽車塞爆農路', loc: 'lehe', desc: '大型遊覽車卡在農路上，農機出不去，長輩看病的車也進不來。',
+    opts: [{ t: '花費 150 金幣規劃接駁與總量管制', cost: 150, eff: { sus: 8, care: 3 } }, { t: '不處理', cost: 0, eff: { sus: -12, care: -5 } }] },
+  ilisinGuest: { title: '後續｜部落邀請你參與豐年祭', loc: 'jiluo', desc: '因為你尊重祭儀禁忌，頭目親自邀請你以客人身分參加豐年祭。',
+    opts: [{ t: '恭敬地接受邀請', cost: 0, eff: { sus: 10, care: 5 }, npc: { chief: 10 } }] },
+  slope: { title: '後續｜赤科山坡地崩塌', loc: 'chike', desc: '砍除林木後遇上大雨，停車場旁的邊坡滑落，金針田也被沖毀。',
+    opts: [{ t: '花費 300 金幣進行植生復育', cost: 300, eff: { sus: 10 } }, { t: '暫不處理', cost: 0, eff: { sus: -20, care: -10 } }] },
+  youthShop: { title: '後續｜育成班學員開店了', loc: 'city', desc: '育成班的學員在老街開了選物店，帶動年輕人回流。',
+    opts: [{ t: '與新店家合作推出聯名商品', cost: 0, eff: { money: 200, sus: 8 }, npc: { youth: 10 } }] },
+  missedCase: { title: '後續｜山上長輩延誤就醫', loc: 'chike', desc: '健檢車減班後，一位長輩的慢性病惡化才被發現。',
+    opts: [{ t: '花費 200 金幣緊急包車，並恢復每月巡迴', cost: 200, eff: { care: 8 }, npc: { doctor: 10 } }, { t: '加強電話關懷', cost: 0, eff: { care: -12 } }] },
+  yokanHit: { title: '後續｜低糖羊羹成為伴手禮新寵', loc: 'city', desc: '低糖羊羹搭配文史小旅行，成了遊客必買的伴手禮。',
+    opts: [{ t: '擴大產線並保留手工工序', cost: 0, eff: { money: 250 }, npc: { grandma: 5 } }] }
+};
+Object.values(FOLLOW).forEach(f => f.isFollow = true);
+const EV_EXTRA = {
+  qimo: [{ npc: { youth: 10 }, follow: 'birdFest' }, { npc: { youth: -5 } }],
+  dongfeng: [{ npc: { grandma: 5, youth: 5 }, follow: 'pomeloBoom' }, { follow: 'farmerLeave' }],
+  mi86: [{ npc: { chief: 20 }, follow: 'alidaThanks' }, { npc: { chief: -20 }, follow: 'tribeProtest' }],
+  yokan: [{ npc: { grandma: 10 }, follow: 'yokanHit' }, { npc: { grandma: -5 } }],
+  hakka: [{ npc: { grandma: 20 } }, {}],
+  noodle: [{ npc: { grandma: 10 }, follow: 'noodleFame' }, { npc: { grandma: -10 }, follow: 'shopClose' }],
+  sanminFish: [{ npc: { youth: 10 } }, { follow: 'springDry' }],
+  bike: [{ npc: { youth: 10 } }, { npc: { chief: -5 }, follow: 'trafficComplaint' }],
+  harvest: [{ npc: { chief: 20 }, follow: 'ilisinGuest' }, { npc: { chief: -15 } }],
+  temple: [{ npc: { grandma: 15 } }, {}],
+  daylily: [{ npc: { youth: 5, chief: 5 } }, { npc: { youth: -10 }, follow: 'slope' }],
+  newWorkshop: [{ npc: { chief: 10 } }, {}], newFish: [{ npc: { youth: 5 } }, {}], newClinic: [{ npc: { doctor: 15 } }, {}],
+  newElder: [{ npc: { doctor: 10, grandma: 5 } }, {}], newCohouse: [{ npc: { youth: 10 } }, {}],
+  meals: [{ npc: { grandma: 10, doctor: 5 } }, {}],
+  healthBus: [{ npc: { doctor: 20 } }, { npc: { doctor: -15 }, follow: 'missedCase' }],
+  solar: [{ npc: { youth: 5 } }, {}],
+  youth: [{ npc: { youth: 20 }, follow: 'youthShop' }, { npc: { youth: -10 } }]
+};
+EV.push(
+  { id: 'harvestRice', title: '玉里米收割季', loc: 'sanmin', months: [6, 7, 10, 11],
+    desc: '稻田一片金黃，玉里米一年兩收的收割季到了。老農擔心人手不夠，返鄉青年也想學怎麼割稻。',
+    opts: [{ t: '號召返鄉青年與長輩一起下田收割', cost: 0, eff: { money: 220, sus: 10 }, npc: { youth: 5, grandma: 5 }, play: 'rice' },
+           { t: '委託外地代割業者快速收完', cost: 0, eff: { money: 150 } }] },
+  { id: 'clinicVisit', title: '偏鄉長輩回診日', loc: 'lehe',
+    desc: '觀音聚落有幾位長輩今天要到醫療站回診，家人都在外地工作，沒有人能接送。',
+    opts: [{ t: '開社企接駁車，親自接送長輩回診', cost: 60, eff: { care: 12 }, npc: { grandma: 5, doctor: 5 }, play: 'ride' },
+           { t: '請長輩自行搭客運', cost: 0, eff: {}, skip: true }] }
+);
+EV_EXTRA.harvestRice = []; EV_EXTRA.clinicVisit = [];
+EV_EXTRA.daylily[0].play = 'lily'; EV_EXTRA.dongfeng[0].play = 'rice'; EV_EXTRA.healthBus[0].play = 'ride';
+EV.forEach(e => (EV_EXTRA[e.id] || []).forEach((x, i) => Object.assign(e.opts[i], x)));
+FOLLOW.missedCase.opts[0].play = 'ride';
+CR.cold.npc = CR.heat.npc = { doctor: 10 }; CR.quake.npc = CR.typhoon.npc = { chief: 10 };
+const SNPC = { melon: { youth: 10 }, rice: { youth: 10 }, school: { grandma: 10, chief: 5 }, fall: { doctor: 10, grandma: 5 }, doctor: { doctor: 15 } };
+SINGLES.forEach(x => x.npc = SNPC[x.id]);
+const SPLAY = { rice: 'rice', fall: 'ride', doctor: 'ride' };
+SINGLES.forEach(x => x.play = SPLAY[x.id]);
+CR.cold.play = CR.heat.play = 'ride';
+
+/* ---------------- 難度 ---------------- */
+const DIFF = {
+  easy:   { n: '輕鬆', money: 700, stat: 40, red: 0.7, upB: 20, upP: 8,  gain: 1.15, desc: '資金較多、危機較少，適合第一次來玉里' },
+  normal: { n: '標準', money: 500, stat: 30, red: 1.0, upB: 30, upP: 10, gain: 1.0,  desc: '原汁原味的玉里一年' },
+  hard:   { n: '挑戰', money: 400, stat: 25, red: 1.4, upB: 40, upP: 15, gain: 0.8,  desc: '開銷更高、危機更頻繁、正向成效打八折' }
+};
+let chosenDiff = 'normal';
+const D = () => DIFF[S.diff || 'normal'];
+function adjEff(eff) { const o = Object.assign({}, eff), g = D().gain; ['care', 'sus'].forEach(k => { if (o[k] > 0) o[k] = Math.round(o[k] * g); }); return o; }
+
+/* ---------------- 成就 ---------------- */
+const ACH = [
+  { id: 'open', n: '開張大吉', d: '完成新手引導' },
+  { id: 'year', n: '好日子一整年', d: '完整經營 1月～12月' },
+  { id: 'five', n: '五大建設到齊', d: '五種建築都至少 Lv.1' },
+  { id: 'max', n: '百年老店', d: '任一建築升到 Lv.4' },
+  { id: 'allmax', n: '縱谷新地標', d: '五種建築全部 Lv.4' },
+  { id: 'nodmg', n: '風雨無阻', d: '一整年沒有承受任何災損' },
+  { id: 'climate', n: '氣候守護者', d: '化解一次寒流或暑熱' },
+  { id: 'rich', n: '千金社企', d: '營運資金達到 2000' },
+  { id: 'friend', n: '在地好朋友', d: '任一人物好感達到 80' },
+  { id: 'allfriends', n: '小鎮的大家', d: '四位人物好感都達到 80' },
+  { id: 'syn4', n: '全面加乘', d: '同時啟動四種建築加乘' },
+  { id: 'hard', n: '挑戰成功', d: '以挑戰難度完整經營一年' },
+  { id: 'endings', n: '玉里百態', d: '收集全部 12 種結局' },
+  { id: 'minis', n: '玉里生活達人', d: '三種小遊戲都拿到三顆星' }
+];
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+const ACH_DONE = new Set(store.get('yuli_ach', []));
+const END_SEEN = new Set(store.get('yuli_end', []));
+const achQ = []; let achBusy = false;
+function unlock(id) {
+  if (ACH_DONE.has(id)) return;
+  ACH_DONE.add(id); store.set('yuli_ach', [...ACH_DONE]);
+  achQ.push(ACH.find(a => a.id === id)); if (!achBusy) nextAch();
+}
+function nextAch() {
+  const a = achQ.shift(); if (!a) { achBusy = false; return; }
+  achBusy = true; const p = $('#achPop');
+  p.innerHTML = `${ICON.medal}<div><div style="font-size:11px;font-weight:900;color:#7D8C69">解鎖成就</div><div style="font-size:14.5px;font-weight:900">${a.n}</div><div style="font-size:11px;font-weight:700">${a.d}</div></div>`;
+  p.classList.add('on'); SFX.play('ach');
+  setTimeout(() => { p.classList.remove('on'); setTimeout(nextAch, 500); }, 2400);
+}
+
+/* ---------------- 音效（WebAudio 即時合成，無外部檔案）---------------- */
+const SFX = {
+  mode: store.get('yuli_sound2', 'all'), get on() { return this.mode !== 'off'; }, ctx: null,
+  init() {
+    if (this.ctx) { if (this.ctx.state === 'suspended') this.ctx.resume(); return; }
+    try { this.ctx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { this.ctx = null; }
+    if (this.ctx && this.mode === 'all') BGM.start();
+  },
+  noise(dur, vol = .1, at = 0, freq = 1200, type = 'bandpass') {
+    const c = this.ctx, t0 = c.currentTime + at;
+    if (!this.nb) { const n = c.sampleRate; this.nb = c.createBuffer(1, n, n); const d = this.nb.getChannelData(0); for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1; }
+    const src = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+    src.buffer = this.nb; f.type = type; f.frequency.value = freq;
+    g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vol, t0 + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    src.connect(f); f.connect(g); g.connect(this.out()); src.start(t0); src.stop(t0 + dur + .05);
+  },
+  out() { if (!this.master) { this.master = this.ctx.createGain(); this.master.gain.value = 1; this.master.connect(this.ctx.destination); } return this.master; },
+  tone(f, dur, type = 'sine', vol = .12, at = 0, f2) {
+    const c = this.ctx, t0 = c.currentTime + at, o = c.createOscillator(), g = c.createGain();
+    o.type = type; o.frequency.setValueAtTime(f, t0);
+    if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + dur);
+    g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vol, t0 + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g); g.connect(this.out()); o.start(t0); o.stop(t0 + dur + 0.05);
+  },
+  play(n) {
+    if (!this.on) return; this.init(); if (!this.ctx) return;
+    try {
+      const T = (...a) => this.tone(...a);
+      switch (n) {
+        case 'coin': T(988, .09, 'triangle', .13); T(1319, .18, 'triangle', .13, .07); break;
+        case 'upgrade': [523, 659, 784, 1047].forEach((f, i) => T(f, .16, 'triangle', .12, i * .07)); break;
+        case 'alarm': [0, .3, .6].forEach(d => { T(660, .14, 'triangle', .09, d); T(880, .14, 'triangle', .09, d + .15); }); this.noise(.5, .05, 0, 400, 'lowpass'); break;
+        case 'pop': T(620, .07, 'sine', .1, 0, 1240); break;
+        case 'open': this.noise(.16, .06, 0, 2200, 'bandpass'); T(520, .09, 'triangle', .05, .03); break;
+        case 'tab': T(560, .04, 'triangle', .07); break;
+        case 'swish': this.noise(.16, .13, 0, 3200, 'highpass'); break;
+        case 'chirp': [0, .09, .18].forEach(d => T(2300, .06, 'sine', .05, d, 3300)); break;
+        case 'honk': T(440, .12, 'square', .045); T(440, .14, 'square', .045, .17); break;
+        case 'thud': this.noise(.22, .22, 0, 280, 'lowpass'); T(130, .22, 'sine', .16, 0, 55); break;
+        case 'beep': T(660, .12, 'square', .045); break;
+        case 'go': T(990, .28, 'square', .05); T(1320, .28, 'triangle', .05, .02); break;
+        case 'star': { const i = arguments[1] || 0; T([1047, 1319, 1568][i] || 1568, .3, 'triangle', .11); T(([1047, 1319, 1568][i] || 1568) * 2, .18, 'sine', .04, .04); break; }
+        case 'nope': T(260, .12, 'triangle', .07, 0, 200); break;
+        case 'warn': T(440, .14, 'square', .06); T(440, .14, 'square', .06, .2); break;
+        case 'build': this.noise(.18, .14, 0, 350, 'lowpass'); T(160, .16, 'sine', .12, 0, 90); [523, 659, 784, 1047].forEach((f, i) => T(f, .16, 'triangle', .1, .12 + i * .07)); break;
+        case 'flip': this.noise(.28, .06, 0, 2600, 'bandpass'); break;
+        case 'tick': T(1500, .03, 'triangle', .04); break;
+        case 'click': T(700, .05, 'sine', .08); break;
+        case 'ok': T(660, .08, 'sine', .1); T(880, .14, 'sine', .1, .06); break;
+        case 'bad': T(300, .32, 'sawtooth', .05, 0, 170); break;
+        case 'month': this.noise(.28, .05, 0, 2600, 'bandpass'); [392, 494, 587, 784].forEach((f, i) => T(f, .8, 'sine', .055, .1 + i * .08)); break;
+        case 'gift': T(784, .12, 'triangle', .11); T(1047, .2, 'triangle', .11, .1); break;
+        case 'ach': [784, 988, 1175, 1568].forEach((f, i) => T(f, .22, 'triangle', .11, i * .09)); break;
+        case 'end': [523, 659, 784, 1047, 784, 1047].forEach((f, i) => T(f, .35, 'sine', .09, i * .16)); break;
+      }
+    } catch (e) {}
+  }
+};
+
+/* ---------------- 背景音樂與環境音（即時合成）---------------- */
+const BGM = {
+  timer: null, step: 0, next: 0,
+  MEL: [0, null, 2, null, 3, 2, null, 0, 1, null, 3, null, 4, 3, 2, null, 2, null, 4, null, 5, 4, 3, null, 3, 2, 1, null, 0, null, null, null],
+  NOTES: [523, 587, 659, 784, 880, 1047],
+  BASS: [262, 220, 175, 196],
+  start() { if (this.timer || !SFX.ctx) return; this.next = SFX.ctx.currentTime + .15; this.timer = setInterval(() => this.tick(), 120); },
+  stop() { clearInterval(this.timer); this.timer = null; },
+  tick() {
+    const c = SFX.ctx; if (!c || SFX.mode !== 'all' || document.hidden) return;
+    while (this.next < c.currentTime + .35) {
+      const at = this.next - c.currentTime, i = this.step % 32, n = this.MEL[i];
+      if (n != null) SFX.tone(this.NOTES[n], .3, 'triangle', .028, at);
+      if (i % 8 === 0) SFX.tone(this.BASS[(this.step / 8 | 0) % 4], 1.3, 'sine', .035, at);
+      if (i % 8 === 4) SFX.tone(this.BASS[(this.step / 8 | 0) % 4] * 1.5, .9, 'sine', .018, at);
+      // 季節環境音
+      if (i % 16 === 7 && Math.random() < .5) {
+        const sea = seasonOf(S.month || 0);
+        if (sea === 'spring' || sea === 'autumn') [0, .1, .2].forEach(d => SFX.tone(2600, .05, 'sine', .018, at + d, 3400));
+        else if (sea === 'summer') SFX.noise(.9, .012, at, 5200, 'bandpass');
+        else SFX.noise(1.4, .02, at, 500, 'lowpass');
+      }
+      this.next += .34; this.step++;
+    }
+  }
+};
+document.addEventListener('visibilitychange', () => { if (!SFX.ctx) return; document.hidden ? SFX.ctx.suspend() : SFX.ctx.resume(); });
+
+/* ---------------- 狀態 ---------------- */
+const S = {};
+let persistentDisasters = [];   // 跨回合、尚未花金幣解決的災害（每回合必須重繪）
+let climateResolved = false;    // 一旦解決過寒流或暑熱，整局不再觸發氣候事件
+let uid = 0;
+function initState() {
+  const d = DIFF[chosenDiff];
+  Object.assign(S, {
+    diff: chosenDiff, money: d.money, care: d.stat, sus: d.stat, month: 0,
+    lv: { elder: 0, clinic: 0, workshop: 0, fishery: 0, cohouse: 0 },
+    bubbles: [], monthLog: [], history: [], usedEv: [],
+    lastRedMonth: -99, lastSingle: null, gameOver: false, ended: false,
+    confirmSkip: false, busy: false, displayMoney: d.money,
+    npc: { chief: 30, grandma: 30, youth: 30, doctor: 30 }, gifted: {}, follow: [],
+    damaged: false, mIn: 0, mOut: 0, snap: { care: d.stat, sus: d.stat }
+  });
+  persistentDisasters = [];
+  climateResolved = false;
+}
+const totalLv = () => BKEYS.reduce((s, k) => s + S.lv[k], 0);
+const builtCount = () => BKEYS.filter(k => S.lv[k] >= 1).length;
+const upkeep = () => Math.round((D().upB + D().upP * totalLv()) * (S.npc && S.npc.youth >= 80 ? 0.7 : 1));
+const seasonOf = m => (m <= 2 || m === 12) ? 'winter' : m <= 5 ? 'spring' : m <= 8 ? 'summer' : 'autumn';
+const SEASON_NAME = { winter: '冬', spring: '春', summer: '夏', autumn: '秋' };
+function forecastHTML() {
+  if (S.month === 0) return '';
+  if (S.month === 12) return '<b>最後一個月</b>｜撐到年底就是勝利！';
+  const n = S.month + 1;
+  if (S.lastRedMonth === S.month) return `<b>${n}月預報</b>｜危機喘息期，不會出現新的紅色危機`;
+  let p = 0, kind = '';
+  if (!climateResolved) {
+    const t = { 1: ['寒流', .75], 2: ['寒流', .3], 7: ['暑熱', .75], 8: ['暑熱', .3], 9: ['暑熱', .3], 11: ['寒流', .75], 12: ['寒流', .3] }[n];
+    if (t && !persistentDisasters.some(d => d.kind === (t[0] === '寒流' ? 'cold' : 'heat'))) { kind = t[0]; p = t[1]; }
+  }
+  const other = Math.round((1 - p) * Math.min(1, .38 * D().red) * 100);
+  return `<b>${n}月預報</b>｜${p ? `${kind} ${Math.round(p * 100)}%｜` : ''}其他危機約 ${other}%`;
+}
+function addMoney(d) { S.money += d; if (d > 0) S.mIn += d; else S.mOut -= d; }
+function persistPenalty(d) {
+  if (d.kind === 'quake') return S.npc.chief >= 80 ? [{ care: -10, sus: -8 }, '（馬耀頭目協助，減半）'] : [{ care: -20, sus: -15 }, ''];
+  return S.npc.doctor >= 80 ? [{ care: -10 }, '（林醫師協助，減半）'] : [{ care: -20 }, ''];
+}
+function singlePenalty(def) {
+  const p = Object.assign({}, def.penalty);
+  if (S.npc.grandma >= 80) { for (const k in p) p[k] = Math.round(p[k] / 2); return [p, '（阿英嬤協助，減半）']; }
+  return [p, ''];
+}
+const npcV = v => v > 0 ? Math.max(5, Math.round(v * 0.6 / 5) * 5) : v;
+function applyNpc(d) {
+  if (!d) return;
+  const msgs = [];
+  for (const k in d) {
+    const v = npcV(d[k]), before = S.npc[k]; S.npc[k] = clamp(before + v, 0, 100);
+    msgs.push(`${NPC[k].name}好感 ${v > 0 ? '+' : ''}${v}`);
+    if (before < 60 && S.npc[k] >= 60 && !S.gifted[k] && S.month > 0) { S.gifted[k] = true; setTimeout(() => spawnGift(k), 1200); }
+    if (before < 80 && S.npc[k] >= 80) { setTimeout(() => toast(`${NPC[k].name}挺你到底！${NPC[k].passive}`), 2600); unlock('friend'); }
+  }
+  if (NPC_KEYS.every(k => S.npc[k] >= 80)) unlock('allfriends');
+  setTimeout(() => toast(msgs.join('、')), 650);
+}
+function spawnGift(k) {
+  if (S.gameOver) return;
+  const [x, y] = placeIn(NPC[k].loc);
+  S.bubbles.push({ id: ++uid, type: 'gift', npc: k, x, y, fresh: true });
+  renderBubbles(); SFX.play('gift');
+  toast(`${NPC[k].name}有話想跟你說`);
+}
+
+const monthLabel = m => m === 0 ? '創立初期' : `${m}月`;
+
+/* ---------------- 地圖 SVG ---------------- */
+function mapSVG() {
+  const X = p => p * MAP_W / 100, Y = p => p * MAP_H / 100;
+  let pad = '';
+  for (let y = 26; y < 480; y += 19) {
+    for (let x = 104; x < 300; x += 25) {
+      const s = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453; const r = s - Math.floor(s);
+      if (r < 0.35) continue;
+      const riverX = 262 + Math.sin(y / 60) * 10;
+      if (Math.abs(x + 10 - riverX) < 22) continue;
+      if (x > 150 && x < 205 && y > 225 && y < 275) continue;
+      pad += `<rect x="${x}" y="${y}" width="20" height="14" rx="3" class="pd ${r > 0.7 ? 'pa' : 'pb'}" transform="rotate(${(r - 0.5) * 8} ${x + 10} ${y + 7})"/>`;
+    }
+  }
+  let daylily = '<g id="daylily">';
+  for (let i = 0; i < 32; i++) {
+    const a = Math.sin(i * 91.7) * 1000, r1 = a - Math.floor(a), b2 = Math.sin(i * 37.3) * 1000, r2 = b2 - Math.floor(b2);
+    daylily += `<circle cx="${(274 + r1 * 64).toFixed(1)}" cy="${(94 + r2 * 92).toFixed(1)}" r="${(2.2 + r1 * 1.6).toFixed(1)}" fill="#E5A952" stroke="#6E473B" stroke-width="1"/>`;
+  }
+  daylily += '</g>';
+  const car = (fill, rev, dur) => `<g><g><rect x="-7" y="-4.5" width="14" height="9" rx="3" fill="${fill}" stroke="#6E473B" stroke-width="1.6"/><rect x="1" y="-3" width="4" height="6" rx="1" fill="#FFFDF6" stroke="#6E473B" stroke-width="1"/></g><animateMotion dur="${dur}s" repeatCount="indefinite" rotate="${rev ? 'auto-reverse' : 'auto'}" ${rev ? 'keyPoints="1;0" keyTimes="0;1" calcMode="linear"' : ''}><mpath href="#road" xlink:href="#road"/></animateMotion></g>`;
+  const label = (px, py, text, fill = '#FFFDF6') => {
+    const w = text.length * 11 + 16;
+    return `<g transform="translate(${X(px)},${Y(py)})"><rect x="${-w / 2}" y="-10" width="${w}" height="20" rx="10" fill="${fill}" stroke="#6E473B" stroke-width="2"/>
+      <text y="4.2" text-anchor="middle" font-size="11" font-weight="900" fill="#6E473B">${text}</text></g>`;
+  };
+  const tinyHouse = (x, y, c) => `<g transform="translate(${x},${y})" stroke="#6E473B" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 6V-1L0-6 6-1V6Z" fill="${c}"/></g>`;
+  const ridges = [[30, 70], [55, 120], [25, 175], [60, 230], [30, 300], [58, 360], [28, 420], [55, 470]]
+    .map(([x, y]) => `<path d="M${x - 16} ${y + 8}L${x} ${y - 10}L${x + 16} ${y + 8}" fill="none" stroke="#5F6E4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>`).join('');
+  const ridgesE = [[350, 60], [335, 230], [352, 300], [338, 380], [352, 450]]
+    .map(([x, y]) => `<path d="M${x - 13} ${y + 7}L${x} ${y - 8}L${x + 13} ${y + 7}" fill="none" stroke="#5F6E4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>`).join('');
+  return `<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="none" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif">
+  <defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></defs>
+  <rect x="3" y="3" width="${MAP_W - 6}" height="${MAP_H - 6}" rx="24" fill="#F4EEDD" stroke="#6E473B" stroke-width="3"/>
+  <g filter="url(#rough)">
+    <path d="M6 24Q6 6 24 6H72Q98 46 78 84Q102 124 82 164Q106 212 86 252Q110 300 88 340Q108 390 86 430Q100 468 84 494H24Q6 494 6 476Z" class="mtW"/>
+    <path d="M374 24Q374 6 356 6H322Q300 52 318 92Q294 140 316 190Q298 242 318 292Q296 342 316 392Q298 442 318 494H356Q374 494 374 476Z" class="mtE"/>
+    ${ridges}${ridgesE}
+    ${pad}
+    <path d="M152 12C204 6 252 12 292 32C318 84 326 152 316 222C326 302 318 380 298 440C268 482 220 492 172 488C122 482 86 450 76 400C66 330 74 262 84 192C90 122 104 44 152 12Z" fill="none" stroke="#6E473B" stroke-width="2" stroke-dasharray="7 6" opacity=".7"/>
+    <path d="M246 500C238 452 270 420 258 380C246 340 268 300 262 260C256 222 280 182 272 142C266 102 290 62 302 32C308 16 322 8 334 2" fill="none" stroke="#B9C4A7" stroke-width="15" stroke-linecap="round"/>
+    <path d="M246 500C238 452 270 420 258 380C246 340 268 300 262 260C256 222 280 182 272 142C266 102 290 62 302 32C308 16 322 8 334 2" fill="none" stroke="#F7F3E8" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" class="flow"/>
+    <path id="road" d="M166 500C172 440 160 400 166 350C172 300 172 270 175 230C178 180 170 130 176 80C180 40 178 20 182 2" fill="none" stroke="#6E473B" stroke-width="3" stroke-dasharray="11 7" stroke-linecap="round" opacity=".85"/>
+    <g transform="translate(304,128)" stroke="#6E473B" stroke-width="2.5" stroke-linejoin="round"><path d="M-30 18L0-16 30 18Z" fill="#7D8C69"/><path d="M-10-4L0-16 10-4 4 0 0-4-4 0Z" fill="#F7F3E8"/>
+      <circle cx="-14" cy="12" r="3" fill="#E5A952" stroke-width="1.5"/><circle cx="-4" cy="9" r="3" fill="#E5A952" stroke-width="1.5"/><circle cx="8" cy="12" r="3" fill="#E5A952" stroke-width="1.5"/><circle cx="16" cy="14" r="3" fill="#E5A952" stroke-width="1.5"/></g>
+    ${daylily}
+    ${tinyHouse(162, 238, '#F7F3E8')}${tinyHouse(176, 244, '#E5A952')}${tinyHouse(190, 236, '#F7F3E8')}${tinyHouse(170, 258, '#F7F3E8')}${tinyHouse(186, 256, '#E5A952')}
+    ${tinyHouse(190, 410, '#F7F3E8')}${tinyHouse(204, 420, '#E5A952')}${tinyHouse(222, 412, '#F7F3E8')}
+    ${tinyHouse(72, 192, '#E5A952')}${tinyHouse(104, 186, '#F7F3E8')}
+    <g stroke="#7D8C69" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M196 56q6-5 12 0t12 0"/><path d="M200 66q6-5 12 0t12 0"/></g>
+  </g>
+  <g transform="translate(166,350)"><rect x="-15" y="-10" width="30" height="20" rx="6" fill="#6E473B"/><text y="4.5" text-anchor="middle" font-size="11" font-weight="900" fill="#F7F3E8">台9</text></g>
+  <text x="250" y="315" font-size="11" font-weight="900" fill="#5F6E4E" transform="rotate(-82 250 315)">秀姑巒溪</text>
+  <text x="44" y="292" font-size="10" font-weight="900" fill="#F7F3E8" opacity=".9" transform="rotate(-90 44 292)">中央山脈</text>
+  <text x="352" y="180" font-size="10" font-weight="900" fill="#F7F3E8" opacity=".9" transform="rotate(90 352 180)">海岸山脈</text>
+  ${car('#E5A952', false, 17)}${car('#F7F3E8', true, 23)}
+  ${label(46, 61, '市區中心')}${label(22, 43, '織羅部落')}${label(56, 7, '三民湧泉區')}${label(80, 37, '赤科山')}${label(56, 92, '樂合／觀音偏鄉聚落')}
+  <g transform="translate(28,468)"><circle r="15" fill="#FFFDF6" stroke="#6E473B" stroke-width="2"/><path d="M0-10L5 4 0 1-5 4Z" fill="#B85D43" stroke="#6E473B" stroke-width="1.5" stroke-linejoin="round"/><text y="12" text-anchor="middle" font-size="7" font-weight="900" fill="#6E473B">N</text></g>
+  <g transform="translate(318,478)"><rect x="-50" y="-9" width="100" height="18" rx="9" fill="#FFFDF6" stroke="#6E473B" stroke-width="1.5"/><text y="3.8" text-anchor="middle" font-size="9.5" font-weight="900" fill="#6E473B">玉里鎮・約 252 km²</text></g>
+  </svg>`;
+}
+
+/* ---------------- 版面 ---------------- */
+function sizeMap() {
+  const a = $('#mapArea').getBoundingClientRect();
+  const w = Math.max(160, Math.min(a.width - 8, (a.height - 4) * MAP_W / MAP_H));
+  const wrap = $('#mapWrap');
+  wrap.style.width = w + 'px';
+  wrap.style.height = (w * MAP_H / MAP_W) + 'px';
+}
+function fillIcons(root = document) {
+  root.querySelectorAll('[data-ic]').forEach(el => { el.innerHTML = ICON[el.dataset.ic]; el.style.display = 'inline-flex'; });
+  root.querySelectorAll('[data-logo-slot]').forEach(el => { if (!el.dataset.img) el.innerHTML = ICON.logo; });
+}
+function tryLogoPng() {
+  const probe = new Image();
+  probe.onload = () => document.querySelectorAll('[data-logo-slot]').forEach(slot => {
+    slot.dataset.img = '1'; slot.innerHTML = '';
+    const im = new Image(); im.src = 'yuli-logo.png'; im.alt = '玉見好日子'; im.style.cssText = 'width:100%;height:100%;object-fit:contain';
+    slot.appendChild(im);
+  });
+  probe.src = 'yuli-logo.png';
+}
+
+/* ---------------- HUD ---------------- */
+function updateHUD(skipMoney) {
+  if (!skipMoney) { S.displayMoney = S.money; $('#moneyVal').textContent = S.money; }
+  $('#moneyVal').classList.toggle('low', S.displayMoney < 150);
+  $('#careVal').textContent = S.care; $('#susVal').textContent = S.sus;
+  $('#careBar').style.width = S.care + '%'; $('#susBar').style.width = S.sus + '%';
+  $('#careVal').classList.toggle('low', S.care <= 20); $('#susVal').classList.toggle('low', S.sus <= 20);
+  $('#careBar').style.background = S.care <= 20 ? '#B85D43' : '#7D8C69';
+  $('#susBar').style.background = S.sus <= 20 ? '#B85D43' : '#E5A952';
+  const sea = seasonOf(S.month), mw = $('#mapWrap');
+  mw.dataset.season = sea; mw.dataset.m = S.month;
+  $('#timeLbl').textContent = S.month === 0 ? '創立初期（新手引導）' : `${S.month}月・${SEASON_NAME[sea]}`;
+  const fc = forecastHTML(), fe = $('#forecast');
+  fe.innerHTML = fc; fe.style.display = fc ? 'block' : 'none';
+  if (S.money >= 2000) unlock('rich');
+  renderBar(); updateAct();
+}
+function bump(el) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
+function centerOf(el) { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }
+function floatText(x, y, text, color) {
+  const d = document.createElement('div'); d.className = 'floatTxt';
+  d.style.left = x + 'px'; d.style.top = y + 'px'; d.style.color = color; d.textContent = text;
+  $('#fx').appendChild(d); setTimeout(() => d.remove(), 1500);
+}
+function statFloat(key, delta) {
+  if (!delta) return;
+  const el = { money: '#moneyVal', care: '#careVal', sus: '#susVal' }[key];
+  const [x, y] = centerOf($(el));
+  floatText(x, y + 4, (delta > 0 ? '+' : '') + delta, delta > 0 ? '#56683F' : '#B85D43');
+  bump($(el));
+}
+function changeStats(eff, silent) {
+  if (eff.money) addMoney(eff.money);
+  if (eff.care) S.care = clamp(S.care + eff.care, 0, 100);
+  if (eff.sus) S.sus = clamp(S.sus + eff.sus, 0, 100);
+  updateHUD();
+  if (!silent) ['money', 'care', 'sus'].forEach((k, i) => eff[k] && setTimeout(() => statFloat(k, eff[k]), i * 120));
+}
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('on'), 1600); }
+
+/* ---------------- 底部建設列 ---------------- */
+function bldCost(k) { return (tut.active && tut.step === 0 && k === 'elder') ? 200 : COSTS[S.lv[k]]; }
+function renderBar() {
+  const bar = $('#bldBar');
+  if (!bar.children.length) {
+    BKEYS.forEach(k => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'bbtn'; b.id = 'bbtn-' + k;
+      b.innerHTML = `<div class="ubadge">可解鎖</div><div class="bwrap"><div class="ic">${ICON[k]}</div><div class="nm">${BLD[k].name}</div><div class="lv"></div><div class="cost"></div></div>`;
+      b.addEventListener('click', () => tryBuild(k));
+      bar.appendChild(b);
+    });
+  }
+  const playable = (!S.gameOver && S.month > 0) || (tut.active && tut.step === 0);
+  BKEYS.forEach(k => {
+    const b = $('#bbtn-' + k), lv = S.lv[k], w = b.querySelector('.bwrap');
+    // 未建造：灰白；已建造：實色
+    w.classList.toggle('grayscale', lv === 0); w.classList.toggle('opacity-60', lv === 0);
+    const cost = lv < 4 ? bldCost(k) : 0;
+    const afford = lv < 4 && S.money >= cost && playable && (!tut.active || k === 'elder');
+    b.classList.toggle('canbuild', lv === 0 && afford);
+    b.querySelector('.ubadge').style.display = lv === 0 && afford ? 'block' : 'none';
+    b.classList.toggle('canup', lv >= 1 && afford);
+    b.querySelector('.lv').textContent = lv === 0 ? '尚未建造' : `Lv.${lv}`;
+    const c = b.querySelector('.cost');
+    if (lv >= 4) { c.textContent = '已滿級'; c.className = 'cost max'; }
+    else { c.textContent = `${lv === 0 ? '建造' : '升級'} ${cost}`; c.className = 'cost' + (S.money < cost ? ' no' : ''); }
+  });
+}
+function tryBuild(k) {
+  if (S.gameOver || S.busy) return;
+  if (tut.active && !(tut.step === 0 && tut.phase === 'target' && k === 'elder')) return;
+  if (!tut.active && S.month === 0) return;
+  SFX.play('click');
+  if (tut.active) tutActing();
+  openBuildModal(k);
+}
+const BDESC = {
+  elder: '讓長輩在熟悉的土地上安心終老，提供日間照顧、共餐與健康促進活動。',
+  clinic: '結合遠距醫療與接駁車，補上樂合、觀音一帶長輩就醫的缺口。',
+  workshop: '與織羅部落合作，復耕葛鬱金與金多兒筍，開發在地禮盒。',
+  fishery: '利用三民湧泉終年低溫的冷泉，發展無泥腥味的生態養殖。',
+  cohouse: '整修老宿舍，讓返鄉青年與長輩比鄰而居、互相照應。'
+};
+const LOOK = ['', '基本據點', '加上木圍籬', '煙囪升起炊煙', '金色光環與來往的人潮'];
+function effText(e) {
+  const nm = { money: '資金', care: '照護', sus: '永續' }, out = [];
+  ['money', 'care', 'sus'].forEach(k => e[k] && out.push(`${nm[k]} ${e[k] > 0 ? '+' : ''}${e[k]}`));
+  return out.join('、') || '無';
+}
+function openBuildModal(k) {
+  const B = BLD[k], lv = S.lv[k];
+  const synBefore = activeSyn().map(x => x.id);
+  const mySyn = SYN.filter(x => x.a === k || x.b === k);
+  const partner = x => BLD[x.a === k ? x.b : x.a].name;
+  if (lv >= 4) {
+    openModal({ faceBadge: true, badge: ICON[k], tag: '已達最高等級 Lv.4', title: B.name, closable: true, opts: [],
+      desc: BDESC[k] + `<div class="brows">
+        <div class="brow"><span>每月金幣產出</span><span><b>${prodOf(k)}</b></span></div>
+        <div class="brow"><span>相關加乘</span><span>${mySyn.map(x => `${x.name}（${synBefore.includes(x.id) ? '已啟動' : '還需要' + partner(x)}）`).join('<br>')}</span></div></div>` });
+    return;
+  }
+  const cost = bldCost(k), next = lv + 1, prodNow = lv ? prodOf(k) : 0;
+  S.lv[k] = next; const prodNext = prodOf(k), synAfter = activeSyn().map(x => x.id); S.lv[k] = lv;
+  const newSyn = SYN.filter(x => synAfter.includes(x.id) && !synBefore.includes(x.id));
+  const bonus = adjEff(B.bonus);
+  const upAdd = Math.round(D().upP * (S.npc.youth >= 80 ? 0.7 : 1));
+  const synTxt = mySyn.map(x => `${x.name}：${synBefore.includes(x.id) ? '已啟動' : synAfter.includes(x.id) ? '建造後啟動' : '缺' + partner(x)}`).join('<br>');
+  const rows = `<div class="brows">
+    <div class="brow"><span>等級</span><span>${lv === 0 ? '尚未建造' : 'Lv.' + lv} → <b>Lv.${next}</b></span></div>
+    <div class="brow"><span>每月金幣產出</span><span>${lv ? prodNow + ' → ' : ''}<b>${prodNext}</b></span></div>
+    <div class="brow"><span>一次性效果</span><span>${effText(bonus)}</span></div>
+    <div class="brow"><span>月底固定開銷</span><span>每月 +${upAdd} 金幣</span></div>
+    <div class="brow"><span>外觀變化</span><span>${LOOK[next]}</span></div>
+    <div class="brow"><span>相關加乘</span><span>${synTxt}</span></div></div>`
+    + (newSyn.length ? `<div class="bnew">完成後將啟動建築加乘：${newSyn.map(x => `「${x.name}」${x.desc}`).join('；')}</div>` : '')
+    + (lv === 0 && cost < COSTS[0] ? `<div class="bnew">新手優惠：原價 ${COSTS[0]} 金幣，現在只要 ${cost} 金幣！</div>` : '');
+  openModal({
+    faceBadge: true, badge: ICON[k], tag: lv === 0 ? '建造新據點' : `升級 Lv.${lv} → Lv.${next}`, title: B.name,
+    desc: BDESC[k] + rows, closable: !tut.active,
+    opts: [{ text: lv === 0 ? `確認建造（花費 ${cost} 金幣）` : `確認升級到 Lv.${next}（花費 ${cost} 金幣）`, cost,
+      chips: effChips(cost, bonus), onPick: () => doBuild(k) }]
+  });
+}
+function doBuild(k) {
+  const lv = S.lv[k]; if (lv >= 4 || S.gameOver) return;
+  const cost = bldCost(k);
+  if (S.money < cost) { toast(`營運資金不足（需要 ${cost} 金幣）`); return; }
+  addMoney(-cost); statFloat('money', -cost);
+  levelUp(k);
+  if (tut.active) tutDone(0);
+  checkFail();
+}
+function levelUp(k) {
+  const before = activeSyn().map(x => x.id);
+  S.lv[k]++;
+  S.monthLog.push({ t: 'build', name: BLD[k].name });
+  const bonus = adjEff(BLD[k].bonus);
+  changeStats(bonus, true);
+  renderBuildings(); updateHUD();
+  juiceBuild(k); SFX.play('build');
+  setTimeout(() => ['care', 'sus'].forEach(x => bonus[x] && statFloat(x, bonus[x])), 400);
+  activeSyn().filter(x => !before.includes(x.id)).forEach((x, i) =>
+    setTimeout(() => { toast(`解鎖建築加乘「${x.name}」：${x.desc}`); SFX.play('gift'); }, 1000 + i * 1800));
+  if (builtCount() === 5) unlock('five');
+  if (S.lv[k] === 4) unlock('max');
+  if (BKEYS.every(x => S.lv[x] === 4)) unlock('allmax');
+  if (activeSyn().length === 4) unlock('syn4');
+}
+
+/* ---------------- 地圖建築 ---------------- */
+function renderBuildings() {
+  const L = $('#bldLayer'); L.innerHTML = '';
+  BKEYS.forEach(k => {
+    const d = document.createElement('div'); d.className = 'bmap'; d.dataset.k = k;
+    d.style.left = BLD[k].pos[0] + '%'; d.style.top = BLD[k].pos[1] + '%';
+    const lv = S.lv[k];
+    if (lv >= 1) {
+      // 等級 >= 1：圓框內必定繪出建築彩色 SVG；等級越高外觀越豐富
+      const sz = [0, 40, 44, 48, 52][lv], m = synMult(k);
+      d.innerHTML = (lv >= 2 ? `<div class="fence">${ICON.fence}</div>` : '')
+        + `<div class="disc lv${lv}" style="width:${sz}px;height:${sz}px">${ICON[k]}</div>`
+        + (lv >= 3 ? `<div class="smoke"><i></i><i></i><i></i></div>` : '')
+        + (lv >= 4 ? `<div class="walker">${ICON.walker}</div>` : '')
+        + `<div class="lvb">Lv.${lv}</div>`
+        + (m > 1 ? `<div class="synb">+${Math.round((m - 1) * 100)}%</div>` : '');
+    } else d.innerHTML = `<div class="plot"></div>`;
+    L.appendChild(d);
+  });
+}
+function juiceBuild(k) {
+  const el = document.querySelector(`.bmap[data-k="${k}"]`); if (!el) return;
+  el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop');
+  const [x, y] = centerOf(el);
+  ['', ' r2'].forEach(c => { const r = document.createElement('div'); r.className = 'ripple' + c; r.style.left = x + 'px'; r.style.top = y + 'px'; $('#fx').appendChild(r); setTimeout(() => r.remove(), 1300); });
+  sparks(x, y, 12);
+  floatText(x, y - 26, `升級 Lv.${S.lv[k]}！`, '#6E473B');
+}
+function sparks(x, y, n) {
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('div'); s.className = 'spark';
+    const a = (i / n) * Math.PI * 2 + rnd(-.2, .2), d = rnd(26, 52);
+    s.style.left = x + 'px'; s.style.top = y + 'px';
+    s.style.setProperty('--dx', Math.cos(a) * d + 'px'); s.style.setProperty('--dy', Math.sin(a) * d + 'px');
+    $('#fx').appendChild(s); setTimeout(() => s.remove(), 700);
+  }
+}
+
+/* ---------------- 氣泡位置 ---------------- */
+function dist(a, b) { return Math.hypot(a[0] - b[0], (a[1] - b[1]) * MAP_H / MAP_W); }
+function occupied() {
+  const pts = BKEYS.map(k => BLD[k].pos);
+  BKEYS.forEach(k => { if (S.lv[k] >= 1) pts.push([BLD[k].pos[0], BLD[k].pos[1] - 10]); });
+  S.bubbles.forEach(b => pts.push([b.x, b.y]));
+  persistentDisasters.forEach(d => pts.push([d.x, d.y]));
+  LABEL_PTS.forEach(p => pts.push(p));
+  return pts;
+}
+function placeIn(zone) {
+  const [cx, cy, r] = ZONES[zone]; const occ = occupied();
+  for (let i = 0; i < 80; i++) {
+    const rr = r + Math.floor(i / 20) * 5, a = Math.random() * Math.PI * 2, d = Math.sqrt(Math.random()) * rr;
+    const x = clamp(cx + Math.cos(a) * d, 9, 91), y = clamp(cy + Math.sin(a) * d * 0.8, 13, 88);
+    if (occ.every(p => dist(p, [x, y]) >= 11)) return [x, y];
+  }
+  return [clamp(cx + rnd(-r, r), 9, 91), clamp(cy + rnd(-r, r), 13, 88)];
+}
+
+/* ---------------- 氣泡渲染（persistentDisasters 永遠重繪） ---------------- */
+function renderBubbles() {
+  const L = $('#bubbleLayer'); L.innerHTML = '';
+  const all = S.bubbles.concat(persistentDisasters.map(d => Object.assign(d, { type: 'crisis', persist: true })));
+  all.forEach(b => {
+    const el = document.createElement('div');
+    const isPin = b.type !== 'gold';
+    el.className = `bubble ${b.type} ${isPin ? 'pin' : ''} ${b.persist ? 'persist' : ''} ${b.fresh ? 'fresh' : ''}`;
+    el.dataset.bid = b.id;
+    el.style.left = b.x + '%'; el.style.top = b.y + '%';
+    const ic = b.type === 'mini' ? MINI[b.game].art : { gold: ICON.coinRice, dev: ICON.house, crisis: ICON.exclaim, gift: ICON.heart }[b.type];
+    let tag = '';
+    if (b.persist) tag = b.startMonth < S.month ? `<div class="btag">持續災損中！</div>` : `<div class="btag">持續型危機</div>`;
+    else if (b.type === 'dev' && b.ev && b.ev.isFollow) tag = `<div class="btag soft">後續發展</div>`;
+    else if (b.type === 'gift') tag = `<div class="btag soft" style="background:#7D8C69">${NPC[b.npc].name}</div>`;
+    else if (b.type === 'mini') tag = `<div class="btag soft" style="background:#E5A952;color:#6E473B">小遊戲</div>`;
+    el.innerHTML = `<div class="bob"><div class="shape">${ic}</div></div>${tag}`;
+    el.addEventListener('click', ev => { ev.stopPropagation(); onBubble(b.id, el); });
+    L.appendChild(el);
+    b.fresh = false;
+  });
+  renderDz();
+  tutReapply();
+}
+function renderDz() {
+  const L = $('#dzLayer'); L.innerHTML = '';
+  const add = (cls, x, y, html) => { const e = document.createElement('div'); e.className = 'dz ' + cls; e.style.left = x + '%'; e.style.top = y + '%'; e.innerHTML = html; L.appendChild(e); };
+  persistentDisasters.forEach(d => {
+    if (d.kind === 'cold') add('dz-cold', d.x, d.y, [[20, 24], [72, 30], [30, 74], [78, 70], [50, 12]].map(([x, y], i) => `<span style="left:${x}%;top:${y}%;animation-delay:${-i}s">${ICON.flake}</span>`).join(''));
+    else if (d.kind === 'heat') add('dz-heat', d.x, d.y, ICON.heatwave);
+    else add('dz-quake', d.x, d.y + 2, ICON.crack);
+  });
+  S.bubbles.filter(b => b.type === 'crisis').forEach(b => add('dz-single', b.x, b.y, ''));
+}
+function findBubble(id) {
+  return S.bubbles.find(b => b.id === id) || persistentDisasters.find(d => d.id === id);
+}
+function removeBubble(id) {
+  S.bubbles = S.bubbles.filter(b => b.id !== id);
+  persistentDisasters = persistentDisasters.filter(d => d.id !== id);
+  const el = document.querySelector(`.bubble[data-bid="${id}"]`); if (el) el.remove();
+  updateAct();
+}
+function onBubble(id, el) {
+  if (S.gameOver || S.busy) return;
+  if (tut.active && !(tut.phase === 'target' && tut.target === el)) return;
+  const b = findBubble(id); if (!b) return;
+  if (b.type === 'gold') collect(b, el);
+  else if (b.type === 'gift') { SFX.play('gift'); openGift(b); }
+  else if (b.type === 'mini') { SFX.play('click'); openMini(b.game, b.id, false); }
+  else if (b.type === 'dev') { if (tut.active) tutActing(); SFX.play('pop'); openDev(b); }
+  else { if (tut.active) tutActing(); alarm(); openCrisis(b); }
+}
+function openGift(b) {
+  const n = NPC[b.npc], g = n.gift;
+  openModal({ faceBadge: true, badge: n.face, tag: '人物｜' + n.role, title: `${n.name}有話想跟你說`,
+    desc: `「謝謝你為玉里做的一切！」${g.t}。`, closable: true,
+    opts: [{ text: '收下這份心意', cost: 0, chips: effChips(0, g.eff),
+      onPick: () => { removeBubble(b.id); changeStats(g.eff); S.monthLog.push({ t: 'gift', name: n.name }); SFX.play('ok'); } }] });
+}
+
+/* ---------------- 收取金幣 + 飛入特效 ---------------- */
+function collect(b, el) {
+  const [x, y] = centerOf(el.querySelector('.shape'));
+  removeBubble(b.id);
+  sparks(x, y, 10);
+  addMoney(b.amount); SFX.play('coin');
+  S.monthLog.push({ t: 'income', amount: b.amount });
+  const n = Math.floor(b.amount / 20);   // 每 20 金幣一顆
+  flyCoins(x, y, n, () => { S.displayMoney = S.money; $('#moneyVal').textContent = S.money; bump($('#moneyVal')); });
+  const [mx, my] = centerOf($('#moneyVal'));
+  setTimeout(() => floatText(mx + 10, my + 4, '+' + b.amount, '#56683F'), n ? 500 : 0);
+  updateHUD(true);
+  if (tut.active) tutDone(1);
+}
+function flyCoins(x, y, n, done) {
+  if (n <= 0) { done(); return; }
+  const [tx, ty] = centerOf($('#moneyVal'));
+  let landed = 0;
+  for (let i = 0; i < n; i++) {
+    setTimeout(() => {
+      const d = document.createElement('div'); d.className = 'coin-dot'; $('#fx').appendChild(d);
+      const sx = x + rnd(-8, 8), sy = y + rnd(-8, 8), dur = 620 + rnd(0, 220), h = 70 + rnd(0, 70), t0 = performance.now();
+      const step = now => {
+        const p = Math.min(1, (now - t0) / dur);
+        const e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+        const cx = sx + (tx - sx) * e, cy = sy + (ty - sy) * e - h * 4 * p * (1 - p);
+        d.style.transform = `translate(${cx - 5}px,${cy - 5}px) scale(${1 - .45 * p})`;
+        if (p < 1) requestAnimationFrame(step);
+        else { d.remove(); landed++; SFX.play('tick'); if (landed === 1 || landed === n) done(); }
+      };
+      requestAnimationFrame(step);
+    }, i * 55);
+  }
+}
+
+/* ---------------- 紅色警示（點開紅色事件才觸發）---------------- */
+function alarm() {
+  const app = $('#app'), f = $('#redFlash');
+  app.classList.remove('shake'); void app.offsetWidth; app.classList.add('shake');
+  f.classList.remove('on'); void f.offsetWidth; f.classList.add('on');
+  SFX.play('alarm');
+}
+$('#app').addEventListener('animationend', e => { if (e.target.id === 'app') e.target.classList.remove('shake'); });
+
+/* ---------------- 事件視窗 ---------------- */
+function effChips(cost, eff, bld, npc) {
+  const out = [];
+  if (cost > 0) out.push(`<span class="chip cost">花費 ${cost} 金幣</span>`);
+  const nm = { money: '資金', care: '照護', sus: '永續' };
+  ['money', 'care', 'sus'].forEach(k => {
+    const v = eff && eff[k]; if (!v) return;
+    out.push(`<span class="chip ${v > 0 ? 'pos' : 'neg'}">${nm[k]} ${v > 0 ? '+' : ''}${v}</span>`);
+  });
+  if (bld) out.push(`<span class="chip bld">【${BLD[bld].name}】等級 +1</span>`);
+  if (npc) for (const k in npc) out.push(`<span class="chip npc">${NPC[k].name} 好感 ${npcV(npc[k]) > 0 ? '+' : ''}${npcV(npc[k])}</span>`);
+  if (!out.length) out.push(`<span class="chip">無增減</span>`);
+  return out.join('');
+}
+function optCost(o) { return o.costBld ? Math.round(COSTS[S.lv[o.costBld]] * 0.8 / 10) * 10 : (o.cost || 0); }
+function openModal({ red, badge, tag, title, desc, warn, opts, closable, faceBadge }) {
+  const card = $('#mcard');
+  card.className = 'mcard' + (red ? ' red' : '') + (opts.length === 1 ? ' single' : '');
+  card.innerHTML = `
+    <div class="mhead">
+      <div class="mbadge${faceBadge ? ' face' : ''}" style="background:${faceBadge ? '#FBF8F0' : red ? '#B85D43' : '#6E473B'}">${badge}</div>
+      <div><span class="mtag" style="${red ? 'background:#B85D43' : ''}">${tag}</span><div class="mtitle">${title}</div></div>
+    </div>
+    <div class="mdesc">${desc}</div>
+    ${warn ? `<div class="mwarn">${warn}</div>` : ''}
+    <div class="opts"></div>
+    ${closable ? `<div class="mfoot"><button type="button" id="mClose">${opts.length ? '稍後再決定' : '關閉'}</button></div>` : '<div style="height:10px"></div>'}`;
+  const box = card.querySelector('.opts');
+  opts.forEach(o => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+    const lack = o.cost > 0 && S.money < o.cost;
+    const blocked = lack || o.blocked;
+    // 預計破產提示：花費後資金、月底開銷（扣掉本月還沒收的金幣）
+    let risk = '', note = '';
+    if (o.cost > 0 && !blocked) {
+      const after = S.money - o.cost + (o.gain || 0);
+      const pend = S.bubbles.filter(x => x.type === 'gold').reduce((a, x) => a + x.amount, 0);
+      const up = S.month > 0 ? upkeep() : 0;
+      if (after <= 0) risk = 'bust';
+      else if (after + pend - up <= 0) risk = 'month';
+      o._risk = { risk, after, pend, up, cost: o.cost, gain: o.gain || 0 };
+      if (!risk) note = `<div class="after">花費後剩 ${after} 金幣${after + pend - up < 80 ? '（月底扣完開銷所剩不多）' : ''}</div>`;
+    }
+    b.innerHTML = `${risk ? `<span class="bustTag">${risk === 'bust' ? '會立即破產' : '月底會破產'}</span>` : ''}<div class="ot">${o.text}</div><div>${o.chips}</div>${note}${lack ? `<div class="nomoney">資金不足（目前 ${S.money} 金幣，還差 ${o.cost - S.money}）</div>` : ''}${o.blocked ? `<div class="nomoney">${o.blocked}</div>` : ''}`;
+    if (risk) b.classList.add('risky');
+    if (blocked) { b.disabled = true; b.classList.add('opacity-50', 'grayscale', 'cursor-not-allowed'); }
+    else b.addEventListener('click', () => {
+      if (risk) { showBust(o._risk, () => { closeModal(); o.onPick(); }); return; }
+      closeModal(); o.onPick();
+    });
+    box.appendChild(b);
+  });
+  if (closable) card.querySelector('#mClose').addEventListener('click', closeModal);
+  if (box.querySelector('.risky')) box.insertAdjacentHTML('afterbegin', `<div class="bustBanner">${ICON.exclaim}<span>注意：有選項會讓社企<b>破產</b>，遊戲將直接結束</span></div>`);
+  $('#modal').classList.add('show'); SFX.play(box.querySelector('.risky') ? 'warn' : 'open');
+}
+/* ---------------- 破產警告視窗（獨立、強烈）---------------- */
+function showBust(info, go) {
+  const d = $('#bustDlg'), month = info.risk !== 'bust', proj = month ? info.after + info.pend - info.up : info.after;
+  const msg = info.risk === 'next'
+    ? '進入下個月時要支付月底固定開銷，資金會變成負數，社企會<b>立刻倒閉</b>，遊戲結束。'
+    : info.risk === 'bust'
+      ? '這筆花費會讓營運資金歸零，社企會<b>立刻倒閉</b>，遊戲直接結束。'
+      : '花完之後，月底的固定開銷會讓資金變成負數，社企會在<b>月底倒閉</b>，遊戲結束。';
+  d.innerHTML = `<div class="bcard"><div class="bicon">${ICON.exclaim}</div>
+    <h3>等一下！這樣會破產</h3><p>${msg}</p>
+    <div class="bcalc">
+      <div><span>目前資金</span><b>${S.money}</b></div>
+      ${info.cost ? `<div><span>這次花費</span><b class="neg">−${info.cost}</b></div>` : ''}
+      ${info.gain ? `<div><span>這次收入</span><b>+${info.gain}</b></div>` : ''}
+      ${month && info.pend ? `<div><span>本月待收金幣</span><b>+${info.pend}</b></div>` : ''}
+      ${month ? `<div><span>月底固定開銷</span><b class="neg">−${info.up}</b></div>` : ''}
+      <div class="tot"><span>${month ? '月底預計資金' : '花費後資金'}</span><b class="neg">${proj}</b></div>
+    </div>
+    <div class="btip">${info.risk === 'next' ? '建議先收取金幣，或選擇能帶來收入的事件選項。' : '建議先收取地圖上的金幣，或改選不花錢的選項。'}</div>
+    <button type="button" class="bigbtn" id="bustNo">我再想想</button>
+    <button type="button" class="bustYes" id="bustYes">仍要執行（接受破產）</button></div>`;
+  d.classList.add('show'); SFX.play('alarm');
+  const f = $('#redFlash'); f.classList.remove('on'); void f.offsetWidth; f.classList.add('on');
+  $('#bustNo').onclick = () => { d.classList.remove('show'); SFX.play('tab'); };
+  $('#bustYes').onclick = () => { d.classList.remove('show'); go(); };
+}
+function closeModal() { $('#modal').classList.remove('show'); $('#modal').style.zIndex = ''; }
+
+function openDev(b) {
+  const ev = b.ev;
+  openModal({
+    red: false, badge: ICON.house,
+    tag: ev.isFollow ? `後續發展｜${LOCNAME[ev.loc]}` : `${LOCNAME[ev.loc]}｜發展與文化永續投資`,
+    title: ev.title, desc: ev.desc, closable: !tut.active,
+    opts: ev.opts.map(o => {
+      const cost = optCost(o), eff = adjEff(o.eff || {});
+      return {
+        text: o.t, cost, gain: o.play ? Math.round((eff.money || 0) * .5) : (eff.money || 0), chips: effChips(cost, eff, o.bld, o.npc) + playChip(o),
+        blocked: o.bld && S.lv[o.bld] >= 4 ? '此建築已達最高等級' : null,
+        onPick: () => {
+          removeBubble(b.id);
+          if (o.play) { if (cost) changeStats({ money: -cost }); }
+          else { const e2 = Object.assign({}, eff); if (cost) e2.money = (e2.money || 0) - cost; changeStats(e2); }
+          if (o.bld) levelUp(o.bld);
+          applyNpc(o.npc);
+          if (o.follow && FOLLOW[o.follow]) S.follow.push({ m: S.month + ri(2, 3), id: o.follow });
+          S.monthLog.push({ t: 'dev', name: ev.title.replace(/^後續｜/, ''), skip: !!o.skip });
+          SFX.play('ok');
+          if (tut.active) tutDone(2);
+          if (o.play) playEvent(o.play, ev.title.replace(/^後續｜/, ''), 'scale', eff);
+          checkFail();
+        }
+      };
+    })
+  });
+}
+function openCrisis(b) {
+  if (b.tut) {
+    openModal({
+      red: true, badge: ICON.exclaim, tag: LOCNAME.lehe + '｜緊急危機', title: '偏鄉長者無法即時獲得醫療資源',
+      desc: '觀音聚落的阿公半夜胸悶，最近的醫院在市區，家人沒有車，計程車也叫不到。偏鄉長輩的就醫交通，是玉里最迫切的缺口。',
+      warn: '之後遇到紅色危機若不處理，會持續或一次大幅扣減照護力、永續值。',
+      opts: [{ text: '花費 100 金幣購買第一輛偏鄉醫療接駁車，親自載阿公去看醫生', cost: 100, chips: effChips(100, { care: 12 }, null, { doctor: 10 }) + `<span class="chip npc">小遊戲：接送阿嬤看醫生</span>`,
+        onPick: () => { removeBubble(b.id); changeStats({ money: -100, care: 12 }); applyNpc({ doctor: 10 }); SFX.play('ok'); S.monthLog.push({ t: 'fix', name: '偏鄉就醫交通' }); playEvent('ride', '第一趟偏鄉接駁', 'bonus', null, () => tutDone(3)); } }]
+    });
+    return;
+  }
+  const d = b.def;
+  if (b.persist) {
+    const isClimate = d.kind === 'cold' || d.kind === 'heat';
+    const [pp, pnote] = persistPenalty(d);
+    const pTxt = `每月照護力 ${pp.care}${pp.sus ? `、永續值 ${pp.sus}` : ''}${pnote}`;
+    let warn;
+    if (d.kind === 'cold') warn = `若不處理：${pTxt}，${b.startMonth >= 11 ? '持續到年底' : '直到 3 月氣溫回暖才會退去'}。`;
+    else if (d.kind === 'heat') warn = `若不處理：${pTxt}，直到花錢處理或撐過 9 月結束。`;
+    else warn = `若不搶修：${pTxt}，這類災害永遠不會自動消失！`;
+    if (b.startMonth < S.month) warn = '此災害已持續造成損失中。' + warn;
+    openModal({
+      red: true, badge: ICON.exclaim, tag: LOCNAME[d.loc] + '｜緊急災害', title: d.title, desc: d.desc, warn,
+      opts: [
+        { text: d.fix, cost: d.cost, chips: effChips(d.cost, {}, null, d.npc) + `<span class="chip pos">危機立即解除</span>` + (d.play ? `<span class="chip npc">小遊戲：${MINI[d.play].name}</span>` : '') + (isClimate ? `<span class="chip pos">今年不再發生寒流與暑熱</span>` : ''),
+          onPick: () => {
+            removeBubble(b.id); changeStats({ money: -d.cost }); applyNpc(d.npc);
+            if (isClimate) { climateResolved = true; unlock('climate'); }
+            S.monthLog.push({ t: 'fix', name: d.short }); SFX.play('ok'); updateHUD();
+            if (d.play) playEvent(d.play, d.short + '危機', 'bonus');
+            checkFail();
+          } },
+        { text: '暫時無力處理（危機會留在地圖上）', cost: 0, chips: `<span class="chip neg">${pTxt}</span>`, onPick: () => {} }
+      ]
+    });
+  } else {
+    const [sp, snote] = singlePenalty(d);
+    openModal({
+      red: true, badge: ICON.exclaim, tag: LOCNAME[d.loc] + '｜偏鄉危機', title: d.title, desc: d.desc,
+      warn: '單次危機：本月沒有花金幣化解，月底將承受一次大幅扣點。' + snote, closable: true,
+      opts: [
+        { text: d.fix, cost: d.cost, chips: effChips(d.cost, {}, null, d.npc) + `<span class="chip pos">危機化解</span>` + (d.play ? `<span class="chip npc">小遊戲：${MINI[d.play].name}</span>` : ''),
+          onPick: () => { removeBubble(b.id); changeStats({ money: -d.cost }); applyNpc(d.npc); S.monthLog.push({ t: 'fix', name: d.short }); SFX.play('ok'); if (d.play) playEvent(d.play, d.short + '危機', 'bonus'); checkFail(); } },
+        { text: d.give, cost: 0, chips: effChips(0, sp),
+          onPick: () => { removeBubble(b.id); changeStats(sp); S.damaged = true; SFX.play('bad'); S.monthLog.push({ t: 'hit', name: d.short }); checkFail(); } }
+      ]
+    });
+  }
+}
+
+/* ---------------- 每月生成 ---------------- */
+function rollRed() {
+  const m = S.month;
+  if (S.lastRedMonth === m - 1) return null;     // 絕不連續兩個月新生成紅色
+  if (!climateResolved) {
+    let kind = null, p = 0;
+    if (m === 1) { kind = 'cold'; p = .75; } else if (m === 2) { kind = 'cold'; p = .30; }
+    else if (m === 7) { kind = 'heat'; p = .75; } else if (m === 8 || m === 9) { kind = 'heat'; p = .30; }
+    else if (m === 11) { kind = 'cold'; p = .75; } else if (m === 12) { kind = 'cold'; p = .30; }
+    if (kind && !persistentDisasters.some(d => d.kind === kind) && Math.random() < p) return { persist: true, def: CR[kind] };
+  }
+  if (Math.random() < Math.min(1, 0.38 * D().red)) {
+    const hasQuake = persistentDisasters.some(d => d.kind === 'quake');
+    if (!hasQuake && m >= 3 && Math.random() < 0.3) return { persist: true, def: (m >= 6 && m <= 10 && Math.random() < .6) ? CR.typhoon : CR.quake };
+    const pool = SINGLES.filter(s => s.id !== S.lastSingle);
+    const s = pick(pool); S.lastSingle = s.id;
+    return { persist: false, def: s };
+  }
+  return null;
+}
+function spawnMonth() {
+  S.bubbles = []; S.mIn = 0; S.mOut = 0; S.snap = { care: S.care, sus: S.sus };
+  BKEYS.forEach(k => {
+    const lv = S.lv[k]; if (lv < 1) return;
+    S.bubbles.push({ id: ++uid, type: 'gold', amount: prodOf(k), x: BLD[k].pos[0], y: BLD[k].pos[1] - 11, fresh: true });
+  });
+  const bc = builtCount();
+  let quota = bc <= 1 ? ri(2, 3) : bc <= 3 ? ri(3, 4) : ri(4, 5);
+  const red = rollRed();
+  if (red) {
+    S.lastRedMonth = S.month; quota--;
+    const [x, y] = placeIn(red.def.loc);
+    if (red.persist) persistentDisasters.push({ id: ++uid, kind: red.def.kind, def: red.def, x, y, startMonth: S.month, fresh: true });
+    else S.bubbles.push({ id: ++uid, type: 'crisis', def: red.def, x, y, fresh: true });
+  }
+  // 先前選擇的後續發展
+  const due = S.follow.filter(f => f.m <= S.month);
+  S.follow = S.follow.filter(f => f.m > S.month).concat(due.slice(2).map(f => ({ m: S.month + 1, id: f.id })));
+  due.slice(0, 2).forEach(f => {
+    const ev = FOLLOW[f.id]; const [x, y] = placeIn(ev.loc);
+    S.bubbles.push({ id: ++uid, type: 'dev', ev, x, y, fresh: true }); quota--;
+  });
+  quota = Math.max(0, quota);
+  let pool = EV.filter(e => (!e.months || e.months.includes(S.month)) && !(e.bld && S.lv[e.bld] >= 4) && !S.usedEv.includes(e.id));
+  if (pool.length < quota) { S.usedEv = []; pool = EV.filter(e => (!e.months || e.months.includes(S.month)) && !(e.bld && S.lv[e.bld] >= 4)); }
+  pool.sort(() => Math.random() - .5).sort((a, b) => (b.months ? 1 : 0) - (a.months ? 1 : 0));
+  pool.slice(0, quota).forEach(ev => {
+    S.usedEv.push(ev.id);
+    const [x, y] = placeIn(ev.loc);
+    S.bubbles.push({ id: ++uid, type: 'dev', ev, x, y, fresh: true });
+  });
+  renderBubbles(); updateHUD();
+}
+
+/* ---------------- 行動列 / 進入下個月 ---------------- */
+function updateAct() {
+  const info = $('#actInfo'), btn = $('#nextBtn');
+  if (S.month === 0) { info.innerHTML = '新手引導進行中'; btn.style.visibility = 'hidden'; return; }
+  btn.style.visibility = 'visible';
+  const pend = S.bubbles.filter(b => b.type === 'dev' || b.type === 'crisis').length + persistentDisasters.length;
+  info.innerHTML = `待處理 <b>${pend}</b> 件｜月底開銷 <b style="color:#B85D43">-${upkeep()}</b>`;
+  if (!S.confirmSkip) {
+    btn.classList.remove('warn');
+    btn.innerHTML = (S.month === 12 ? '完成年度結算' : '進入下個月') + ICON.arrow;
+  }
+}
+$('#nextBtn').addEventListener('click', () => {
+  if (S.gameOver || S.busy || tut.active || S.month === 0) return;
+  const pend = S.bubbles.filter(b => b.type === 'dev' || b.type === 'crisis').length;
+  if (pend > 0 && !S.confirmSkip) {
+    S.confirmSkip = true;
+    const btn = $('#nextBtn'); btn.classList.add('warn'); btn.innerHTML = `還有 ${pend} 個事件，再按一次略過`;
+    clearTimeout(S._cs); S._cs = setTimeout(() => { S.confirmSkip = false; updateAct(); }, 3500);
+    return;
+  }
+  clearTimeout(S._cs); S.confirmSkip = false;
+  const gold = S.bubbles.filter(b => b.type === 'gold').reduce((a, b) => a + b.amount, 0), up = upkeep();
+  if (S.money + gold - up <= 0) { showBust({ risk: 'next', after: S.money, pend: gold, up, cost: 0 }, endOfMonth); return; }
+  endOfMonth();
+});
+
+function composeSummary(log) {
+  const b = [...new Set(log.filter(a => a.t === 'build').map(a => a.name))];
+  const d = log.filter(a => a.t === 'dev' && !a.skip).map(a => `「${a.name}」`);
+  const f = log.filter(a => a.t === 'fix').map(a => a.name);
+  const mn = [...new Set(log.filter(a => a.t === 'mini').map(a => a.name))];
+  const parts = [];
+  if (mn.length) parts.push(`完成了${mn.map(x => `「${x}」`).join('、')}`);
+  if (b.length) parts.push(`建造／升級了${b.join('、')}`);
+  if (d.length) parts.push(`推動了${d.slice(0, 2).join('、')}${d.length > 2 ? `等 ${d.length} 項計畫` : ''}`);
+  if (f.length) parts.push(`化解了${f.join('、')}危機`);
+  if (!parts.length) return '上個月，你穩穩守著小鎮的日常，為下一步默默蓄積能量。';
+  const s = parts.length === 1 ? parts[0] : parts.slice(0, -1).join('、') + '，並' + parts[parts.length - 1];
+  return `上個月，你${s}，為小鎮帶來新氣象！`;
+}
+function endOfMonth() {
+  S.busy = true;
+  const notes = [];
+  let auto = 0;
+  S.bubbles.filter(b => b.type === 'gold').forEach(b => auto += b.amount);
+  if (auto) { addMoney(auto); notes.push(`未收取的建築產出 +${auto} 金幣已自動入帳`); }
+  S.bubbles.filter(b => b.type === 'gift').forEach(b => { changeStats(NPC[b.npc].gift.eff, true); notes.push(`${NPC[b.npc].name}的心意已自動收下`); });
+  let hurt = false;
+  // 未化解的單回合危機：一次扣點後消失
+  S.bubbles.filter(b => b.type === 'crisis').forEach(b => {
+    const [p, note] = singlePenalty(b.def); changeStats(p, true); hurt = true;
+    notes.push(`${b.def.short}危機未化解：${p.care ? '照護力 ' + p.care : '永續值 ' + p.sus}${note}`);
+  });
+  S.bubbles = [];
+  // 持續性災害：每回合扣點
+  persistentDisasters.forEach(d => {
+    const [p, note] = persistPenalty(d); changeStats(p, true); hurt = true;
+    notes.push(`${d.def.short}持續災損：照護力 ${p.care}${p.sus ? '、永續值 ' + p.sus : ''}${note}`);
+  });
+  if (hurt) { S.damaged = true; SFX.play('bad'); }
+  const up = upkeep(); addMoney(-up);
+  notes.push(`每月固定營運開銷 -${up} 金幣${S.npc.youth >= 80 ? '（阿哲協助，七折）' : ''}`);
+  updateHUD();
+  const report = { inc: S.mIn, out: S.mOut, dc: S.care - S.snap.care, ds: S.sus - S.snap.sus };
+  const summary = composeSummary(S.monthLog);
+  S.history.push({ m: S.month, summary });
+  S.monthLog = [];
+  if (checkFail()) return;
+  if (S.month === 12) { endGame(finalType()); return; }
+  const from = S.month; S.month++;
+  persistentDisasters = persistentDisasters.filter(d => {
+    if (d.kind === 'cold' && S.month === 3) { notes.push('氣溫回暖，寒流終於退去'); return false; }
+    if (d.kind === 'heat' && S.month >= 10) { notes.push('入秋了，暑熱逐漸消退'); return false; }
+    return true;
+  });
+  showTransition(from, S.month, summary, notes, () => spawnMonth(), report);
+}
+
+/* ---------------- 月份過場（含月底小報表）---------------- */
+function showTransition(from, to, summary, notes, mid, rep) {
+  const t = $('#trans');
+  let repHTML = '';
+  if (rep) {
+    const mx = Math.max(rep.inc, rep.out, 1), net = rep.inc - rep.out, sg = v => (v > 0 ? '+' : '') + v;
+    repHTML = `<div class="rep">
+      <div class="rrow"><span class="rl">收入</span><div class="rbar"><i style="--w:${rep.inc / mx * 100}%;background:#7D8C69"></i></div><span class="rv">+${rep.inc}</span></div>
+      <div class="rrow"><span class="rl">支出</span><div class="rbar"><i style="--w:${rep.out / mx * 100}%;background:#B85D43"></i></div><span class="rv">-${rep.out}</span></div>
+      <div class="rchips"><span class="chip ${net >= 0 ? 'pos' : 'neg'}">資金淨變化 ${sg(net)}</span><span class="chip ${rep.dc >= 0 ? 'pos' : 'neg'}">照護 ${sg(rep.dc)}</span><span class="chip ${rep.ds >= 0 ? 'pos' : 'neg'}">永續 ${sg(rep.ds)}</span></div></div>`;
+  }
+  t.innerHTML = `
+    <div class="mm"><span>${monthLabel(from)}</span><span style="color:#E5A952">${ICON.arrow}</span><span class="to">${monthLabel(to)}</span></div>
+    <div class="sum">${summary}</div>${repHTML}
+    <ul>${notes.slice(0, 4).map(n => `<li>${n}</li>`).join('')}</ul>
+    <svg class="hills" viewBox="0 0 400 100" preserveAspectRatio="none"><path d="M0 100V60Q60 20 120 55T240 45T400 50V100Z" fill="#A6B092"/><path d="M0 100V75Q80 45 170 72T400 68V100Z" fill="#7D8C69"/></svg>`;
+  t.classList.remove('show'); void t.offsetWidth; t.classList.add('show');
+  S.busy = true; SFX.play('month');
+  setTimeout(() => { mid && mid(); }, 1000);
+  setTimeout(() => { t.classList.remove('show'); S.busy = false; updateHUD(); }, 2600);
+}
+
+/* ---------------- 結局判定 ---------------- */
+function checkFail() {
+  if (S.gameOver) return true;
+  if (S.money <= 0) { endGame('money'); return true; }
+  if (S.sus <= 0) { endGame('sus'); return true; }
+  if (S.care <= 0) { endGame('care'); return true; }
+  return false;
+}
+function finalType() {
+  const band = (v, h, m) => v >= h ? 'H' : v >= m ? 'M' : 'L';
+  const mo = band(S.money, 1000, 400), su = band(S.sus, 70, 35), ca = band(S.care, 70, 35);
+  if (mo === 'H' && su === 'H' && ca === 'H') return 'miracle';
+  if (su === 'H' && ca === 'H') return 'guardian';
+  if (mo === 'H' && su === 'H') return 'green';
+  if (mo === 'H' && ca === 'H') return 'silver';
+  if (mo === 'H') return 'landlord';
+  if (su === 'L' || ca === 'L') return 'struggle';
+  if (su === 'H') return 'culture';
+  if (ca === 'H') return 'lamp';
+  return 'steady';
+}
+let rollTimer = null;
+function endGame(type) {
+  if (S.ended) return;
+  S.ended = true; S.gameOver = true; S.busy = true; S.endType = type;
+  closeModal();
+  END_SEEN.add(type); store.set('yuli_end', [...END_SEEN]);
+  const early = ['money', 'sus', 'care'].includes(type);
+  if (!early) { unlock('year'); if (!S.damaged) unlock('nodmg'); if (S.diff === 'hard') unlock('hard'); }
+  if (END_SEEN.size >= 12) unlock('endings');
+  SFX.play(early ? 'bad' : 'end');
+  setTimeout(() => showCredits(type), 800);
+}
+function showCredits(type) {
+  const E = ENDINGS[type];
+  const early = ['money', 'sus', 'care'].includes(type);
+  const lines = S.history.map(h => `<div class="mline"><b>${monthLabel(h.m)}</b>${h.summary.replace('上個月，你', '你')}</div>`).join('');
+  const blds = BKEYS.filter(k => S.lv[k] > 0).map(k => `${BLD[k].name} Lv.${S.lv[k]}`).join('、') || '尚無建築';
+  $('#rollBox').innerHTML = `<div class="roll" id="roll">
+    <div style="width:84px;height:84px;margin:0 auto" data-logo-slot></div>
+    <h2>《玉見好日子》營運紀事</h2>
+    <div style="font-size:13px;color:#7D8C69;font-weight:700">${early ? `在 ${monthLabel(S.month)} 畫下句點` : '完整走過 1月～12月'}・${D().n}難度</div>
+    ${lines}
+    <div class="mline"><b>小鎮據點</b>${blds}</div>
+    <div class="mline"><b>小鎮夥伴</b>${NPC_KEYS.map(k => `${NPC[k].name} 好感 ${S.npc[k]}`).join('、')}</div>
+    <div class="mline"><b>最終成績</b>營運資金 ${S.money}｜偏鄉照護力 ${S.care}｜青創永續值 ${S.sus}</div>
+    <h2 style="margin-top:28px">《${E.t}》</h2>
+    <div class="mline">${E.c}</div>
+    <div class="mline" style="color:#E5A952;font-weight:900">#玉見好日子 #看見花蓮玉里</div>
+  </div>`;
+  fillIcons($('#rollBox'));
+  $('#postView').style.display = 'none'; $('#skipBtn').style.display = 'block';
+  $('#endScreen').style.display = 'block';
+  requestAnimationFrame(() => $('#roll').classList.add('go'));
+  clearTimeout(rollTimer); rollTimer = setTimeout(showPostcard, 10000);
+}
+async function showPostcard() {
+  clearTimeout(rollTimer);
+  $('#rollBox').innerHTML = ''; $('#skipBtn').style.display = 'none';
+  $('#postView').style.display = 'flex';
+  try { if (document.fonts && document.fonts.ready) await document.fonts.ready; } catch (e) {}
+  drawPostcard(ENDINGS[S.endType]);
+  // 轉成圖片：手機可以直接長按儲存
+  try { const url = $('#pc').toDataURL('image/png'); $('#pcImg').src = url; $('#svImg').src = url; $('#pcImg').style.width = $('#pc').style.width; $('#pc').style.display = 'none'; $('#pcImg').style.display = 'block'; }
+  catch (e) { $('#pc').style.display = 'block'; $('#pcImg').style.display = 'none'; }
+}
+$('#skipBtn').addEventListener('click', showPostcard);
+$('#againBtn').addEventListener('click', resetGame);
+const PC_NAME = '玉見好日子_創生明信片.png';
+function pcBlob() { return new Promise(res => { try { $('#pc').toBlob(b => res(b), 'image/png'); } catch (e) { res(null); } }); }
+$('#saveBtn').addEventListener('click', () => { SFX.play('open'); $('#saveView').classList.add('show'); });
+$('#pcImg').addEventListener('click', () => { SFX.play('open'); $('#saveView').classList.add('show'); });
+$('#svClose').addEventListener('click', () => { SFX.play('tab'); $('#saveView').classList.remove('show'); });
+$('#svCopy').addEventListener('click', async () => {
+  try {
+    if (!window.ClipboardItem || !navigator.clipboard || !navigator.clipboard.write) throw new Error('no');
+    await navigator.clipboard.write([new ClipboardItem({ 'image/png': pcBlob() })]);
+    SFX.play('ok'); toast('已複製圖片，可以直接貼到 LINE 或社群');
+  } catch (e) { SFX.play('nope'); toast('這個環境不能複製，請長按明信片儲存'); }
+});
+let DLCAP = null;
+try { if (window.claude && window.claude.use) window.claude.use('downloads').then(d => { DLCAP = d; }).catch(() => {}); } catch (e) {}
+$('#svDl').addEventListener('click', async () => {
+  if (DLCAP) {
+    const b = await pcBlob();
+    try { await DLCAP.save({ filename: PC_NAME, data: b }); SFX.play('ok'); toast('明信片已儲存！'); }
+    catch (e) {
+      const c = e && e.code;
+      if (c === 'declined') toast('已取消儲存');
+      else if (c === 'rate_limited') toast('請稍等一下再試');
+      else if (c === 'host_unavailable') toast('這個 App 不能存檔，請長按明信片儲存，或改用瀏覽器開啟');
+      else toast('這裡不能下載，請長按明信片儲存');
+    }
+    return;
+  }
+  try {
+    const b = await pcBlob(); if (!b) throw new Error('no');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = PC_NAME;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    SFX.play('ok'); toast('已嘗試下載；若沒反應，請長按明信片儲存');
+  } catch (e) { SFX.play('nope'); toast('這個環境不能下載，請長按明信片儲存'); }
+});
+
+/* ---------------- Canvas 明信片（純向量，無外部圖片）---------------- */
+function drawPostcard(E) {
+  const cv = $('#pc'), g = cv.getContext('2d');
+  const portrait = window.innerWidth < 640 && window.innerHeight > window.innerWidth;
+  const W = portrait ? 900 : 1200, H = portrait ? 1320 : 800;
+  cv.width = W; cv.height = H;
+  cv.style.width = portrait ? 'min(92vw, calc((100dvh - 190px) * 0.68))' : 'min(94vw,760px)';
+  const F = '"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+  g.clearRect(0, 0, W, H);
+  g.fillStyle = '#F7F3E8'; g.fillRect(0, 0, W, H);
+  g.fillStyle = 'rgba(110,71,59,.05)';
+  for (let y = 8; y < H; y += 16) for (let x = 8; x < W; x += 16) { g.beginPath(); g.arc(x, y, 1.2, 0, 7); g.fill(); }
+  const rr = (x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+  g.lineCap = 'round'; g.lineJoin = 'round';
+  g.setLineDash([14, 10]); g.strokeStyle = '#6E473B'; g.lineWidth = 4; rr(24, 24, W - 48, H - 48, 28); g.stroke(); g.setLineDash([]);
+  // 插畫（依框大小等比例繪製）
+  const illust = (X, Y, w, h) => {
+    const P = (fx, fy) => [X + fx * w, Y + fy * h], m = Math.min(w, h);
+    g.save(); rr(X, Y, w, h, 24); g.clip();
+    g.fillStyle = '#F1EAD6'; g.fillRect(X, Y, w, h);
+    const [sx, sy] = P(.75, .2), sr = m * .1;
+    g.strokeStyle = '#E5A952'; g.lineWidth = m * .016;
+    for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; g.beginPath(); g.moveTo(sx + Math.cos(a) * sr * 1.32, sy + Math.sin(a) * sr * 1.32); g.lineTo(sx + Math.cos(a) * sr * 1.84, sy + Math.sin(a) * sr * 1.84); g.stroke(); }
+    g.fillStyle = '#E5A952'; g.strokeStyle = '#6E473B'; g.lineWidth = 6; g.beginPath(); g.arc(sx, sy, sr, 0, 7); g.fill(); g.stroke();
+    const mtn = (pts, fill) => { g.beginPath(); pts.forEach(([fx, fy], i) => { const [x, y] = P(fx, fy); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fillStyle = fill; g.fill(); g.lineWidth = 6; g.strokeStyle = '#6E473B'; g.stroke(); };
+    mtn([[-.03, .74], [.3, .36], [.5, .53], [.72, .33], [1.05, .74]], '#A6B092');
+    mtn([[-.03, .83], [.2, .6], [.43, .73], [.65, .57], [1.05, .83]], '#7D8C69');
+    g.fillStyle = '#EFE2BB'; g.fillRect(X, Y + h * .8, w, h * .2 + 2);
+    g.strokeStyle = '#E5A952'; g.lineWidth = 5;
+    for (let fy = .84; fy < 1; fy += .04) { g.beginPath(); g.moveTo(X + w * .04, Y + h * fy); g.quadraticCurveTo(X + w * .5, Y + h * (fy - .02), X + w * .96, Y + h * fy); g.stroke(); }
+    g.strokeStyle = '#B9C4A7'; g.lineWidth = m * .05; g.beginPath(); g.moveTo(...P(.83, 1.02)); g.bezierCurveTo(...P(.75, .93), ...P(.93, .87), ...P(.85, .81)); g.stroke();
+    const s = m * .34, [hx, hy] = P(.41, .88);
+    g.fillStyle = '#6E473B'; g.strokeStyle = '#6E473B'; g.lineWidth = 6;
+    g.beginPath(); g.moveTo(hx - s * .5, hy); g.lineTo(hx - s * .5, hy - s * .65); g.lineTo(hx, hy - s * 1.0); g.lineTo(hx + s * .5, hy - s * .65); g.lineTo(hx + s * .5, hy); g.closePath(); g.fill();
+    g.lineWidth = s * .09; g.beginPath(); g.moveTo(hx - s * .64, hy - s * .58); g.lineTo(hx, hy - s * 1.1); g.lineTo(hx + s * .64, hy - s * .58); g.stroke();
+    const ww = s * .4, wh = s * .34, wx = hx - ww / 2, wy = hy - s * .55;
+    g.fillStyle = '#E5A952'; rr(wx, wy, ww, wh, 6); g.fill(); g.strokeStyle = '#6E473B'; g.lineWidth = 5; g.stroke();
+    g.beginPath(); g.moveTo(hx, wy); g.lineTo(hx, wy + wh); g.moveTo(wx, wy + wh / 2); g.lineTo(wx + ww, wy + wh / 2); g.stroke();
+    g.restore();
+    g.strokeStyle = '#6E473B'; g.lineWidth = 4; rr(X, Y, w, h, 24); g.stroke();
+  };
+  const stamp = (x, y) => {
+    g.fillStyle = '#FFFDF6'; g.setLineDash([6, 6]); g.strokeStyle = '#B85D43'; g.lineWidth = 3; rr(x, y, 112, 120, 10); g.fill(); g.stroke(); g.setLineDash([]);
+    g.fillStyle = '#7D8C69'; g.beginPath(); g.moveTo(x + 14, y + 88); g.lineTo(x + 44, y + 42); g.lineTo(x + 62, y + 64); g.lineTo(x + 80, y + 36); g.lineTo(x + 100, y + 88); g.closePath(); g.fill();
+    g.fillStyle = '#E5A952'; g.beginPath(); g.arc(x + 86, y + 24, 11, 0, 7); g.fill();
+    g.fillStyle = '#B85D43'; g.font = `900 17px ${F}`; g.textAlign = 'center'; g.fillText('玉里郵便', x + 56, y + 110); g.textAlign = 'left';
+  };
+  const textBlock = (X0, X1, yTitle, yStat, statGap, yRemark, yTag, big) => {
+    g.fillStyle = '#6E473B'; let fs = big ? 66 : 62; const title = `《${E.t}》`;
+    do { g.font = `900 ${fs}px ${F}`; fs -= 2; } while (g.measureText(title).width > X1 - X0 + 10 && fs > 30);
+    g.fillText(title, X0 - 8, yTitle);
+    [['營運資金', S.money, null, '#E5A952'], ['偏鄉照護力', S.care, 100, '#7D8C69'], ['青創永續值', S.sus, 100, '#E5A952']].forEach(([n, v, max, c], i) => {
+      const y = yStat + i * statGap;
+      g.fillStyle = '#6E473B'; g.font = `700 ${big ? 32 : 29}px ${F}`; g.fillText(n, X0, y);
+      g.font = `900 ${big ? 36 : 34}px ${F}`; g.textAlign = 'right'; g.fillText(max ? `${v} / ${max}` : `${v} 金幣`, X1, y); g.textAlign = 'left';
+      const pw = X1 - X0, p = max ? v / max : Math.min(1, Math.max(0, v) / 1500);
+      g.fillStyle = '#E9E1CC'; rr(X0, y + 14, pw, 14, 7); g.fill();
+      g.fillStyle = c; rr(X0, y + 14, Math.max(14, pw * p), 14, 7); g.fill();
+      g.strokeStyle = '#6E473B'; g.lineWidth = 2; rr(X0, y + 14, pw, 14, 7); g.stroke();
+    });
+    g.fillStyle = '#6E473B'; g.font = `700 ${big ? 32 : 30}px ${F}`;
+    let line = '', y = yRemark; const lh = big ? 48 : 44;
+    for (const ch of E.c) { if (g.measureText(line + ch).width > X1 - X0) { g.fillText(line, X0, y); line = ch; y += lh; } else line += ch; }
+    if (line) g.fillText(line, X0, y);
+    g.fillStyle = '#E5A952'; g.font = `900 ${big ? 36 : 32}px ${F}`; g.fillText('#玉見好日子  #看見花蓮玉里', X0, yTag);
+  };
+  // 難度與經營月份標籤
+  const pills = (x, y, size) => {
+    const early = ['money', 'sus', 'care'].includes(S.endType);
+    const list = [[`${D().n}難度`, { easy: '#A6B092', normal: '#7D8C69', hard: '#B85D43' }[S.diff] || '#7D8C69'], [early ? `${S.month}月畫下句點` : '完整經營 12 個月', '#E5A952']];
+    g.font = `900 ${size}px ${F}`;
+    list.forEach(([t, c]) => {
+      const w = g.measureText(t).width + size * 1.2, h = size * 1.6;
+      g.fillStyle = c; rr(x, y, w, h, h / 2); g.fill(); g.strokeStyle = '#6E473B'; g.lineWidth = 2.5; g.stroke();
+      g.fillStyle = c === '#E5A952' ? '#6E473B' : '#F7F3E8'; g.fillText(t, x + size * .6, y + size * 1.15);
+      x += w + size * .5;
+    });
+  };
+  if (portrait) {
+    pills(64, 120, 31);
+    g.fillStyle = '#7D8C69'; g.font = `900 30px ${F}`; g.fillText('玉見好日子・玉里地方創生體驗明信片', 64, 100);
+    stamp(W - 170, 52);
+    illust(64, 190, W - 128, 520);
+    textBlock(72, W - 72, 810, 880, 78, 1140, 1262, true);
+  } else {
+    illust(56, 56, 500, 688);
+    const X0 = 610, X1 = 1150;
+    g.fillStyle = '#7D8C69'; g.font = `900 22px ${F}`; g.fillText('玉見好日子・玉里地方創生體驗明信片', X0, 108);
+    g.setLineDash([8, 8]); g.strokeStyle = 'rgba(110,71,59,.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(X0, 132); g.lineTo(X1 - 130, 132); g.stroke(); g.setLineDash([]);
+    stamp(1036, 62);
+    pills(X0, 146, 20);
+    textBlock(X0, X1, 232, 296, 72, 540, 716, false);
+  }
+}
+
+/* =========================================================
+   第 0 回合：四步驟聚光燈新手引導
+   ========================================================= */
+const tut = { active: false, step: 0, phase: '', target: null };
+const TUT_STEPS = [
+  { text: ['你是剛起步的社企創辦人，帶著第一筆創業資金來到花蓮玉里——這座擁有縱谷美景卻面臨超高齡化的小鎮。',
+           '你的經營目標是帶領《玉見好日子》在花蓮玉里順利完成 <b>12 個月（1月～12月）</b>的營業！',
+           '建造並升級建築設施，是社企每個月穩定獲得營運資金的重要收入來源！先試著<b>【建造養老村】</b>吧（新手優惠 200 金幣）。'],
+    target: () => $('#bbtn-elder') },
+  { text: ['養老村開張了！市區冒出了<b>稻穗黃金幣氣泡</b>，點擊它收取第一筆營運金幣（+150）。',
+           '之後每個月，已建造的建築都會依照等級冒出金幣氣泡。'],
+    prepare: () => S.bubbles.push({ id: 'tut-gold', type: 'gold', amount: 150, x: BLD.elder.pos[0], y: BLD.elder.pos[1] - 11, fresh: true }),
+    target: () => document.querySelector('.bubble[data-bid="tut-gold"]') },
+  { text: ['地圖上出現了<b>大地棕小屋氣泡</b>，這是「發展與文化永續投資」事件。',
+           '每個選項只會列出具體作為與數值變化，沒有標準答案，請依你的經營理念做出第一次選擇。'],
+    prepare: () => S.bubbles.push({ id: 'tut-dev', type: 'dev', x: 50, y: 37, fresh: true, ev: {
+      title: '玉里米與在地小農的第一次合作', loc: 'city',
+      desc: '市區幾位小農種的玉里米品質很好，卻總被盤商壓價。他們聽說你來了，想試試合作。',
+      opts: [{ t: '花費 100 金幣，與 5 戶小農簽訂友善耕作契作', cost: 100, eff: { sus: 10 }, npc: { grandma: 5 }, follow: 'tutRice' },
+             { t: '先專心經營養老村，暫不投入', cost: 0, eff: {}, skip: true }] } }),
+    target: () => document.querySelector('.bubble[data-bid="tut-dev"]') },
+  { text: ['樂合／觀音偏鄉聚落冒出了<b>警示暗紅氣泡</b>：偏鄉長者無法即時獲得醫療資源！',
+           '點開危機，花費金幣購買第一輛接駁車來化解它。'],
+    prepare: () => S.bubbles.push({ id: 'tut-crisis', type: 'crisis', tut: true, x: 48, y: 76, fresh: true }),
+    target: () => document.querySelector('.bubble[data-bid="tut-crisis"]') }
+];
+function tutStart() {
+  tut.active = true; document.body.classList.add('tut-lock');
+  tutShow(0);
+}
+function tutShow(i) {
+  tut.step = i; tut.phase = 'dialog';
+  const st = TUT_STEPS[i];
+  if (st.prepare) { st.prepare(); renderBubbles(); }
+  renderBar();
+  $('#tutMask').style.display = 'block';
+  requestAnimationFrame(() => {
+    tut.target = st.target();
+    placeRing();
+    const box = $('#tutBox');
+    box.innerHTML = `<div class="stepn">新手引導 ${i + 1} / 4</div>${st.text.map(t => `<p>${t}</p>`).join('')}<div class="hint">（點擊此字框繼續 ▾）</div>`;
+    const r = tut.target.getBoundingClientRect();
+    const below = (r.top + r.height / 2) > innerHeight * 0.5;
+    box.style.top = below ? 'max(16px, 6vh)' : 'auto';
+    box.style.bottom = below ? 'auto' : 'max(16px, 6vh)';
+    box.style.display = 'block'; SFX.play('pop');
+  });
+}
+function placeRing() {
+  const ring = $('#tutRing');
+  if (tut.phase !== 'dialog' || !tut.target) { ring.style.display = 'none'; return; }
+  const r = tut.target.getBoundingClientRect(), pad = 7;
+  const isBubble = tut.target.classList.contains('bubble');
+  ring.style.left = (r.left - pad) + 'px'; ring.style.top = (r.top - pad) + 'px';
+  ring.style.width = (r.width + pad * 2) + 'px'; ring.style.height = (r.height + pad * 2) + 'px';
+  ring.style.borderRadius = isBubble ? '50%' : '20px';
+  ring.style.display = 'block';
+}
+// 步驟一：點字框 → 字框隱藏 → 虛線框消失 → 目標真正亮起並解鎖
+$('#tutBox').addEventListener('click', e => {
+  e.stopPropagation();
+  if (!tut.active || tut.phase !== 'dialog') return;
+  tut.phase = 'target';
+  $('#tutBox').style.display = 'none'; $('#tutRing').style.display = 'none';
+  tut.target.classList.add('tutorial-highlight', 'tut-unlocked');
+});
+function tutReapply() {
+  if (!tut.active || !TUT_STEPS[tut.step]) return;
+  if (tut.phase !== 'dialog' && tut.phase !== 'target') return;
+  const t = TUT_STEPS[tut.step].target(); if (!t) return;
+  tut.target = t;
+  if (tut.phase === 'target') t.classList.add('tutorial-highlight', 'tut-unlocked');
+}
+function tutClear() { if (tut.target) tut.target.classList.remove('tutorial-highlight', 'tut-unlocked'); }
+function tutActing() { tutClear(); tut.phase = 'acting'; $('#tutMask').style.display = 'none'; }
+function tutDone(i) {
+  if (!tut.active || tut.step !== i) return;
+  tutClear(); tut.phase = 'wait'; tut.target = null;
+  $('#tutMask').style.display = 'none';
+  if (i < 3) setTimeout(() => tutShow(i + 1), 1000);
+  else setTimeout(tutFinish, 700);
+}
+function tutFinish() {
+  tut.active = false; tut.phase = '';
+  document.body.classList.remove('tut-lock');
+  $('#tutMask').style.display = 'none'; $('#tutBox').style.display = 'none'; $('#tutRing').style.display = 'none';
+  document.querySelectorAll('.tutorial-highlight,.tut-unlocked').forEach(el => el.classList.remove('tutorial-highlight', 'tut-unlocked'));
+  const summary = composeSummary(S.monthLog);
+  const rep = { inc: S.mIn, out: S.mOut, dc: S.care - S.snap.care, ds: S.sus - S.snap.sus };
+  S.history.push({ m: 0, summary }); S.monthLog = []; S.bubbles = [];
+  S.month = 1;
+  unlock('open');
+  showTransition(0, 1, summary, ['正式開始營業！目標：撐過 1月～12月', '地圖左上角會預報下個月的危機機率'], () => spawnMonth(), rep);
+}
+
+/* =========================================================
+   互動小遊戲：稻米收成／金針花採收／接送阿嬤看醫生
+   ========================================================= */
+const LEAF = '<g fill="none" stroke="#56683F" stroke-width="3" stroke-linecap="round"><path d="M32 60c-2-10-10-16-20-18"/><path d="M32 60c2-10 10-16 20-18"/><path d="M32 60c-1-8-6-13-12-22"/><path d="M32 60c1-8 6-13 12-22"/></g>';
+const STEM = '<path d="M32 60V22" stroke="#56683F" stroke-width="2.6" stroke-linecap="round"/>';
+const ART = {
+  seedOld: `<svg viewBox="0 0 64 64"><g stroke="#56683F" stroke-width="3" stroke-linecap="round" fill="none"><path d="M18 56c0-8-3-14-8-18M18 56c0-10 3-16 8-20M32 56c0-11-2-19-6-25M32 56c0-11 3-18 8-23M46 56c0-8-3-14-7-18M46 56c0-9 3-15 8-19"/></g><path d="M6 57h52" stroke="#6E473B" stroke-width="3" stroke-linecap="round" opacity=".45"/></svg>`,
+  riceOld: `<svg viewBox="0 0 64 64"><g fill="none" stroke="#6E473B" stroke-width="2.6" stroke-linecap="round"><path d="M16 58c0-16 2-26 10-31 4-2 7 0 7 5"/><path d="M32 58c0-19 2-29 10-34 4-2 7 0 7 5"/><path d="M48 58c0-13-1-21-6-26"/></g><g fill="#E5A952" stroke="#6E473B" stroke-width="1.5"><ellipse cx="33" cy="34" rx="3" ry="4.5"/><ellipse cx="31" cy="28" rx="3" ry="4.5"/><ellipse cx="26" cy="26" rx="3" ry="4.5"/><ellipse cx="21" cy="30" rx="3" ry="4.5"/><ellipse cx="49" cy="31" rx="3" ry="4.5"/><ellipse cx="47" cy="25" rx="3" ry="4.5"/><ellipse cx="42" cy="23" rx="3" ry="4.5"/><ellipse cx="37" cy="27" rx="3" ry="4.5"/><ellipse cx="41" cy="34" rx="3" ry="4.5"/><ellipse cx="43" cy="40" rx="3" ry="4.5"/></g></svg>`,
+  birdOld: `<svg viewBox="0 0 64 64"><g stroke="#6E473B" stroke-width="2" stroke-linejoin="round"><path d="M28 22c0-8 6-12 12-12 7 0 12 5 12 11 0 8-7 13-15 13-4 0-7-1-9-3l-8 3 4-6c-1-2-1-4 0-6z" fill="#9C7A68"/><path d="M36 26c2 5 9 6 13 2" fill="#F7F3E8"/><path d="M51 16l7 2-7 2z" fill="#E5A952"/><circle cx="45" cy="16" r="1.9" fill="#6E473B"/><path d="M34 20c4-4 9-3 11 1" fill="none" stroke-width="1.6"/></g></svg>`,
+  sheafOld: `<svg viewBox="0 0 64 64"><g stroke="#6E473B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 58l2-6M50 58l-2-6" fill="none" opacity=".5"/><path d="M24 52L19 20q13-9 26 0l-5 32z" fill="#E5A952"/><path d="M21 35h22" stroke="#B85D43" stroke-width="4"/><path d="M25 21l-3-10M32 19V7M39 21l3-10" fill="none"/></g></svg>`,
+  stubbleOld: `<svg viewBox="0 0 64 64"><g stroke="#B49A6A" stroke-width="3" stroke-linecap="round"><path d="M12 56l2-8M21 56l-1-7M30 56l1-8M38 56l-1-7M46 56l2-8M54 56l-1-6"/></g></svg>`,
+  l_idle: `<svg viewBox="0 0 64 64">${LEAF}</svg>`,
+  l_bud: `<svg viewBox="0 0 64 64">${LEAF}${STEM}<ellipse cx="32" cy="18" rx="3" ry="8" fill="#A6B092" stroke="#6E473B" stroke-width="1.6"/></svg>`,
+  l_gold: `<svg viewBox="0 0 64 64">${LEAF}${STEM}<ellipse cx="32" cy="15" rx="6.5" ry="12" fill="#E5A952" stroke="#6E473B" stroke-width="2"/><path d="M29.5 7q-1 6 0 14" stroke="#F7F3E8" stroke-width="2" fill="none" stroke-linecap="round"/><g stroke="#E5A952" stroke-width="2.4" stroke-linecap="round"><path d="M14 10l4 2M50 10l-4 2M46 26l4 2M18 26l-4 2"/></g></svg>`,
+  l_bloom: `<svg viewBox="0 0 64 64">${LEAF}${STEM}<g fill="#E5A952" stroke="#6E473B" stroke-width="1.6">${[0, 60, 120, 180, 240, 300].map(a => `<ellipse cx="32" cy="9" rx="4.5" ry="9" transform="rotate(${a} 32 18)"/>`).join('')}</g><circle cx="32" cy="18" r="3.5" fill="#B85D43" stroke="#6E473B" stroke-width="1.4"/></svg>`,
+  l_wither: `<svg viewBox="0 0 64 64">${LEAF.replace(/#56683F/g, '#9C8A6A')}<path d="M32 60V32q0-9 8-8" stroke="#9C7A68" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M40 24c5 1 6 6 4 10" stroke="#9C7A68" stroke-width="5" fill="none" stroke-linecap="round"/></svg>`,
+  car: `<svg viewBox="0 0 64 64"><g stroke="#6E473B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M6 44v-8l6-14h32l10 14h4v8z" fill="#E5A952"/><path d="M15 25h11v11H11z" fill="#F7F3E8"/><path d="M31 25h12l7 11H31z" fill="#F7F3E8"/><circle cx="21" cy="31" r="4" fill="#F0D3A0" stroke-width="2"/><path d="M17 30c0-4 2-6 4-6s4 2 4 6" fill="#D8D2C2" stroke-width="2"/><path d="M40 40v-4M38 38h4" stroke="#7D8C69" stroke-width="2.4"/><circle cx="18" cy="46" r="6" fill="#6E473B"/><circle cx="46" cy="46" r="6" fill="#6E473B"/></g></svg>`,
+  star: f => `<svg viewBox="0 0 64 64"><path d="M32 5l8 17 18 2-13 13 4 19-17-9-17 9 4-19L6 24l18-2z" fill="${f ? '#E5A952' : '#E9E1CC'}" stroke="#6E473B" stroke-width="3" stroke-linejoin="round"/></svg>`,
+  heartS: f => `<svg viewBox="0 0 64 64"><path d="M32 56C12 42 4 30 9 19c4-8 15-9 23 1 8-10 19-9 23-1 5 11-3 23-23 37z" fill="${f ? '#B85D43' : '#E9E1CC'}" stroke="#6E473B" stroke-width="4"/></svg>`
+};
+const CHEEK = '<circle cx="23" cy="45" r="2.8" fill="#B85D43" opacity=".3"/><circle cx="41" cy="45" r="2.8" fill="#B85D43" opacity=".3"/>';
+Object.assign(ART, {
+  seed: `<svg viewBox="0 0 64 64"><ellipse cx="32" cy="57" rx="20" ry="3.5" fill="#9DB7A0" opacity=".45"/>
+    <path d="M32 31c-3-8-10-11-15-9 2 7 8 10 15 9zM32 31c3-8 10-11 15-9-2 7-8 10-15 9z" fill="#A6B092" stroke="#56683F" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="32" cy="43" r="13" fill="#C9D7A8" stroke="#56683F" stroke-width="2.5"/>
+    <path d="M25 42q2.5 2.2 5 0M34 42q2.5 2.2 5 0" stroke="#56683F" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="24" cy="47" r="2.3" fill="#E5A952" opacity=".5"/><circle cx="40" cy="47" r="2.3" fill="#E5A952" opacity=".5"/>
+    <path d="M30 48q2 1.5 4 0" stroke="#56683F" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <text x="45" y="28" font-size="8" font-weight="900" fill="#56683F" opacity=".6">z</text></svg>`,
+  rice: `<svg viewBox="0 0 64 64"><ellipse cx="32" cy="58" rx="18" ry="3.5" fill="#C9A86A" opacity=".35"/>
+    <path d="M32 21c-1-8 3-13 9-15-1 7-4 11-9 15z" fill="#7D8C69" stroke="#6E473B" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M32 21c-4-5-9-6-13-4 3 4 8 6 13 4z" fill="#A6B092" stroke="#6E473B" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="32" cy="39" rx="17" ry="18" fill="#E5A952" stroke="#6E473B" stroke-width="2.6"/>
+    <g fill="none" stroke="#C98B3A" stroke-width="2" stroke-linecap="round"><path d="M21 29q3-3 6 0M29 25q3-3 6 0M37 29q3-3 6 0M19 36q2-2 4 0M41 36q2-2 4 0"/></g>
+    <circle cx="26" cy="39" r="2.8" fill="#6E473B"/><circle cx="38" cy="39" r="2.8" fill="#6E473B"/><circle cx="27" cy="38" r="1" fill="#fff"/><circle cx="39" cy="38" r="1" fill="#fff"/>
+    ${CHEEK}<path d="M28 45q4 5 8 0z" fill="#B85D43" stroke="#6E473B" stroke-width="1.6" stroke-linejoin="round"/>
+    <g stroke="#E5A952" stroke-width="2.4" stroke-linecap="round"><path d="M9 20l3 3M12 20l-3 3M53 12l3 3M56 12l-3 3"/></g></svg>`,
+  riceScared: `<svg viewBox="0 0 64 64"><path d="M32 21c-1-8 3-13 9-15-1 7-4 11-9 15z" fill="#7D8C69" stroke="#6E473B" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="32" cy="39" rx="17" ry="18" fill="#E5A952" stroke="#6E473B" stroke-width="2.6"/>
+    <g fill="none" stroke="#6E473B" stroke-width="2.4" stroke-linecap="round"><path d="M23 36l5 3-5 3M41 36l-5 3 5 3"/></g>
+    <ellipse cx="32" cy="48" rx="3" ry="3.6" fill="#B85D43" stroke="#6E473B" stroke-width="1.6"/>${CHEEK}
+    <path d="M47 30q3 4 0 7" stroke="#9DB7C9" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`,
+  bird: `<svg viewBox="0 0 64 64"><g stroke="#6E473B" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M58 12l5-3-1 7z" fill="#9C7A68"/>
+    <circle cx="49" cy="15" r="11" fill="#9C7A68"/><ellipse cx="47" cy="19" rx="6.5" ry="5.5" fill="#F7F3E8"/>
+    <path d="M50 14q5 1 6 6" fill="none"/>
+    <circle cx="43.5" cy="11.5" r="3.2" fill="#fff"/><circle cx="43" cy="12" r="2" fill="#6E473B" stroke="none"/>
+    <path d="M37 14l-6 2 6 2z" fill="#E5A952"/>
+    <circle cx="41" cy="18" r="1.8" fill="#B85D43" opacity=".4" stroke="none"/></g></svg>`,
+  sheaf: `<svg viewBox="0 0 64 64"><g stroke="#6E473B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 22l-3-10M32 20V8M40 22l3-10" fill="none"/>
+    <circle cx="21" cy="11" r="3" fill="#E5A952" stroke-width="1.6"/><circle cx="32" cy="7" r="3" fill="#E5A952" stroke-width="1.6"/><circle cx="43" cy="11" r="3" fill="#E5A952" stroke-width="1.6"/>
+    <path d="M22 55L18 24q14-10 28 0l-4 31z" fill="#E5A952"/><path d="M20 37h24" stroke="#B85D43" stroke-width="4.5"/>
+    <path d="M25 45q2.5-3 5 0M34 45q2.5-3 5 0" fill="none" stroke-width="2"/><path d="M29 49q3 2.5 6 0" fill="none" stroke-width="1.8"/></g>
+    <circle cx="23" cy="49" r="2.2" fill="#B85D43" opacity=".3"/><circle cx="41" cy="49" r="2.2" fill="#B85D43" opacity=".3"/>
+    <g stroke="#E5A952" stroke-width="2.4" stroke-linecap="round"><path d="M8 30l4 0M10 28v4M54 26h4M56 24v4"/></g></svg>`,
+  stubble: `<svg viewBox="0 0 64 64"><ellipse cx="32" cy="57" rx="20" ry="3.5" fill="#9DB7A0" opacity=".4"/>
+    <g stroke="#B49A6A" stroke-width="3.2" stroke-linecap="round"><path d="M18 54l1-8M26 54v-9M34 54v-8M42 54l-1-8"/></g>
+    <g fill="#E5A952" stroke="#6E473B" stroke-width="1.2"><ellipse cx="14" cy="50" rx="2" ry="3" transform="rotate(30 14 50)"/><ellipse cx="50" cy="52" rx="2" ry="3" transform="rotate(-40 50 52)"/></g>
+    <path d="M44 30q6-4 10 2-6 0-10-2z" fill="#9C7A68" stroke="#6E473B" stroke-width="1.4"/>
+    <text x="22" y="36" font-size="11" font-weight="900" fill="#B85D43" opacity=".8">被吃了…</text></svg>`
+});
+const MINI = {
+  rice: { name: '稻米收成', loc: 'sanmin', season: '收割季、東豐契作、稻米價格危機', art: ART.rice, time: 12, unit: '束',
+    desc: '玉里米一年兩收。點擊金黃成熟的稻穗收割；麻雀飛來時要快點把牠趕走，不然稻穗會被吃掉！',
+    rewardText: '每收割 1 束 +12 金幣（上限 400）<br>兩顆星以上：永續 +5',
+    stars: s => s >= 21 ? 3 : s >= 14 ? 2 : s >= 8 ? 1 : 0,
+    titles: ['收成不太順利', '還不錯的收成', '豐收！', '大豐收！'],
+    text: s => `你收割了 ${s} 束稻穗`,
+    reward: (s, st) => ({ eff: { money: Math.min(400, s * 12), sus: st >= 2 ? 5 : 0 }, npc: st === 3 ? { youth: 5 } : null }) },
+  lily: { name: '赤科山金針花採收', loc: 'chike', season: '赤科山金針花季（8、9 月）', art: ART.l_bloom, time: 12, unit: '分',
+    desc: '金針要在花苞「飽滿金黃、還沒開花」時採下才有價值。綠色太早、開花太晚，看準時機再點！',
+    rewardText: '完美採收 +2 分，連續三次完美再 +1 分<br>每分 +12 金幣（上限 400）；兩顆星以上：永續 +6',
+    stars: s => s >= 20 ? 3 : s >= 13 ? 2 : s >= 7 ? 1 : 0,
+    titles: ['金針大多開花了', '採到一些好金針', '金針品質很好', '完美的金針花季！'],
+    text: s => `得分 ${s} 分`,
+    reward: (s, st) => ({ eff: { money: Math.min(400, s * 12), sus: st >= 2 ? 6 : 0 }, npc: st === 3 ? { youth: 5 } : null }) },
+  ride: { name: '接送阿嬤看醫生', loc: 'lehe', season: '回診接送、巡迴健檢、寒流暑熱接駁', art: ART.car, time: 12, unit: '',
+    desc: '載觀音聚落的阿嬤到醫療站回診。點左右按鈕換車道，閃開落石、坑洞和水牛，順便接住路上的笑容！',
+    rewardText: '阿嬤的舒適度（愛心）決定照護 +5／+10／+15<br>每個笑容 +15 金幣（上限 150）',
+    stars: (h, x) => x.sick ? 0 : h,
+    points: (h, x) => h * 100 + x.smiles * 10,
+    titles: ['阿嬤有點暈車…', '平安抵達醫療站', '阿嬤坐得很舒服', '阿嬤笑得合不攏嘴！'],
+    text: (h, x) => `舒適度 ${h}/3｜收集笑容 ${x.smiles} 個`,
+    reward: (h, st, x) => ({ eff: { care: [0, 5, 10, 15][st], money: Math.min(150, x.smiles * 15) }, npc: st >= 2 ? { grandma: 5, doctor: 5 } : null }) }
+};
+const MINI_BEST = store.get('yuli_mini', {});
+const MULT = [0.5, 0.8, 1, 1.3];
+function scaleEff(eff, st) { const o = {}; for (const k in eff) o[k] = eff[k] > 0 ? Math.round(eff[k] * MULT[st]) : eff[k]; return o; }
+const BONUS = { ride: st => ({ care: [0, 4, 8, 12][st] }), rice: st => ({ money: [0, 40, 80, 140][st], sus: [0, 3, 6, 10][st] }), lily: st => ({ money: [0, 40, 80, 140][st], sus: [0, 3, 6, 10][st] }) };
+// 事件觸發小遊戲：mode 'scale' 依成績放大縮小選項成效；'bonus' 依成績給額外獎勵
+function playEvent(game, title, mode, eff, after) {
+  const reward = st => ({ eff: adjEff(mode === 'scale' ? scaleEff(eff, st) : BONUS[game](st)) });
+  const rewardText = mode === 'scale'
+    ? `「${title}」的成效由你的表現決定<br>0 星 ×0.5｜1 星 ×0.8｜2 星 ×1｜3 星 ×1.3`
+    : `「${title}」已經處理好了<br>表現越好，額外獲得越多${game === 'ride' ? '照護力（最多 +12）' : '資金與永續'}`;
+  setTimeout(() => {
+    if (S.gameOver) { after && after(0); return; }
+    openMini(game, null, false, { rewardText, reward, done: st => {
+      const r = reward(st); changeStats(r.eff); S.monthLog.push({ t: 'mini', name: MINI[game].name });
+      after && after(st); checkFail();
+    } });
+  }, 450);
+}
+const playChip = o => o.play ? `<span class="chip npc">小遊戲：${MINI[o.play].name}</span><span class="chip">成效依成績 ×0.5～×1.3</span>` : '';
+let MG = null;
+function mFloat(x, y, text, color) {
+  const d = document.createElement('div'); d.className = 'floatTxt';
+  d.style.cssText = `position:fixed;left:${x}px;top:${y}px;color:${color}`; d.textContent = text;
+  $('#mini').appendChild(d); setTimeout(() => d.remove(), 1400);
+}
+function mFloatEl(el, text, color) { const r = el.getBoundingClientRect(); mFloat(r.left + r.width / 2, r.top + r.height / 3, text, color); }
+function setTimeBar(p) { $('#mTime i').style.width = clamp(p, 0, 1) * 100 + '%'; }
+function openMini(game, bid, practice, ctx) {
+  const g = MINI[game];
+  MG = { game, bid, practice, ctx, running: false, raf: 0, timers: [], cleanup: null };
+  if (!practice) S.busy = true;
+  $('#mini').style.display = 'flex';
+  $('#mTitle').textContent = g.name; $('#mScore').textContent = ''; setTimeBar(1);
+  const best = (MINI_BEST[game] || {}).best;
+  $('#mStage').innerHTML = `<div class="mintro"><div class="mbig">${g.art}</div><h3>${g.name}</h3><p>${g.desc}</p>
+    <div class="mrw">${practice ? '練習模式：不會獲得獎勵，但會記錄最佳成績' : ctx ? ctx.rewardText : g.rewardText}</div>
+    <div class="mbest">最佳成績：${best != null ? best : '尚未挑戰'}</div>
+    <button class="bigbtn" type="button" id="mGo">開始！</button>
+    <button class="mskip" type="button" id="mLeave">${practice ? '返回' : ctx ? '略過小遊戲（以一顆星計算）' : '下次再玩'}</button></div>`;
+  $('#mGo').onclick = () => { SFX.init(); SFX.play('ok'); countdown(() => ({ rice: runRice, lily: runLily, ride: runRide })[game]()); };
+  $('#mLeave').onclick = () => { SFX.play('click'); const c = MG && MG.ctx; closeMini(); if (c) c.done(1); };
+}
+function stopMini() {
+  if (!MG) return;
+  MG.running = false; cancelAnimationFrame(MG.raf); MG.timers.forEach(clearTimeout); MG.timers = [];
+  if (MG.cleanup) { MG.cleanup(); MG.cleanup = null; }
+}
+function closeMini() {
+  if (!MG) return;
+  stopMini(); if (!MG.practice) S.busy = false;
+  $('#mini').style.display = 'none'; MG = null;
+}
+function countdown(cb) {
+  let n = 3;
+  const tick = () => {
+    if (!MG) return;
+    if (n === 0) { SFX.play('go'); cb(); return; }
+    $('#mStage').innerHTML = `<div class="mcount">${n}</div>`; SFX.play('beep'); n--;
+    MG.timers.push(setTimeout(tick, 650));
+  };
+  tick();
+}
+
+function runRice() {
+  const st = $('#mStage'), T = MINI.rice.time;
+  st.innerHTML = `<div class="mgrid g4">${Array.from({ length: 16 }, () => '<button type="button" class="plot"></button>').join('')}</div><div class="mhint">點金黃稻穗收割｜點麻雀把牠趕走</div>`;
+  const plots = [...st.querySelectorAll('.plot')].map(el => ({ el, s: 'grow', t: 0 }));
+  const draw = p => { p.el.className = 'plot p-' + p.s; p.el.innerHTML = { grow: ART.seed, ripe: ART.rice, bird: ART.riceScared + `<div class="bird">${ART.bird}</div>`, cut: ART.sheaf, eaten: ART.stubble }[p.s]; };
+  const upd = () => $('#mScore').textContent = `${score} 束`;
+  let score = 0, el = 0, nextRipe = .2, nextBird = 1.6, last = performance.now();
+  plots.forEach(draw); upd();
+  plots.forEach(p => p.el.addEventListener('pointerdown', e => {
+    e.preventDefault(); if (!MG || !MG.running) return;
+    if (p.s === 'ripe') { p.s = 'cut'; p.t = .5; score++; draw(p); mFloatEl(p.el, '+1', '#56683F'); SFX.play('swish'); SFX.play('coin'); upd(); }
+    else if (p.s === 'bird') { p.s = 'ripe'; p.t = .9; draw(p); mFloatEl(p.el, '趕走！', '#6E473B'); SFX.play('chirp'); }
+  }));
+  MG.running = true;
+  const loop = now => {
+    if (!MG || !MG.running) return;
+    const dt = Math.min(.05, (now - last) / 1000); last = now; el += dt;
+    plots.forEach(p => {
+      if (p.s === 'grow') return;
+      p.t -= dt; if (p.t > 0) return;
+      if (p.s === 'bird') { p.s = 'eaten'; p.t = .8; draw(p); SFX.play('tab'); }
+      else { p.s = 'grow'; draw(p); }
+    });
+    nextRipe -= dt;
+    if (nextRipe <= 0) { const c = plots.filter(p => p.s === 'grow'); if (c.length) { const p = pick(c); p.s = 'ripe'; p.t = 1.7 - el / T * .5; draw(p); } nextRipe = .42 - el / T * .12; }
+    nextBird -= dt;
+    if (nextBird <= 0) { const c = plots.filter(p => p.s === 'ripe'); if (c.length) { const p = pick(c); p.s = 'bird'; p.t = 1.15; draw(p); SFX.play('chirp'); } nextBird = rnd(1.1, 2); }
+    setTimeBar(1 - el / T);
+    if (el >= T) { finishMini(score); return; }
+    MG.raf = requestAnimationFrame(loop);
+  };
+  MG.raf = requestAnimationFrame(loop);
+}
+
+function runLily() {
+  const st = $('#mStage'), T = MINI.lily.time;
+  st.innerHTML = `<div class="mgrid g3">${Array.from({ length: 12 }, () => '<button type="button" class="plot"></button>').join('')}</div><div class="mhint">花苞變成「飽滿金黃」時點下去採收</div>`;
+  const DUR = { bud: 1.1, gold: .95, bloom: .8, wither: .5 }, NEXT = { idle: 'bud', bud: 'gold', gold: 'bloom', bloom: 'wither', wither: 'idle' };
+  const plants = [...st.querySelectorAll('.plot')].map(el => ({ el, s: 'idle', t: rnd(.1, 1.4) }));
+  const draw = p => { p.el.className = 'plot lp-' + p.s; p.el.innerHTML = ART['l_' + p.s]; };
+  const upd = () => $('#mScore').textContent = `${score} 分${combo >= 2 ? `｜連續 ${combo}` : ''}`;
+  let score = 0, combo = 0, el = 0, last = performance.now();
+  plants.forEach(draw); upd();
+  plants.forEach(p => p.el.addEventListener('pointerdown', e => {
+    e.preventDefault(); if (!MG || !MG.running) return;
+    if (p.s === 'gold') {
+      combo++; score += 2; let txt = '+2 完美！';
+      if (combo % 3 === 0) { score += 1; txt = '+3 連續完美！'; }
+      p.s = 'idle'; p.t = rnd(.6, 2.2); draw(p); mFloatEl(p.el, txt, '#56683F'); SFX.play('pop'); SFX.play(combo % 3 === 0 ? 'star' : 'coin');
+    } else if (p.s === 'bud') { combo = 0; mFloatEl(p.el, '太早了', '#B85D43'); SFX.play('nope'); }
+    else if (p.s === 'bloom') { combo = 0; mFloatEl(p.el, '開花了，太晚！', '#B85D43'); SFX.play('nope'); }
+    upd();
+  }));
+  MG.running = true;
+  const loop = now => {
+    if (!MG || !MG.running) return;
+    const dt = Math.min(.05, (now - last) / 1000); last = now; el += dt;
+    const sp = 1 - el / T * .3;
+    plants.forEach(p => {
+      p.t -= dt; if (p.t > 0) return;
+      p.s = NEXT[p.s]; p.t = p.s === 'idle' ? rnd(.6, 2) * sp : DUR[p.s] * sp;
+      if (p.s === 'wither' && combo) { combo = 0; upd(); }
+      draw(p);
+    });
+    setTimeBar(1 - el / T);
+    if (el >= T) { finishMini(score); return; }
+    MG.raf = requestAnimationFrame(loop);
+  };
+  MG.raf = requestAnimationFrame(loop);
+}
+
+function runRide() {
+  const st = $('#mStage'), T = MINI.ride.time;
+  st.innerHTML = `<div class="rideWrap" id="rideWrap"><canvas id="rideCv"></canvas><div class="rideHud" id="rideHud"></div><div class="rideSay" id="rideSay"></div>
+    <button type="button" class="rbtn l" id="rL">${ICON.arrow}</button><button type="button" class="rbtn r" id="rR">${ICON.arrow}</button></div>
+    <div class="mhint">點左右按鈕（或畫面左右兩側）換車道</div>`;
+  const wrap = $('#rideWrap'), cv = $('#rideCv'), g = cv.getContext('2d');
+  const dpr = Math.min(2, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
+  cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const k = clamp(H / 560, .7, 1.3), roadL = W * .17, roadW = W * .66, laneW = roadW / 3, laneX = i => roadL + laneW * (i + .5), carY = H - 84;
+  const R = { lane: 1, cx: laneX(1), hearts: 3, smiles: 0, inv: 0, obs: [], scroll: 0, el: 0, next: 1, sayT: 0, sayI: 0 };
+  const SAY = ['慢慢開喔～', '謝謝你來載我', '這條路以前都是石頭呢', '醫生人很好喔', '今天天氣真好', '回程順便買玉里麵'];
+  const say = t => { $('#rideSay').textContent = t; };
+  const hud = () => { $('#rideHud').innerHTML = [0, 1, 2].map(i => ART.heartS(i < R.hearts)).join('') + `<span>笑容 ${R.smiles}</span>`; };
+  const move = d => { if (!MG || !MG.running) return; R.lane = clamp(R.lane + d, 0, 2); SFX.play('tab'); };
+  $('#rL').addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); move(-1); });
+  $('#rR').addEventListener('pointerdown', e => { e.preventDefault(); e.stopPropagation(); move(1); });
+  cv.addEventListener('pointerdown', e => { e.preventDefault(); const r = cv.getBoundingClientRect(); move(e.clientX - r.left < r.width / 2 ? -1 : 1); });
+  const key = e => { if (e.key === 'ArrowLeft') move(-1); if (e.key === 'ArrowRight') move(1); };
+  addEventListener('keydown', key); MG.cleanup = () => removeEventListener('keydown', key);
+  say(SAY[0]); hud(); SFX.play('honk');
+  const rr = (x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+  const line = (a, b, c, d) => { g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); };
+  const tree = (x, y) => { g.fillStyle = '#6E473B'; g.fillRect(x - 2.5, y, 5, 14 * k); g.beginPath(); g.arc(x, y - 4 * k, 13 * k, 0, 7); g.fillStyle = '#7D8C69'; g.fill(); g.strokeStyle = '#6E473B'; g.lineWidth = 2; g.stroke(); };
+  const drawObs = o => {
+    const x = laneX(o.lane), y = o.y; g.lineWidth = 2.5; g.strokeStyle = '#6E473B';
+    if (o.t === 'rock') { g.fillStyle = '#B6A28C'; g.beginPath(); g.moveTo(x - 17 * k, y + 10 * k); g.lineTo(x - 12 * k, y - 10 * k); g.lineTo(x + 4 * k, y - 15 * k); g.lineTo(x + 17 * k, y - 2 * k); g.lineTo(x + 13 * k, y + 12 * k); g.closePath(); g.fill(); g.stroke(); }
+    else if (o.t === 'hole') { g.fillStyle = '#6E473B'; g.beginPath(); g.ellipse(x, y, 22 * k, 11 * k, 0, 0, 7); g.fill(); g.fillStyle = '#4E3329'; g.beginPath(); g.ellipse(x, y + 2, 14 * k, 6 * k, 0, 0, 7); g.fill(); }
+    else if (o.t === 'buffalo') {
+      g.fillStyle = '#8A7462'; g.beginPath(); g.ellipse(x, y + 4 * k, 15 * k, 20 * k, 0, 0, 7); g.fill(); g.stroke();
+      g.beginPath(); g.arc(x, y - 18 * k, 9 * k, 0, 7); g.fill(); g.stroke();
+      g.strokeStyle = '#F7F3E8'; g.lineWidth = 3.5; g.beginPath(); g.arc(x - 9 * k, y - 24 * k, 7 * k, Math.PI * .9, Math.PI * 1.7); g.stroke(); g.beginPath(); g.arc(x + 9 * k, y - 24 * k, 7 * k, Math.PI * 1.3, Math.PI * .1); g.stroke();
+    } else {
+      g.fillStyle = '#E5A952'; g.beginPath(); g.arc(x, y, 14 * k, 0, 7); g.fill(); g.stroke();
+      g.fillStyle = '#6E473B'; g.beginPath(); g.arc(x - 5 * k, y - 3 * k, 1.8, 0, 7); g.arc(x + 5 * k, y - 3 * k, 1.8, 0, 7); g.fill();
+      g.beginPath(); g.arc(x, y + 1 * k, 6 * k, .2, Math.PI - .2); g.stroke();
+    }
+  };
+  const drawCar = (x, y) => {
+    g.lineWidth = 3; g.strokeStyle = '#6E473B';
+    g.fillStyle = '#6E473B'; g.fillRect(x - 24 * k, y - 22 * k, 6 * k, 12 * k); g.fillRect(x + 18 * k, y - 22 * k, 6 * k, 12 * k); g.fillRect(x - 24 * k, y + 12 * k, 6 * k, 12 * k); g.fillRect(x + 18 * k, y + 12 * k, 6 * k, 12 * k);
+    g.fillStyle = '#E5A952'; rr(x - 20 * k, y - 34 * k, 40 * k, 68 * k, 11 * k); g.fill(); g.stroke();
+    g.fillStyle = '#F7F3E8'; rr(x - 14 * k, y - 26 * k, 28 * k, 14 * k, 4); g.fill(); g.stroke();
+    g.fillStyle = '#F0D3A0'; g.beginPath(); g.arc(x, y - 2 * k, 7.5 * k, 0, 7); g.fill(); g.lineWidth = 2; g.stroke();
+    g.fillStyle = '#D8D2C2'; g.beginPath(); g.arc(x, y - 4 * k, 8 * k, Math.PI, 0); g.fill(); g.stroke();
+    g.strokeStyle = '#7D8C69'; g.lineWidth = 3; line(x, y + 14 * k, x, y + 26 * k); line(x - 6 * k, y + 20 * k, x + 6 * k, y + 20 * k);
+  };
+  const draw = () => {
+    g.fillStyle = '#B5BF9C'; g.fillRect(0, 0, W, H);
+    const fh = 70 * k, off = R.scroll % fh;
+    g.fillStyle = '#CBD5AF';
+    for (let y = -fh + off; y < H; y += fh) { g.fillRect(4, y + 6, roadL - 14, fh - 12); g.fillRect(roadL + roadW + 10, y + 6, W - roadL - roadW - 14, fh - 12); }
+    for (let i = 0; i < 6; i++) { const y = ((i * 130 * k + R.scroll) % (H + 120)) - 60; tree(i % 2 ? roadL * .45 : roadL + roadW + (W - roadL - roadW) * .55, y); }
+    g.fillStyle = '#D9C9AE'; g.fillRect(roadL, 0, roadW, H);
+    g.strokeStyle = '#6E473B'; g.lineWidth = 3; line(roadL, 0, roadL, H); line(roadL + roadW, 0, roadL + roadW, H);
+    g.strokeStyle = '#F7F3E8'; g.lineWidth = 4; g.setLineDash([22 * k, 18 * k]); g.lineDashOffset = -R.scroll;
+    for (let i = 1; i < 3; i++) line(roadL + laneW * i, 0, roadL + laneW * i, H);
+    g.setLineDash([]);
+    R.obs.forEach(drawObs);
+    if (!(R.inv > 0 && Math.floor(R.inv * 10) % 2 === 0)) drawCar(R.cx, carY);
+  };
+  let last = performance.now(); MG.running = true;
+  const loop = now => {
+    if (!MG || !MG.running) return;
+    const dt = Math.min(.05, (now - last) / 1000); last = now; R.el += dt;
+    const sp = (250 + R.el * 12) * k; R.scroll += sp * dt;
+    R.next -= dt;
+    if (R.next <= 0) {
+      const lanes = [0, 1, 2].sort(() => Math.random() - .5), n = Math.random() < Math.min(.45, R.el * .025) ? 2 : 1;
+      for (let i = 0; i < n; i++) R.obs.push({ lane: lanes[i], y: -40, t: pick(['rock', 'hole', 'buffalo']) });
+      if (Math.random() < .4) R.obs.push({ lane: lanes[2], y: -120, t: 'smile' });
+      R.next = Math.max(.55, 1 - R.el * .035);
+    }
+    R.cx += (laneX(R.lane) - R.cx) * Math.min(1, dt * 14);
+    if (R.inv > 0) R.inv -= dt;
+    R.obs.forEach(o => { o.y += sp * dt; });
+    const cr = wrap.getBoundingClientRect();
+    R.obs = R.obs.filter(o => {
+      if (o.y > H + 60) return false;
+      if (Math.abs(o.y - carY) < 40 * k && Math.abs(laneX(o.lane) - R.cx) < laneW * .55) {
+        if (o.t === 'smile') { R.smiles++; SFX.play('coin'); mFloat(cr.left + R.cx, cr.top + carY - 50, '+1 笑容', '#56683F'); hud(); return false; }
+        if (R.inv <= 0) {
+          R.hearts--; R.inv = 1.2; SFX.play('thud'); say('唉唷！'); R.sayT = 0; hud();
+          wrap.classList.remove('rshake'); void wrap.offsetWidth; wrap.classList.add('rshake');
+          return false;
+        }
+      }
+      return true;
+    });
+    R.sayT += dt; if (R.sayT > 3.2) { R.sayT = 0; R.sayI = (R.sayI + 1) % SAY.length; say(SAY[R.sayI]); }
+    draw();
+    $('#rideSay').style.left = R.cx + 'px';
+    setTimeBar(1 - R.el / T);
+    $('#mScore').textContent = `距離醫療站 ${Math.max(0, (T - R.el) * .3).toFixed(1)} 公里`;
+    if (R.hearts <= 0 || R.el >= T) { if (R.hearts > 0) SFX.play('honk'); finishMini(R.hearts, { smiles: R.smiles, sick: R.hearts <= 0 }); return; }
+    MG.raf = requestAnimationFrame(loop);
+  };
+  MG.raf = requestAnimationFrame(loop);
+}
+
+function finishMini(score, extra = {}) {
+  if (!MG) return;
+  stopMini();
+  const g = MINI[MG.game], stars = g.stars(score, extra), pts = g.points ? g.points(score, extra) : score;
+  const rec = MINI_BEST[MG.game] || { best: 0, stars: 0 }, newBest = pts > (rec.best || 0);
+  rec.best = Math.max(rec.best || 0, pts); rec.stars = Math.max(rec.stars || 0, stars);
+  MINI_BEST[MG.game] = rec; store.set('yuli_mini', MINI_BEST);
+  const ctx = MG.ctx;
+  let rw = null;
+  if (ctx) rw = ctx.reward(stars);
+  else if (!MG.practice) { rw = g.reward(score, stars, extra); rw.eff = adjEff(rw.eff); }
+  for (let i = 0; i < stars; i++) setTimeout(() => SFX.play('star', i), 250 + i * 260);
+  if (!stars) SFX.play('bad');
+  $('#mScore').textContent = '';
+  $('#mStage').innerHTML = `<div class="mintro"><div class="mstars">${[0, 1, 2].map(i => ART.star(i < stars)).join('')}</div>
+    <h3>${g.titles[stars]}</h3><p>${g.text(score, extra)}</p>${newBest ? '<div class="mbest" style="color:#B85D43;opacity:1;font-weight:900">刷新最佳紀錄！</div>' : ''}
+    ${rw ? `<div class="mchips">${effChips(0, rw.eff, null, rw.npc)}</div>` : '<div class="mrw">練習模式不會獲得獎勵</div>'}
+    <button class="bigbtn" type="button" id="mOk">${rw ? '收下獎勵' : '返回'}</button>
+    ${MG.practice ? '<button class="mskip" type="button" id="mAgain">再玩一次</button>' : ''}</div>`;
+  const game = MG.game, bid = MG.bid, practice = MG.practice;
+  $('#mOk').onclick = () => {
+    closeMini();
+    if (ctx) { ctx.done(stars); return; }
+    if (rw) { removeBubble(bid); changeStats(rw.eff); applyNpc(rw.npc); S.monthLog.push({ t: 'mini', name: g.name }); SFX.play('ok'); checkFail(); }
+  };
+  if (practice) $('#mAgain').onclick = () => { closeMini(); openMini(game, null, true); };
+  if (['rice', 'lily', 'ride'].every(x => (MINI_BEST[x] || {}).stars === 3)) unlock('minis');
+}
+
+/* ---------------- 開始 / 重來 ---------------- */
+function renderAll() { renderBar(); renderBuildings(); renderBubbles(); updateHUD(); }
+function resetGame() {
+  clearTimeout(rollTimer);
+  initState();
+  Object.assign(tut, { active: false, step: 0, phase: '', target: null });
+  document.body.classList.remove('tut-lock');
+  ['#tutMask', '#tutBox', '#tutRing'].forEach(s => $(s).style.display = 'none');
+  closeModal(); closeMini(); $('#trans').classList.remove('show');
+  $('#endScreen').style.display = 'none'; $('#saveView').classList.remove('show');
+  renderAll(); sizeMap();
+  $('#startScreen').style.display = 'flex';
+}
+$('#startBtn').addEventListener('click', () => {
+  SFX.init(); SFX.play('ok');
+  initState(); renderAll();
+  $('#startScreen').style.display = 'none';
+  sizeMap();
+  setTimeout(tutStart, 250);
+});
+document.querySelectorAll('#diffBox button').forEach(b => b.addEventListener('click', () => {
+  chosenDiff = b.dataset.d;
+  document.querySelectorAll('#diffBox button').forEach(x => x.classList.toggle('on', x === b));
+  $('#diffDesc').textContent = DIFF[chosenDiff].desc; SFX.play('click');
+}));
+function setSndIcon() { $('#sndBtn').innerHTML = { all: ICON.sndAll, sfx: ICON.sndOn, off: ICON.sndOff }[SFX.mode]; }
+$('#sndBtn').addEventListener('click', () => {
+  SFX.mode = { all: 'sfx', sfx: 'off', off: 'all' }[SFX.mode]; store.set('yuli_sound2', SFX.mode); setSndIcon();
+  SFX.init(); if (SFX.mode === 'all') BGM.start(); else BGM.stop();
+  toast({ all: '音樂＋音效', sfx: '只有音效', off: '靜音' }[SFX.mode]); SFX.play('tab');
+});
+$('#infoBtn').addEventListener('click', () => { if (S.busy || tut.active) return; SFX.play('click'); openPanel('npc'); });
+$('#achBtn').addEventListener('click', () => { SFX.init(); SFX.play('click'); openPanel('ach', true); });
+
+/* ---------------- 小鎮情報：人物／加乘／成就 ---------------- */
+function openPanel(tab, fromStart) {
+  const card = $('#mcard'); card.className = 'mcard';
+  let body = '';
+  if (tab === 'npc') {
+    body = NPC_KEYS.map(k => {
+      const n = NPC[k], v = S.npc[k];
+      return `<div class="prow"><div class="pface">${n.face}</div><div class="pinfo">
+        <div class="pn">${n.name}<span>${n.role}</span></div>
+        <div class="bar"><i style="width:${v}%;background:${v >= 80 ? '#E5A952' : '#7D8C69'}"></i></div>
+        <div class="pp ${v >= 80 ? 'on' : ''}">好感 ${v}｜${v >= 80 ? '已解鎖' : '好感 80 解鎖'}：${n.passive}</div>
+        <div class="pp">${S.gifted[k] ? '已收到一份心意' : '好感 60 時會送你一份心意'}</div></div></div>`;
+    }).join('') + `<div class="pp" style="margin-top:8px">事件選項上的「好感」標籤會影響人物對你的態度。</div>`;
+  } else if (tab === 'syn') {
+    body = SYN.map(x => {
+      const on = S.lv[x.a] >= 1 && S.lv[x.b] >= 1;
+      return `<div class="prow"><div class="syn-ic ${on ? '' : 'grayscale opacity-60'}">${ICON[x.a]}+${ICON[x.b]}</div><div class="pinfo">
+        <div class="pn">${x.name}<span>${on ? '已啟動' : '未啟動'}</span></div>
+        <div class="pp ${on ? 'on' : ''}">${BLD[x.a].name} ＋ ${BLD[x.b].name}：${x.desc}</div></div></div>`;
+    }).join('') + `<div class="pp" style="margin-top:8px">兩座相關建築都至少 Lv.1 就會自動啟動；同一座建築可以疊加多種加乘。</div>`;
+  } else if (tab === 'mini') {
+    body = Object.keys(MINI).map(k => {
+      const g = MINI[k], r = MINI_BEST[k] || {};
+      return `<div class="prow"><div class="pface">${g.art}</div><div class="pinfo">
+        <div class="pn">${g.name}<span>${g.season}</span></div>
+        <div class="pp">最佳成績 ${r.best != null ? r.best : '—'}｜${[0, 1, 2].map(i => ART.star(i < (r.stars || 0))).join('')}</div>
+        <button type="button" class="mplay" data-g="${k}">練習</button></div></div>`;
+    }).join('') + `<div class="pp" style="margin-top:8px">經營時，在相關事件選擇「親自參與」的選項就會進入小遊戲，成績決定事件成效；這裡的練習不會影響經營。</div>`;
+  } else {
+    body = `<div class="sec">成就 ${ACH.filter(a => ACH_DONE.has(a.id)).length} / ${ACH.length}</div><div class="achg">`
+      + ACH.map(a => `<div class="achc ${ACH_DONE.has(a.id) ? '' : 'lock'}">${ICON.medal}<div><b>${a.n}</b><span>${a.d}</span></div></div>`).join('')
+      + `</div><div class="sec">結局收集 ${END_SEEN.size} / 12</div><div class="ends">`
+      + Object.keys(ENDINGS).map(k => `<div class="${END_SEEN.has(k) ? 'got' : ''}">${END_SEEN.has(k) ? '《' + ENDINGS[k].t + '》' : '？？？'}</div>`).join('') + '</div>';
+  }
+  const tabs = [['npc', '人物'], ['syn', '加乘'], ['mini', '小遊戲'], ['ach', '成就']];
+  card.innerHTML = `<div class="ptabs">${tabs.map(([k, n]) => `<button type="button" class="t ${k === tab ? 'on' : ''}" data-t="${k}">${n}</button>`).join('')}<button type="button" class="pclose">關閉</button></div><div class="pbody">${body}</div>`;
+  card.querySelectorAll('.t').forEach(b => b.addEventListener('click', () => { SFX.play('tab'); openPanel(b.dataset.t, fromStart); }));
+  card.querySelector('.pclose').addEventListener('click', closeModal);
+  card.querySelectorAll('.mplay').forEach(b => b.addEventListener('click', () => { closeModal(); SFX.init(); openMini(b.dataset.g, null, true); }));
+  $('#modal').style.zIndex = fromStart ? '99' : '';
+  $('#modal').classList.add('show');
+}
+addEventListener('resize', () => { sizeMap(); placeRing(); });
+try { new ResizeObserver(() => { sizeMap(); placeRing(); }).observe($('#mapArea')); } catch (e) {}
+
+/* ---------------- 啟動 ---------------- */
+$('#mapSvgHost').innerHTML = mapSVG();
+fillIcons(); tryLogoPng(); setSndIcon();
+$('#cloudLayer').innerHTML = [[10, 46, 0], [44, 58, -24], [70, 52, -40]].map(([t, d, dl]) => `<div class="cloud" style="top:${t}%;animation-duration:${d}s;animation-delay:${dl}s">${ICON.cloud}</div>`).join('');
+$('#seasonFx .leaves').innerHTML = Array.from({ length: 7 }, (_, i) => `<i style="left:${6 + i * 13}%;animation-duration:${7 + (i % 3) * 2}s;animation-delay:${-i * 1.4}s"></i>`).join('');
+initState(); renderAll();
+requestAnimationFrame(sizeMap);
+</script>
+</body>
+</html>
