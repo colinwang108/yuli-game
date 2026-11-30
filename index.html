@@ -520,6 +520,10 @@ body.mgOn #app{visibility:hidden}body.mgOn #app *{animation-play-state:paused!im
 #postView{z-index:2}
 @media (max-height:620px){.reporter{font-size:12.5px}.tv{width:min(92vw,440px)}.months{gap:4px}.mchip{padding:3px 2px}.ecomment{font-size:13px}}
 
+.reloadBtn{font:inherit;font-size:11.5px;font-weight:900;color:#6E473B;background:#FFFDF6;border:2px solid #6E473B;border-radius:10px;padding:3px 9px;box-shadow:0 2px 0 #6E473B}
+.reloadBtn:active{transform:translateY(2px);box-shadow:none}
+.updBanner{position:absolute;left:50%;top:max(12px,env(safe-area-inset-top));transform:translateX(-50%);font:inherit;font-size:13px;font-weight:900;color:#F7F3E8;background:#B85D43;border:2.5px solid #6E473B;border-radius:14px;padding:8px 14px;box-shadow:0 3px 0 #6E473B;white-space:nowrap;animation:updPulse 1.6s ease-in-out infinite}
+@keyframes updPulse{50%{transform:translateX(-50%) scale(1.05)}}
 .verTag{font-size:11px;font-weight:700;color:rgba(110,71,59,.55);letter-spacing:.04em}
 #startScreen{position:fixed}
 
@@ -660,7 +664,9 @@ body.mgOn #app{visibility:hidden}body.mgOn #app *{animation-play-state:paused!im
   <div class="diff" id="diffBox"><button type="button" data-d="easy">輕鬆</button><button type="button" data-d="normal" class="on">標準</button><button type="button" data-d="hard">挑戰</button></div>
   <div id="diffDesc" style="font-size:12px;font-weight:700;margin:0 0 20px;color:#7D8C69">原汁原味的玉里一年</div>
   <button id="startBtn" class="bigbtn" type="button">開始經營</button>
-  <div class="verTag" style="position:absolute;right:12px;bottom:10px">v2.12｜2026-11-30</div>
+  <div style="position:absolute;right:10px;bottom:8px;display:flex;align-items:center;gap:8px">
+    <button type="button" id="reloadBtn" class="reloadBtn">重新整理</button><span class="verTag">v2.12｜2026-11-30</span></div>
+  <button type="button" id="updBanner" class="updBanner" style="display:none"></button>
   <button id="achBtn" type="button" style="margin-top:16px;background:none;border:none;font-weight:900;text-decoration:underline;font-size:13.5px">成就與結局收集</button>
 </div>
 
@@ -688,7 +694,7 @@ body.mgOn #app{visibility:hidden}body.mgOn #app *{animation-play-state:paused!im
 /* =========================================================
    《玉見好日子：玉里地方創生模擬器》
    ========================================================= */
-const APP_VERSION = 'v2.15', APP_DATE = '2026-11-30';
+const APP_VERSION = 'v2.16', APP_DATE = '2026-11-30';
 const $ = s => document.querySelector(s);
 const rnd = (a, b) => a + Math.random() * (b - a);
 const ri = (a, b) => Math.floor(rnd(a, b + 1));
@@ -3516,6 +3522,25 @@ $('#mapSvgHost').innerHTML = mapSVG(); $('#mapSvgHost').dataset.ext = '0';
 fillIcons(); tryLogoPng(); setSndIcon();
 document.querySelectorAll('.verTag').forEach(e => e.textContent = `${APP_VERSION}｜${APP_DATE}`);
 try { console.info(`玉見好日子 ${APP_VERSION} (${APP_DATE})`); } catch (e) {}
+/* ---------- 重新整理／檢查新版本（手機無法下拉重新整理時用） ---------- */
+function hardReload() {
+  try {
+    const u = new URL(location.href); u.searchParams.set('v', Date.now());
+    location.replace(u.toString());
+  } catch (e) { location.reload(); }
+}
+$('#reloadBtn').addEventListener('click', hardReload);
+(function checkUpdate() {
+  if (!/^https?:$/.test(location.protocol)) return;
+  try {
+    fetch(location.pathname + '?check=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : '').then(t => {
+      const m = t.match(/APP_VERSION = '(v[\d.]+)'/);
+      if (!m || m[1] === APP_VERSION) return;
+      const b = $('#updBanner'); b.textContent = `有新版本 ${m[1]}，點這裡更新`; b.style.display = 'block';
+      b.onclick = hardReload;
+    }).catch(() => {});
+  } catch (e) {}
+})();
 $('#cloudLayer').innerHTML = [[10, 46, 0], [44, 58, -24], [70, 52, -40]].map(([t, d, dl]) => `<div class="cloud" style="top:${t}%;animation-duration:${d}s;animation-delay:${dl}s">${ICON.cloud}</div>`).join('');
 $('#seasonFx .leaves').innerHTML = Array.from({ length: 7 }, (_, i) => `<i style="left:${6 + i * 13}%;animation-duration:${7 + (i % 3) * 2}s;animation-delay:${-i * 1.4}s"></i>`).join('');
 initState(); renderAll();
