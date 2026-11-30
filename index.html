@@ -446,6 +446,74 @@ body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-even
 .svhow b{color:#B85D43}
 .svbtns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .svbtns .bigbtn{font-size:15px;padding:8px 18px}
+/* ===== v2.8：結局動態演出 ===== */
+#rollBox{position:absolute;inset:0}
+.es{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .5s}
+.es.on{opacity:1}
+.tv{width:min(92vw,520px);background:#3B3330;border:6px solid #6E473B;border-radius:22px;padding:10px;box-shadow:0 10px 0 rgba(110,71,59,.35)}
+.es-news.on .tv{animation:tvOn .6s ease-out}
+@keyframes tvOn{0%{transform:scaleY(.02);filter:brightness(3)}60%{transform:scaleY(1.04)}100%{transform:none;filter:none}}
+.tvbar{color:#F7F3E8;font-size:13px;display:flex;gap:8px;align-items:center}
+.tvbar .live{background:#B85D43;padding:0 6px;border-radius:4px;font-weight:900;animation:liveB 1s steps(2) infinite}
+@keyframes liveB{50%{opacity:.45}}
+.tvbar .tvtime{margin-left:auto;opacity:.8;font-weight:700}
+.tvscreen{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin-top:6px;background:#222}
+.tvscreen canvas{width:100%;height:100%;display:block}
+.flash{position:absolute;left:10px;top:10px;background:#B85D43;color:#fff;font-weight:900;font-size:13px;padding:2px 10px;border-radius:6px;border:2px solid #F7F3E8;animation:flashIn .5s .3s both}
+@keyframes flashIn{from{transform:translateX(-140%)}to{transform:none}}
+.headline{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(30,20,15,0),rgba(30,20,15,.88) 35%);color:#fff;padding:26px 12px 10px;font-weight:900;font-size:clamp(15px,4.4vw,21px);line-height:1.4;min-height:40%}
+.caret{display:inline-block;width:3px;height:1em;background:#E5A952;margin-left:2px;vertical-align:-2px;animation:liveB .8s steps(2) infinite}
+.ticker{margin-top:8px;background:#E5A952;border-radius:8px;overflow:hidden;white-space:nowrap}
+.tick{display:inline-block;padding:4px 0;font-weight:900;font-size:12.5px;color:#6E473B;animation:tickM 16s linear infinite}
+@keyframes tickM{from{transform:translateX(30%)}to{transform:translateX(-50%)}}
+.reporter{margin-top:14px;width:min(92vw,520px);font-size:13.5px;font-weight:700;line-height:1.6;background:#FFFDF6;border:2px solid #6E473B;border-radius:14px;padding:8px 12px;animation:sumIn .6s 1.2s both}
+.reporter b{display:inline-block;background:#6E473B;color:#F7F3E8;border-radius:6px;padding:0 6px;margin-right:6px;font-size:12px}
+.paper{width:min(90vw,460px);background:#FBF7EC;border:2px solid #6E473B;box-shadow:0 12px 30px rgba(0,0,0,.25);padding:14px 16px;transform:rotate(-2deg)}
+.es-paper.on .paper{animation:spinIn 1s cubic-bezier(.2,.8,.3,1)}
+@keyframes spinIn{from{transform:rotate(-720deg) scale(.05)}to{transform:rotate(-2deg) scale(1)}}
+.mast{border-bottom:4px double #6E473B;display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:6px}
+.mast b{font-size:28px;letter-spacing:.12em;font-weight:900;font-family:"Noto Serif TC","PMingLiU",serif}
+.mast span{font-size:10.5px;font-weight:700;text-align:right;line-height:1.4}
+.paper h2{font-size:clamp(18px,5.2vw,24px);font-weight:900;line-height:1.35;margin:10px 0;color:#3B2A22;font-family:"Noto Serif TC","PMingLiU",serif}
+.pcols{display:grid;grid-template-columns:1.05fr 1fr;gap:10px;align-items:start}
+.pcols canvas{width:100%;aspect-ratio:4/3;display:block}
+.pcols ul{font-size:12px;line-height:1.55;padding-left:16px;margin:0;font-weight:700;list-style:square}
+.pquote{margin-top:10px;font-size:13px;font-weight:900;border-left:5px solid var(--ac);padding-left:8px}
+.ytitle{font-size:20px;font-weight:900;margin-bottom:12px}
+.months{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:min(92vw,460px)}
+.mchip{opacity:0;transform:scale(.3);background:#FFFDF6;border:2px solid #6E473B;border-radius:12px;padding:5px 3px;text-align:center}
+.mchip.on{opacity:1;transform:none;transition:all .35s cubic-bezier(.3,1.6,.5,1)}
+.mchip b{display:block;font-size:13px;color:#7D8C69}
+.mchip span{font-size:10.5px;font-weight:700;line-height:1.3;display:block}
+.mchip.bad{border-color:#B85D43;background:#FBEDE6}.mchip.bad b{color:#B85D43}
+.estamp{margin-top:20px;font-size:clamp(22px,6.5vw,32px);font-weight:900;color:var(--c);border:5px double var(--c);border-radius:14px;padding:6px 16px;background:rgba(255,253,246,.85);opacity:0;transform:rotate(-6deg) scale(3.2)}
+.estamp.on{animation:slam .45s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes slam{to{opacity:1;transform:rotate(-6deg) scale(1)}}
+.ecomment{max-width:min(90vw,440px);text-align:center;font-size:14px;font-weight:700;line-height:1.7;margin-top:14px;opacity:0;transition:opacity .8s}
+.ecomment.on{opacity:1}
+#endFx{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:3;transition:background 1s}
+#endFx.dim{background:rgba(90,90,90,.18)}
+#endFx i{position:absolute;top:-6%;display:block}
+.fx-confetti{width:9px;height:14px;animation:fxFall linear forwards}
+.fx-coins{width:14px;height:14px;border-radius:50%;background:#C9B074;border:2px solid #6E473B;animation:fxFall linear forwards}
+.fx-leaves{width:14px;height:8px;border-radius:0 80% 0 80%;background:#7D8C69;border:1px solid #56683F;animation:fxSway linear forwards}
+.fx-petals{width:11px;height:11px;border-radius:60% 0 60% 0;background:#7E8AA3;border:1px solid #5E6B85;animation:fxSway linear forwards}
+#endFx i.fx-hearts{width:22px;height:22px;top:auto;bottom:-6%;animation:fxRise ease-out forwards}
+.fx-hearts svg{width:100%;height:100%}
+.fx-sparkle{width:12px;height:12px;background:#E5A952;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:fxTw ease-in-out forwards}
+.fx-fireflies{width:8px;height:8px;border-radius:50%;background:#F2D27A;box-shadow:0 0 10px 4px rgba(242,210,122,.7);animation:fxFly ease-in-out forwards}
+.fx-rain{width:2px;height:22px;background:rgba(110,125,140,.6);animation:fxFall linear forwards}
+.fx-smog{width:180px;height:90px;border-radius:50%;background:rgba(130,122,110,.28);filter:blur(6px);animation:fxDrift linear forwards}
+@keyframes fxFall{to{transform:translateY(112vh) rotate(540deg)}}
+@keyframes fxSway{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(30px,55vh) rotate(200deg)}100%{transform:translate(-20px,112vh) rotate(400deg)}}
+@keyframes fxRise{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-110vh) scale(1.1);opacity:0}}
+@keyframes fxTw{0%,100%{transform:scale(0);opacity:0}50%{transform:scale(1.4) rotate(45deg);opacity:1}}
+@keyframes fxFly{0%{transform:translate(0,0);opacity:0}30%{opacity:1}100%{transform:translate(40px,-60px);opacity:0}}
+@keyframes fxDrift{from{transform:translateX(-30vw)}to{transform:translateX(60vw)}}
+#skipBtn{z-index:5}
+#postView{z-index:2}
+@media (max-height:620px){.reporter{font-size:12.5px}.tv{width:min(92vw,440px)}.months{gap:4px}.mchip{padding:3px 2px}.ecomment{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -540,6 +608,7 @@ body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-even
 
 <div id="endScreen" class="screen">
   <div id="rollBox"></div>
+  <div id="endFx"></div>
   <button id="skipBtn" type="button">直接查看明信片</button>
   <div id="postView">
     <canvas id="pc" width="1200" height="800"></canvas>
@@ -1027,6 +1096,7 @@ const SFX = {
         case 'build': this.noise(.18, .14, 0, 350, 'lowpass'); T(160, .16, 'sine', .12, 0, 90); [523, 659, 784, 1047].forEach((f, i) => T(f, .16, 'triangle', .1, .12 + i * .07)); break;
         case 'flip': this.noise(.28, .06, 0, 2600, 'bandpass'); break;
         case 'tick': T(1500, .03, 'triangle', .04); break;
+        case 'news': [784, 988, 784, 1175].forEach((f, i) => T(f, .16, 'square', .045, i * .14)); break;
         case 'click': T(700, .05, 'sine', .08); break;
         case 'ok': T(660, .08, 'sine', .1); T(880, .14, 'sine', .1, .06); break;
         case 'bad': T(300, .32, 'sawtooth', .05, 0, 170); break;
@@ -1081,7 +1151,7 @@ function initState() {
     lastRedMonth: -99, lastSingle: null, gameOver: false, ended: false,
     confirmSkip: false, busy: false, displayMoney: d.money,
     npc: { chief: 30, grandma: 30, youth: 30, doctor: 30 }, gifted: {}, follow: [],
-    damaged: false, mIn: 0, mOut: 0, snap: { care: d.stat, sus: d.stat }
+    damaged: false, mIn: 0, mOut: 0, snap: { care: d.stat, sus: d.stat }, allLog: []
   });
   persistentDisasters = [];
   climateResolved = false;
@@ -1809,13 +1879,14 @@ function endOfMonth() {
     const [p, note] = persistPenalty(d); changeStats(p, true); hurt = true;
     notes.push(`${d.def.short}持續災損：照護力 ${p.care}${p.sus ? '、永續值 ' + p.sus : ''}${note}`);
   });
-  if (hurt) { S.damaged = true; SFX.play('bad'); }
+  if (hurt) { S.damaged = true; SFX.play('bad'); S.monthLog.push({ t: 'dmg', name: '災損' }); }
   const up = upkeep(); addMoney(-up);
   notes.push(`每月固定營運開銷 -${up} 金幣${S.npc.youth >= 80 ? '（阿哲協助，七折）' : ''}`);
   updateHUD();
   const report = { inc: S.mIn, out: S.mOut, dc: S.care - S.snap.care, ds: S.sus - S.snap.sus };
   const summary = composeSummary(S.monthLog);
   S.history.push({ m: S.month, summary });
+  S.allLog = S.allLog.concat(S.monthLog.map(a => Object.assign({ m: S.month }, a)));
   S.monthLog = [];
   if (checkFail()) return;
   if (S.month === 12) { endGame(finalType()); return; }
@@ -1875,6 +1946,7 @@ let rollTimer = null;
 function endGame(type) {
   if (S.ended) return;
   S.ended = true; S.gameOver = true; S.busy = true; S.endType = type;
+  S.allLog = (S.allLog || []).concat(S.monthLog.map(a => Object.assign({ m: S.month }, a))); S.monthLog = [];
   closeModal();
   END_SEEN.add(type); store.set('yuli_end', [...END_SEEN]);
   const early = ['money', 'sus', 'care'].includes(type);
@@ -1883,41 +1955,420 @@ function endGame(type) {
   SFX.play(early ? 'bad' : 'end');
   setTimeout(() => showCredits(type), 800);
 }
+/* =========================================================
+   結局演出：新聞快訊 → 報紙頭版 → 一年回顧 → 蓋章
+   ========================================================= */
+const ETHEME = {
+  miracle:  { scene: 'festival', fx: 'confetti', good: true, accent: '#E5A952', bg: '#FBF3DC', stamp: '奇蹟郵戳',
+    news: '玉里社企締造地方創生奇蹟 長輩安心、青年回流', paper: '縱谷奇蹟！長輩安心、青年回流、社企獲利三贏',
+    reporter: '記者在市區現場看到，返鄉青年和長輩一起擺攤，老街重新熱鬧了起來。' },
+  guardian: { scene: 'sunset', fx: 'hearts', good: true, accent: '#B85D43', bg: '#FBEDE3', stamp: '熱血郵戳',
+    news: '社企把錢都花在長輩身上？居民：他是我們的家人', paper: '帳本很薄、人情很厚 熱血社企守住縱谷',
+    reporter: '這間社企的帳戶所剩不多，但走在路上，每位長輩都叫得出老闆的名字。' },
+  green:    { scene: 'green', fx: 'leaves', good: true, accent: '#7D8C69', bg: '#EEF2E2', stamp: '綠色郵戳',
+    news: '有機契作、湧泉漁場雙雙獲利 花東綠色經濟新典範', paper: '綠色經濟領航！玉里證明環保也能賺錢',
+    reporter: '三民湧泉的冷泉漁場訂單排到明年，契作農友的收入也比去年高。' },
+  silver:   { scene: 'clinic', fx: 'sparkle', good: true, accent: '#7D8C69', bg: '#F2F1E4', stamp: '幸福郵戳',
+    news: '南花蓮最溫暖的照護網 偏鄉長輩看病不再苦等', paper: '醫養結合新模式 各地鄉鎮組團來玉里取經',
+    reporter: '偏鄉醫療站門口，接駁車一班接一班，長輩說看醫生終於不用等一整天。' },
+  landlord: { scene: 'city', fx: 'coins', good: false, accent: '#8A8070', bg: '#EEEBE3', stamp: '地主郵戳',
+    news: '營收創新高 但部落祭儀消失、老街變連鎖店', paper: '縱谷地主賺飽飽 居民嘆：玉里變得好陌生',
+    reporter: '停車場擴建了三倍，但我們問了十位居民，有七位說不認得這條老街了。' },
+  culture:  { scene: 'culture', fx: 'petals', good: true, accent: '#5E6B85', bg: '#EEF0F2', stamp: '璞石閣郵戳',
+    news: '璞石閣文化復興 豐年祭、客家歌謠重回街頭', paper: '老文化、新生命 玉里成為文化觀光新熱點',
+    reporter: '五穀宮前，阿嬤教孩子唱客家山歌，旁邊是部落青年在練豐年祭的舞步。' },
+  lamp:     { scene: 'night', fx: 'fireflies', good: true, accent: '#E5A952', bg: '#F3EFE4', stamp: '提燈郵戳',
+    news: '偏鄉提燈人 接駁車半夜也出發', paper: '暖心社企點亮偏鄉 長輩：有你們真好',
+    reporter: '晚上十點，社企的接駁車還在山路上，車燈照亮了回家的路。' },
+  steady:   { scene: 'sprout', fx: 'sparkle', good: true, accent: '#7D8C69', bg: '#F4F2E6', stamp: '耕耘郵戳',
+    news: '沒有奇蹟，只有每天的努力 玉里社企穩健走過第一年', paper: '穩紮穩打 小鎮耕耘者寫下第一年',
+    reporter: '社企的成績不算驚人，但每個月都按時發薪水，也按時去看每一位長輩。' },
+  struggle: { scene: 'storm', fx: 'rain', good: false, accent: '#7D7A70', bg: '#EDEBE5', stamp: '風雨郵戳',
+    news: '颱風、地震接連來襲 社企咬牙撐過一年', paper: '風雨中不放棄 苦撐創生者守住玉里',
+    reporter: '道路還在搶修，社企的招牌也被吹歪了，但他們說明年還要繼續。' },
+  money:    { scene: 'closed', fx: 'rain', good: false, accent: '#8A8070', bg: '#E9E6DF', stamp: '暫停營業',
+    news: '快訊｜玉里社企資金斷鏈 宣布暫停營業', paper: '理想撞上現實 熱血社企黯然熄燈',
+    reporter: '社企大門貼上了暫停營業的告示，幾位長輩還在門口等接駁車。' },
+  sus:      { scene: 'tourbus', fx: 'smog', good: false, accent: '#8A8070', bg: '#ECE8E0', stamp: '失魂郵戳',
+    news: '遊覽車塞爆農路、祭儀變表演 居民：玉里沒有靈魂了', paper: '觀光大亨的代價 玉里失去了什麼？',
+    reporter: '假日的台9線塞了兩公里，部落的豐年祭變成每天三場的商業表演。' },
+  care:     { scene: 'emptybench', fx: 'rain', good: false, accent: '#8A8070', bg: '#E9E8E2', stamp: '失守郵戳',
+    news: '偏鄉長輩就醫無門 照護網全面失守', paper: '縱谷銀髮防線崩潰 長輩等不到接駁車',
+    reporter: '觀音聚落的長椅上空無一人，原本每天等車的阿公阿嬤，已經好幾天沒出門了。' }
+};
+const NPC_QUOTE = {
+  chief: ['部落的孩子願意回來了，謝謝你。', '祭儀不是表演，希望你記得。'],
+  grandma: ['有你們在，阿嬤每天都很開心。', '唉，以前的玉里不是這樣的。'],
+  youth: ['我決定留在玉里開第二間店！', '我可能還是要去台北找工作了。'],
+  doctor: ['偏鄉長輩終於不用再苦等了。', '我們盡力了，但人手真的不夠。']
+};
+
+/* ---------- 共用插畫：依結局畫出不同場景 ---------- */
+function drawScene(g, X, Y, w, h, key) {
+  const T = ETHEME[key] || ETHEME.steady, sc = T.scene, m = Math.min(w, h), lw = Math.max(2, m * .009);
+  const P = (fx, fy) => [X + fx * w, Y + fy * h];
+  const rr = (x, y, ww, hh, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + ww, y, x + ww, y + hh, r); g.arcTo(x + ww, y + hh, x, y + hh, r); g.arcTo(x, y + hh, x, y, r); g.arcTo(x, y, x + ww, y, r); g.closePath(); };
+  const grey = ['closed', 'emptybench', 'storm', 'tourbus', 'city'].includes(sc);
+  g.save(); rr(X, Y, w, h, Math.min(24, m * .06)); g.clip();
+  g.lineCap = 'round'; g.lineJoin = 'round';
+  // 天空
+  const SKY = { night: ['#4F4B5E', '#6E6878'], sunset: ['#EFC29A', '#F7E3C8'], storm: ['#B9B6AC', '#D6D2C6'], closed: ['#C9C4BA', '#DDD8CC'],
+    tourbus: ['#CFC8BA', '#E2DCCF'], emptybench: ['#BDBDB3', '#D6D4C9'], city: ['#D6D0C4', '#E6E1D5'] }[sc] || ['#F3E8CF', '#F7F1E2'];
+  const sg = g.createLinearGradient(0, Y, 0, Y + h * .8); sg.addColorStop(0, SKY[0]); sg.addColorStop(1, SKY[1]);
+  g.fillStyle = sg; g.fillRect(X, Y, w, h);
+  // 天體
+  if (sc === 'night') {
+    g.fillStyle = '#F7F3E8';
+    for (let i = 0; i < 26; i++) { const a = Math.sin(i * 12.9) * 1e4, b = Math.sin(i * 78.2) * 1e4; g.beginPath(); g.arc(X + (a - Math.floor(a)) * w, Y + (b - Math.floor(b)) * h * .45, m * .006 + (i % 3) * m * .002, 0, 7); g.fill(); }
+    const [mx, my] = P(.76, .18); g.fillStyle = '#F7F1DC'; g.beginPath(); g.arc(mx, my, m * .075, 0, 7); g.fill();
+    g.fillStyle = SKY[0]; g.beginPath(); g.arc(mx + m * .035, my - m * .02, m * .065, 0, 7); g.fill();
+  } else if (['storm', 'closed', 'emptybench'].includes(sc)) {
+    const cloud = (cx, cy, s, c) => { g.fillStyle = c; [[0, 0, 1], [-.9, .2, .7], [.9, .2, .75], [.4, -.4, .7]].forEach(([dx, dy, r]) => { g.beginPath(); g.arc(cx + dx * s, cy + dy * s, r * s, 0, 7); g.fill(); }); };
+    cloud(...P(.28, .17), m * .09, '#9E9A90'); cloud(...P(.72, .13), m * .11, '#A9A59B'); cloud(...P(.55, .26), m * .07, '#B3AFA5');
+  } else if (sc === 'sunset') {
+    const [sx, sy] = P(.62, .5); g.fillStyle = '#E8A060'; g.beginPath(); g.arc(sx, sy, m * .16, 0, 7); g.fill();
+  } else {
+    const [sx, sy] = P(.76, .19), sr = m * .085;
+    g.strokeStyle = sc === 'tourbus' || sc === 'city' ? '#C9B98E' : '#E5A952'; g.lineWidth = lw * 1.6;
+    for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; g.beginPath(); g.moveTo(sx + Math.cos(a) * sr * 1.35, sy + Math.sin(a) * sr * 1.35); g.lineTo(sx + Math.cos(a) * sr * 1.8, sy + Math.sin(a) * sr * 1.8); g.stroke(); }
+    g.fillStyle = sc === 'tourbus' || sc === 'city' ? '#D9C79A' : '#E5A952'; g.strokeStyle = '#6E473B'; g.lineWidth = lw; g.beginPath(); g.arc(sx, sy, sr, 0, 7); g.fill(); g.stroke();
+  }
+  if (sc === 'festival') { // 彩虹
+    ['#B85D43', '#E5A952', '#A6B092', '#7D8C69'].forEach((c, i) => { g.strokeStyle = c; g.lineWidth = m * .022; g.beginPath(); g.arc(...P(.4, .62), w * (.42 - i * .035), Math.PI * 1.08, Math.PI * 1.92); g.stroke(); });
+  }
+  // 山
+  const MT = sc === 'night' ? ['#5E6656', '#4D5546'] : grey ? ['#A8A99A', '#959786'] : sc === 'culture' ? ['#9FA88D', '#7D8C69'] : ['#A6B092', '#7D8C69'];
+  const mtn = (pts, fill) => { g.beginPath(); pts.forEach(([fx, fy], i) => { const [x, y] = P(fx, fy); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fillStyle = fill; g.fill(); g.lineWidth = lw * 1.2; g.strokeStyle = '#6E473B'; g.stroke(); };
+  mtn([[-.03, .74], [.3, .38], [.5, .54], [.72, .35], [1.05, .74]], MT[0]);
+  mtn([[-.03, .83], [.2, .61], [.43, .73], [.65, .58], [1.05, .83]], MT[1]);
+  // 地面
+  const GROUND = { night: '#6E6650', sprout: '#DCE4C2', city: '#BDB5A6', tourbus: '#C3BBAA', closed: '#CFC7B4', emptybench: '#C9C3B3', storm: '#D2C9B1', green: '#DCE4C2' }[sc] || '#EFE2BB';
+  g.fillStyle = GROUND; g.fillRect(X, Y + h * .8, w, h * .2 + 2);
+  g.strokeStyle = sc === 'night' ? '#857A5C' : (sc === 'city' || sc === 'tourbus') ? '#F7F3E8' : sc === 'sprout' || sc === 'green' ? '#A6B092' : '#E5A952';
+  g.lineWidth = lw * 1.2;
+  if (sc === 'city' || sc === 'tourbus') { g.setLineDash([m * .04, m * .03]); for (let fy = .87; fy < 1; fy += .06) { g.beginPath(); g.moveTo(X, Y + h * fy); g.lineTo(X + w, Y + h * fy); g.stroke(); } g.setLineDash([]); }
+  else for (let fy = .84; fy < 1; fy += .04) { g.beginPath(); g.moveTo(X + w * .04, Y + h * fy); g.quadraticCurveTo(X + w * .5, Y + h * (fy - .02), X + w * .96, Y + h * fy); g.stroke(); }
+  // 小物件
+  const house = (fx, fy, s, opt = {}) => {
+    const [hx, hy] = P(fx, fy), S2 = m * s;
+    g.fillStyle = opt.body || '#6E473B'; g.strokeStyle = '#6E473B'; g.lineWidth = lw;
+    g.beginPath(); g.moveTo(hx - S2 * .5, hy); g.lineTo(hx - S2 * .5, hy - S2 * .65); g.lineTo(hx, hy - S2); g.lineTo(hx + S2 * .5, hy - S2 * .65); g.lineTo(hx + S2 * .5, hy); g.closePath(); g.fill();
+    g.lineWidth = S2 * .09; g.beginPath(); g.moveTo(hx - S2 * .64, hy - S2 * .58); g.lineTo(hx, hy - S2 * 1.1); g.lineTo(hx + S2 * .64, hy - S2 * .58); g.stroke();
+    if (opt.solar) { g.fillStyle = '#5F6B78'; g.save(); g.translate(hx + S2 * .25, hy - S2 * .86); g.rotate(.62); g.fillRect(-S2 * .2, -S2 * .05, S2 * .4, S2 * .1); g.restore(); }
+    const ww = S2 * .4, wh = S2 * .34, wx = hx - ww / 2, wy = hy - S2 * .55;
+    if (opt.glow) { g.save(); g.shadowColor = '#F2C46B'; g.shadowBlur = S2 * .5; }
+    g.fillStyle = opt.dark ? '#8E8476' : '#E5A952'; rr(wx, wy, ww, wh, 4); g.fill(); if (opt.glow) g.restore();
+    g.strokeStyle = '#6E473B'; g.lineWidth = lw * .9; g.stroke();
+    g.beginPath(); g.moveTo(hx, wy); g.lineTo(hx, wy + wh); g.moveTo(wx, wy + wh / 2); g.lineTo(wx + ww, wy + wh / 2); g.stroke();
+    return [hx, hy, S2];
+  };
+  const person = (fx, fy, s, c, cane) => {
+    const [px, py] = P(fx, fy), r = m * s;
+    g.fillStyle = c; g.strokeStyle = '#6E473B'; g.lineWidth = lw * .8;
+    g.beginPath(); g.moveTo(px - r * .7, py); g.quadraticCurveTo(px, py - r * 2.4, px + r * .7, py); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = '#F0D3A0'; g.beginPath(); g.arc(px, py - r * 2.1, r * .55, 0, 7); g.fill(); g.stroke();
+    if (cane) { g.beginPath(); g.moveTo(px + r * .9, py); g.lineTo(px + r * .9, py - r * 1.3); g.quadraticCurveTo(px + r * .9, py - r * 1.6, px + r * .6, py - r * 1.5); g.stroke(); }
+  };
+  const heart = (cx, cy, s, c) => { g.fillStyle = c; g.strokeStyle = '#6E473B'; g.lineWidth = lw * .8; g.beginPath(); g.moveTo(cx, cy + s * .9); g.bezierCurveTo(cx - s * 1.4, cy, cx - s * .8, cy - s * 1.1, cx, cy - s * .35); g.bezierCurveTo(cx + s * .8, cy - s * 1.1, cx + s * 1.4, cy, cx, cy + s * .9); g.fill(); g.stroke(); };
+  const bench = (fx, fy, s) => { const [bx, by] = P(fx, fy), S2 = m * s; g.strokeStyle = '#6E473B'; g.lineWidth = lw * 1.4; g.beginPath(); g.moveTo(bx - S2, by - S2 * .45); g.lineTo(bx + S2, by - S2 * .45); g.moveTo(bx - S2, by - S2 * .8); g.lineTo(bx + S2, by - S2 * .8); g.moveTo(bx - S2 * .85, by); g.lineTo(bx - S2 * .85, by - S2 * .45); g.moveTo(bx + S2 * .85, by); g.lineTo(bx + S2 * .85, by - S2 * .45); g.stroke(); };
+  const vehicle = (fx, fy, s, body, long) => {
+    const [vx, vy] = P(fx, fy), S2 = m * s, L = long ? 2.4 : 1.5;
+    g.fillStyle = body; g.strokeStyle = '#6E473B'; g.lineWidth = lw; rr(vx - S2 * L / 2, vy - S2 * .8, S2 * L, S2 * .7, S2 * .15); g.fill(); g.stroke();
+    g.fillStyle = '#F7F3E8'; for (let i = 0; i < (long ? 5 : 2); i++) { rr(vx - S2 * L / 2 + S2 * .12 + i * S2 * .44, vy - S2 * .7, S2 * .32, S2 * .25, 3); g.fill(); g.stroke(); }
+    g.fillStyle = '#6E473B'; [-.3, .3].forEach(d => { g.beginPath(); g.arc(vx + d * S2 * L, vy - S2 * .08, S2 * .13, 0, 7); g.fill(); });
+  };
+  switch (sc) {
+    case 'festival': {
+      g.strokeStyle = '#6E473B'; g.lineWidth = lw * .7; g.beginPath(); g.moveTo(...P(.02, .5)); g.quadraticCurveTo(...P(.4, .62), ...P(.98, .48)); g.stroke();
+      for (let i = 1; i < 9; i++) { const t = i / 9, x = X + w * (.02 + .96 * t), y = Y + h * (.5 + Math.sin(t * Math.PI) * .1 - t * .02); g.fillStyle = i % 2 ? '#B85D43' : '#E5A952'; rr(x - m * .015, y, m * .03, m * .045, 4); g.fill(); g.stroke(); }
+      house(.41, .88, .34); person(.68, .92, .03, '#E5A952'); person(.76, .93, .03, '#7D8C69', true); person(.84, .92, .025, '#B85D43');
+      for (let i = 0; i < 30; i++) { const a = Math.sin(i * 33.1) * 1e4, b = Math.sin(i * 7.7) * 1e4; g.fillStyle = ['#B85D43', '#E5A952', '#7D8C69', '#F7F3E8'][i % 4]; g.save(); g.translate(X + (a - Math.floor(a)) * w, Y + (b - Math.floor(b)) * h * .55); g.rotate(i); g.fillRect(-m * .008, -m * .004, m * .016, m * .008); g.restore(); }
+      break;
+    }
+    case 'sunset': house(.3, .88, .3); person(.62, .93, .04, '#7D8C69', true); person(.72, .93, .035, '#E5A952'); heart(...P(.67, .62), m * .05, '#B85D43'); break;
+    case 'green': {
+      house(.38, .88, .32, { solar: true });
+      g.fillStyle = '#B9C4A7'; g.beginPath(); g.ellipse(...P(.78, .92), w * .14, h * .04, 0, 0, 7); g.fill();
+      const [fx2, fy2] = P(.78, .86); g.fillStyle = '#F7F3E8'; g.strokeStyle = '#6E473B'; g.lineWidth = lw;
+      g.save(); g.translate(fx2, fy2); g.rotate(-.5); g.beginPath(); g.ellipse(0, 0, m * .05, m * .02, 0, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(-m * .05, 0); g.lineTo(-m * .075, -m * .02); g.lineTo(-m * .075, m * .02); g.closePath(); g.fill(); g.stroke(); g.restore();
+      for (let i = 0; i < 6; i++) { const [lx, ly] = P(.1 + i * .15, .35 + (i % 2) * .1); g.fillStyle = '#7D8C69'; g.save(); g.translate(lx, ly); g.rotate(i); g.beginPath(); g.ellipse(0, 0, m * .02, m * .009, 0, 0, 7); g.fill(); g.restore(); }
+      break;
+    }
+    case 'clinic': {
+      const [cx, cy] = P(.38, .88), S2 = m * .34;
+      g.fillStyle = '#F7F3E8'; g.strokeStyle = '#6E473B'; g.lineWidth = lw;
+      g.beginPath(); g.moveTo(cx - S2 * .55, cy); g.lineTo(cx - S2 * .55, cy - S2 * .55); g.quadraticCurveTo(cx, cy - S2 * 1.15, cx + S2 * .55, cy - S2 * .55); g.lineTo(cx + S2 * .55, cy); g.closePath(); g.fill(); g.stroke();
+      g.fillStyle = '#7D8C69'; g.beginPath(); g.arc(cx, cy - S2 * .55, S2 * .16, 0, 7); g.fill(); g.stroke();
+      g.strokeStyle = '#F7F3E8'; g.lineWidth = S2 * .06; g.beginPath(); g.moveTo(cx, cy - S2 * .66); g.lineTo(cx, cy - S2 * .44); g.moveTo(cx - S2 * .11, cy - S2 * .55); g.lineTo(cx + S2 * .11, cy - S2 * .55); g.stroke();
+      bench(.68, .93, .05); person(.66, .9, .025, '#7D8C69', true); vehicle(.86, .97, .07, '#E5A952');
+      break;
+    }
+    case 'city': {
+      [[.12, .5], [.27, .42], [.44, .55], [.6, .4], [.78, .48]].forEach(([fx, fy], i) => { const [bx, by] = P(fx, fy); const bw = w * .13, bh = Y + h * .82 - by; g.fillStyle = i % 2 ? '#A39C8F' : '#B3ACA0'; g.strokeStyle = '#6E473B'; g.lineWidth = lw; g.fillRect(bx, by, bw, bh); g.strokeRect(bx, by, bw, bh); g.fillStyle = '#D9D2C2'; for (let r = 0; r < 5; r++) for (let c = 0; c < 3; c++) g.fillRect(bx + bw * (.15 + c * .28), by + bh * (.08 + r * .17), bw * .16, bh * .09); });
+      for (let i = 0; i < 4; i++) { const [tx, ty] = P(.15 + i * .22, .9); g.fillStyle = '#8A7462'; g.fillRect(tx, ty - m * .015, m * .025, m * .015); }
+      for (let i = 0; i < 5; i++) { const [cx2, cy2] = P(.2 + i * .15, .2 + (i % 2) * .06); g.fillStyle = '#C9B074'; g.strokeStyle = '#6E473B'; g.lineWidth = lw * .7; g.beginPath(); g.arc(cx2, cy2, m * .022, 0, 7); g.fill(); g.stroke(); }
+      break;
+    }
+    case 'culture': {
+      house(.6, .88, .3);
+      const [tx, ty] = P(.2, .84), S2 = m * .22; g.fillStyle = '#B85D43'; g.strokeStyle = '#6E473B'; g.lineWidth = lw;
+      g.fillRect(tx - S2 * .4, ty - S2 * .5, S2 * .8, S2 * .5); g.strokeRect(tx - S2 * .4, ty - S2 * .5, S2 * .8, S2 * .5);
+      g.fillStyle = '#6E473B'; g.beginPath(); g.moveTo(tx - S2 * .7, ty - S2 * .45); g.quadraticCurveTo(tx, ty - S2 * .7, tx + S2 * .7, ty - S2 * .45); g.quadraticCurveTo(tx, ty - S2 * 1, tx - S2 * .7, ty - S2 * .45); g.fill();
+      g.strokeStyle = '#6E473B'; g.lineWidth = lw * .7; g.beginPath(); g.moveTo(...P(.02, .42)); g.lineTo(...P(.98, .42)); g.stroke();
+      for (let i = 0; i < 7; i++) { const [bx, by] = P(.08 + i * .13, .42); g.fillStyle = i % 2 ? '#5E6B85' : '#7E8AA3'; g.fillRect(bx, by, m * .05, m * .09); g.strokeRect(bx, by, m * .05, m * .09); }
+      const band = Y + h * .95; for (let i = 0; i < 24; i++) { const x = X + i * w / 24; g.fillStyle = ['#B85D43', '#E5A952', '#3B3330'][i % 3]; g.beginPath(); g.moveTo(x, band + h * .05); g.lineTo(x + w / 48, band); g.lineTo(x + w / 24, band + h * .05); g.fill(); }
+      break;
+    }
+    case 'night': {
+      house(.41, .88, .34, { glow: true });
+      for (let i = 0; i < 4; i++) { const [lx, ly] = P(.08 + i * .27, .93); g.strokeStyle = '#3B3330'; g.lineWidth = lw; g.beginPath(); g.moveTo(lx, ly); g.lineTo(lx, ly - m * .12); g.stroke(); g.save(); g.shadowColor = '#F2C46B'; g.shadowBlur = m * .05; g.fillStyle = '#F2C46B'; g.beginPath(); g.arc(lx, ly - m * .13, m * .018, 0, 7); g.fill(); g.restore(); }
+      vehicle(.78, .97, .06, '#E5A952');
+      break;
+    }
+    case 'sprout': {
+      house(.5, .84, .3);
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 11; c++) { const [sx2, sy2] = P(.05 + c * .09, .89 + r * .04); g.strokeStyle = '#56683F'; g.lineWidth = lw; g.beginPath(); g.moveTo(sx2, sy2); g.lineTo(sx2, sy2 - m * .02); g.moveTo(sx2, sy2 - m * .012); g.lineTo(sx2 - m * .012, sy2 - m * .024); g.moveTo(sx2, sy2 - m * .012); g.lineTo(sx2 + m * .012, sy2 - m * .024); g.stroke(); }
+      break;
+    }
+    case 'storm': {
+      ['#C9A796', '#D9C79A', '#B6BEA6'].forEach((c, i) => { g.strokeStyle = c; g.lineWidth = m * .016; g.beginPath(); g.arc(...P(.72, .72), w * (.28 - i * .03), Math.PI * 1.1, Math.PI * 1.9); g.stroke(); });
+      house(.36, .88, .32, { body: '#7A5A4C' });
+      g.strokeStyle = '#6E473B'; g.lineWidth = lw; g.setLineDash([m * .03, m * .02]); g.beginPath(); g.moveTo(...P(.6, .95)); g.lineTo(...P(.98, .9)); g.stroke(); g.setLineDash([]);
+      break;
+    }
+    case 'closed': {
+      const [hx, hy, S2] = house(.41, .88, .34, { body: '#7E6A5E', dark: true });
+      g.save(); g.translate(hx + S2 * .2, hy - S2 * .15); g.rotate(-.12); g.fillStyle = '#F7F3E8'; g.strokeStyle = '#6E473B'; g.lineWidth = lw; g.fillRect(-S2 * .45, -S2 * .14, S2 * .9, S2 * .28); g.strokeRect(-S2 * .45, -S2 * .14, S2 * .9, S2 * .28);
+      g.fillStyle = '#B85D43'; g.font = `900 ${S2 * .15}px "Noto Sans TC",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('暫停營業', 0, 0); g.restore();
+      break;
+    }
+    case 'tourbus': {
+      vehicle(.25, .93, .09, '#E5A952', true); vehicle(.68, .97, .09, '#D9C9AE', true);
+      for (let i = 0; i < 14; i++) { const [px, py] = P(.05 + i * .065, .84 + (i % 2) * .02); g.fillStyle = ['#B85D43', '#7D8C69', '#E5A952'][i % 3]; g.beginPath(); g.arc(px, py, m * .01, 0, 7); g.fill(); }
+      for (let i = 0; i < 4; i++) { const [sx2, sy2] = P(.15 + i * .25, .35 + (i % 2) * .08); g.fillStyle = 'rgba(140,132,120,.45)'; g.beginPath(); g.ellipse(sx2, sy2, w * .12, h * .05, 0, 0, 7); g.fill(); }
+      break;
+    }
+    case 'emptybench': {
+      bench(.45, .92, .1);
+      const [sx2, sy2] = P(.78, .93); g.strokeStyle = '#6E473B'; g.lineWidth = lw; g.beginPath(); g.moveTo(sx2, sy2); g.lineTo(sx2 + m * .02, sy2 - m * .14); g.stroke();
+      g.save(); g.translate(sx2 + m * .02, sy2 - m * .15); g.rotate(.4); g.fillStyle = '#E5A952'; g.fillRect(-m * .05, -m * .03, m * .1, m * .06); g.strokeRect(-m * .05, -m * .03, m * .1, m * .06); g.restore();
+      g.fillStyle = '#A9B0AC'; g.beginPath(); g.ellipse(...P(.3, .97), w * .1, h * .015, 0, 0, 7); g.fill();
+      break;
+    }
+  }
+  if (['storm', 'closed', 'emptybench'].includes(sc)) {
+    g.strokeStyle = 'rgba(120,130,140,.55)'; g.lineWidth = lw * .7;
+    for (let i = 0; i < 60; i++) { const a = Math.sin(i * 51.3) * 1e4, b = Math.sin(i * 17.9) * 1e4; const x = X + (a - Math.floor(a)) * w, y = Y + (b - Math.floor(b)) * h; g.beginPath(); g.moveTo(x, y); g.lineTo(x - m * .012, y + m * .045); g.stroke(); }
+  }
+  g.restore();
+  g.strokeStyle = '#6E473B'; g.lineWidth = lw * 1.4; rr(X, Y, w, h, Math.min(24, m * .06)); g.stroke();
+}
+function sceneCanvas(cv, key) {
+  const W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.max(10, W * dpr); cv.height = Math.max(10, H * dpr);
+  const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); drawScene(g, 0, 0, W, H, key);
+}
+
+/* ---------- 結局資料整理 ---------- */
+function endingFacts(type) {
+  const L = S.allLog || [], T = ETHEME[type];
+  const cnt = t => L.filter(a => a.t === t).length;
+  const fixes = cnt('fix'), hits = cnt('hit') + cnt('dmg'), devs = L.filter(a => a.t === 'dev' && !a.skip).length, minis = cnt('mini');
+  const topB = BKEYS.filter(k => S.lv[k] > 0).sort((a, b) => S.lv[b] - S.lv[a])[0];
+  const best = NPC_KEYS.slice().sort((a, b) => S.npc[b] - S.npc[a])[0];
+  const lines = [
+    topB ? `${BLD[topB].name}升到 Lv.${S.lv[topB]}，成為小鎮新地標` : '一整年都沒有蓋起任何據點',
+    `化解 ${fixes} 次危機${hits ? `，${hits} 次未能化解` : ''}`,
+    `推動 ${devs} 項在地計畫${minis ? `，親自參與 ${minis} 次活動` : ''}`,
+    `營運資金 ${S.money}｜照護 ${S.care}｜永續 ${S.sus}`
+  ];
+  const quote = `${NPC[best].name}：「${NPC_QUOTE[best][T.good && S.npc[best] >= 40 ? 0 : 1]}」`;
+  const months = [];
+  for (let m = 1; m <= 12; m++) {
+    const ml = L.filter(a => a.m === m);
+    if (!ml.length && m > S.month) break;
+    const pickA = t => ml.find(a => a.t === t);
+    let tag = '平穩度過', cls = '';
+    if (pickA('fix')) tag = '化解' + pickA('fix').name;
+    else if (pickA('build')) tag = '建造' + pickA('build').name;
+    else if (pickA('mini')) tag = pickA('mini').name;
+    else if (ml.find(a => a.t === 'dev' && !a.skip)) tag = ml.find(a => a.t === 'dev' && !a.skip).name;
+    if (pickA('hit') || pickA('dmg')) { cls = 'bad'; if (tag === '平穩度過') tag = '遭遇災損'; }
+    months.push({ m, tag: tag.length > 9 ? tag.slice(0, 8) + '…' : tag, cls });
+  }
+  return { lines, quote, months, fixes, hits };
+}
+
+/* ---------- 結局動態特效 ---------- */
+function endFx(kind, dur = 4000) {
+  const box = $('#endFx'); if (!box) return;
+  const N = { confetti: 70, hearts: 24, leaves: 30, sparkle: 36, coins: 34, petals: 34, fireflies: 30, rain: 90, smog: 10 }[kind] || 30;
+  for (let i = 0; i < N; i++) {
+    const d = document.createElement('i'); d.className = 'fx-' + kind;
+    d.style.left = (Math.random() * 100) + '%';
+    d.style.animationDelay = (Math.random() * (kind === 'rain' ? 1.2 : 2.4)) + 's';
+    d.style.animationDuration = ({ rain: .7, confetti: 3, coins: 2.6, smog: 9, fireflies: 5, sparkle: 1.8 }[kind] || 4) * (0.8 + Math.random() * .5) + 's';
+    if (kind === 'confetti') d.style.background = ['#B85D43', '#E5A952', '#7D8C69', '#F7F3E8', '#5E6B85'][i % 5];
+    if (kind === 'sparkle' || kind === 'fireflies') d.style.top = (Math.random() * 90) + '%';
+    if (kind === 'smog') d.style.top = (Math.random() * 80) + '%';
+    if (kind === 'hearts') d.innerHTML = ART.heartS(true);
+    box.appendChild(d);
+  }
+  if (kind === 'rain' || kind === 'smog') box.classList.add('dim');
+  endTimers.push(setTimeout(() => { if (box) { box.innerHTML = ''; box.classList.remove('dim'); } }, dur + 3000));
+}
+
+let endTimers = [];
+function clearEndTimers() { endTimers.forEach(clearTimeout); endTimers = []; const b = $('#endFx'); if (b) { b.innerHTML = ''; b.classList.remove('dim'); } }
 function showCredits(type) {
-  const E = ENDINGS[type];
-  const early = ['money', 'sus', 'care'].includes(type);
-  const lines = S.history.map(h => `<div class="mline"><b>${monthLabel(h.m)}</b>${h.summary.replace('上個月，你', '你')}</div>`).join('');
-  const blds = BKEYS.filter(k => S.lv[k] > 0).map(k => `${BLD[k].name} Lv.${S.lv[k]}`).join('、') || '尚無建築';
-  $('#rollBox').innerHTML = `<div class="roll" id="roll">
-    <div style="width:84px;height:84px;margin:0 auto" data-logo-slot></div>
-    <h2>《玉見好日子》營運紀事</h2>
-    <div style="font-size:13px;color:#7D8C69;font-weight:700">${early ? `在 ${monthLabel(S.month)} 畫下句點` : '完整走過 1月～12月'}・${D().n}難度</div>
-    ${lines}
-    <div class="mline"><b>小鎮據點</b>${blds}</div>
-    <div class="mline"><b>小鎮夥伴</b>${NPC_KEYS.map(k => `${NPC[k].name} 好感 ${S.npc[k]}`).join('、')}</div>
-    <div class="mline"><b>最終成績</b>營運資金 ${S.money}｜偏鄉照護力 ${S.care}｜青創永續值 ${S.sus}</div>
-    <h2 style="margin-top:28px">《${E.t}》</h2>
-    <div class="mline">${E.c}</div>
-    <div class="mline" style="color:#E5A952;font-weight:900">#玉見好日子 #看見花蓮玉里</div>
-  </div>`;
-  fillIcons($('#rollBox'));
+  clearEndTimers();
+  const T = ETHEME[type], E = ENDINGS[type], early = ['money', 'sus', 'care'].includes(type), F = endingFacts(type);
+  const dateTxt = early ? `2026年${S.month}月` : '2026年12月31日';
+  const ticker = `${dateTxt}｜${D().n}難度｜營運資金 ${S.money} 金幣｜偏鄉照護力 ${S.care}｜青創永續值 ${S.sus}｜${F.quote}｜#玉見好日子 #看見花蓮玉里`;
+  $('#rollBox').innerHTML = `
+    <div class="es es-news" id="esNews">
+      <div class="tv"><div class="tvbar"><span class="live">● LIVE</span><b>玉里新聞台</b><span class="tvtime">${dateTxt}</span></div>
+        <div class="tvscreen"><canvas id="cvNews"></canvas><div class="flash">${early ? '插播快訊' : '年度特別報導'}</div>
+          <div class="headline"><span id="typeHead"></span><i class="caret"></i></div></div>
+        <div class="ticker"><div class="tick">${ticker}　　${ticker}</div></div></div>
+      <div class="reporter"><b>記者連線</b>${T.reporter}</div>
+    </div>
+    <div class="es es-paper" id="esPaper">
+      <div class="paper" style="--ac:${T.accent}">
+        <div class="mast"><b>縱谷日報</b><span>${dateTxt}<br>${D().n}難度・第 ${S.month} 期</span></div>
+        <h2>${T.paper}</h2>
+        <div class="pcols"><canvas id="cvPaper"></canvas><ul>${F.lines.map(l => `<li>${l}</li>`).join('')}</ul></div>
+        <div class="pquote">${F.quote}</div>
+      </div>
+    </div>
+    <div class="es es-year" id="esYear">
+      <div class="ytitle">${early ? `這段旅程停在 ${S.month} 月` : '這一年，玉里發生了什麼'}</div>
+      <div class="months">${F.months.map(x => `<div class="mchip ${x.cls}"><b>${x.m}月</b><span>${x.tag}</span></div>`).join('')}</div>
+      <div class="estamp" id="eStamp" style="--c:${T.good ? T.accent : '#8A8070'}">《${E.t}》</div>
+      <p class="ecomment" id="eComment">${E.c}</p>
+    </div>`;
+  $('#endScreen').style.background = T.good ? '' : 'linear-gradient(#E6E3DC,#D9D6CE)';
   $('#postView').style.display = 'none'; $('#skipBtn').style.display = 'block';
   $('#endScreen').style.display = 'block';
-  requestAnimationFrame(() => $('#roll').classList.add('go'));
-  clearTimeout(rollTimer); rollTimer = setTimeout(showPostcard, 10000);
+  const at = (ms, fn) => endTimers.push(setTimeout(fn, ms));
+  // 1. 新聞快訊
+  requestAnimationFrame(() => { $('#esNews').classList.add('on'); sceneCanvas($('#cvNews'), type); SFX.play(T.good ? 'news' : 'warn'); });
+  const head = T.news; let i = 0;
+  const typeIt = () => { const el = $('#typeHead'); if (!el) return; el.textContent = head.slice(0, ++i); if (i % 2) SFX.play('tick'); if (i < head.length) at(55, typeIt); };
+  at(500, typeIt);
+  // 2. 報紙頭版
+  at(4600, () => { $('#esNews').classList.remove('on'); $('#esPaper').classList.add('on'); sceneCanvas($('#cvPaper'), type); SFX.play('flip'); at(900, () => SFX.play('thud')); });
+  // 3. 一年回顧
+  at(9000, () => {
+    $('#esPaper').classList.remove('on'); $('#esYear').classList.add('on');
+    [...document.querySelectorAll('.mchip')].forEach((c, k) => at(150 * k, () => { c.classList.add('on'); SFX.play(c.classList.contains('bad') ? 'nope' : 'tab'); }));
+    const t2 = 150 * F.months.length + 350;
+    at(t2, () => { $('#eStamp').classList.add('on'); SFX.play('thud'); at(150, () => SFX.play(T.good ? 'end' : 'bad')); endFx(T.fx, 4000); });
+    at(t2 + 700, () => $('#eComment').classList.add('on'));
+    at(t2 + 4200, showPostcard);
+  });
 }
 async function showPostcard() {
-  clearTimeout(rollTimer);
+  clearTimeout(rollTimer); clearEndTimers();
   $('#rollBox').innerHTML = ''; $('#skipBtn').style.display = 'none';
+  $('#endScreen').style.background = '';
   $('#postView').style.display = 'flex';
   try { if (document.fonts && document.fonts.ready) await document.fonts.ready; } catch (e) {}
   drawPostcard(ENDINGS[S.endType]);
-  // 轉成圖片：手機可以直接長按儲存
   try { const url = $('#pc').toDataURL('image/png'); $('#pcImg').src = url; $('#svImg').src = url; $('#pcImg').style.width = $('#pc').style.width; $('#pc').style.display = 'none'; $('#pcImg').style.display = 'block'; }
   catch (e) { $('#pc').style.display = 'block'; $('#pcImg').style.display = 'none'; }
+  endFx(ETHEME[S.endType].fx, 2500);
 }
 $('#skipBtn').addEventListener('click', showPostcard);
 $('#againBtn').addEventListener('click', resetGame);
+
+/* ---------------- Canvas 明信片（每個結局有專屬場景、配色、郵戳與報紙剪報）---------------- */
+function drawPostcard(E) {
+  const T = ETHEME[S.endType] || ETHEME.steady;
+  const cv = $('#pc'), g = cv.getContext('2d');
+  const portrait = window.innerWidth < 640 && window.innerHeight > window.innerWidth;
+  const W = portrait ? 900 : 1200, H = portrait ? 1320 : 800;
+  cv.width = W; cv.height = H;
+  cv.style.width = portrait ? 'min(92vw, calc((100dvh - 190px) * 0.68))' : 'min(94vw,760px)';
+  const F = '"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+  const rr = (x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+  g.clearRect(0, 0, W, H);
+  g.fillStyle = T.bg; g.fillRect(0, 0, W, H);
+  g.fillStyle = 'rgba(110,71,59,.05)';
+  for (let y = 8; y < H; y += 16) for (let x = 8; x < W; x += 16) { g.beginPath(); g.arc(x, y, 1.2, 0, 7); g.fill(); }
+  g.lineCap = 'round'; g.lineJoin = 'round';
+  g.setLineDash([14, 10]); g.strokeStyle = T.accent; g.lineWidth = 5; rr(24, 24, W - 48, H - 48, 28); g.stroke(); g.setLineDash([]);
+  // 四角裝飾
+  g.fillStyle = T.accent; [[44, 44], [W - 44, 44], [44, H - 44], [W - 44, H - 44]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 7, 0, 7); g.fill(); });
+  const stamp = (x, y) => {
+    g.save(); g.translate(x + 60, y + 64); g.rotate(.06);
+    g.fillStyle = '#FFFDF6'; g.setLineDash([6, 6]); g.strokeStyle = T.accent; g.lineWidth = 3; rr(-58, -62, 116, 124, 10); g.fill(); g.stroke(); g.setLineDash([]);
+    drawScene(g, -48, -52, 96, 78, S.endType);
+    g.fillStyle = T.accent; g.font = `900 17px ${F}`; g.textAlign = 'center'; g.fillText(T.stamp, 0, 50); g.textAlign = 'left';
+    g.restore();
+    g.save(); g.strokeStyle = T.good ? 'rgba(184,93,67,.55)' : 'rgba(110,100,90,.55)'; g.lineWidth = 3; g.beginPath(); g.arc(x - 24, y + 100, 34, 0, 7); g.stroke(); g.beginPath(); g.arc(x - 24, y + 100, 27, 0, 7); g.stroke();
+    g.font = `900 13px ${F}`; g.fillStyle = g.strokeStyle; g.textAlign = 'center'; g.fillText('玉里', x - 24, y + 96); g.fillText(S.month + '月', x - 24, y + 112); g.textAlign = 'left'; g.restore();
+  };
+  const clip = (x, y, w) => {
+    g.save(); g.translate(x, y); g.rotate(-.025);
+    g.font = `900 ${portrait ? 30 : 22}px ${F}`;
+    let fs = portrait ? 30 : 22; while (g.measureText(T.paper).width > w - 40 && fs > 14) { fs--; g.font = `900 ${fs}px ${F}`; }
+    const h = fs * 2.6;
+    g.fillStyle = '#FBF7EC'; g.shadowColor = 'rgba(0,0,0,.18)'; g.shadowBlur = 10; g.fillRect(0, 0, w, h); g.shadowBlur = 0;
+    g.strokeStyle = '#6E473B'; g.lineWidth = 2; g.strokeRect(0, 0, w, h);
+    g.fillStyle = T.good ? '#B85D43' : '#6E6258'; g.font = `900 ${fs * .55}px ${F}`; g.fillText('縱谷日報｜頭版', 16, fs * .85);
+    g.fillStyle = '#3B2A22'; g.font = `900 ${fs}px ${F}`; g.fillText(T.paper, 16, fs * 2.05);
+    g.restore();
+  };
+  const pills = (x, y, size) => {
+    const early = ['money', 'sus', 'care'].includes(S.endType);
+    const list = [[`${D().n}難度`, { easy: '#A6B092', normal: '#7D8C69', hard: '#B85D43' }[S.diff] || '#7D8C69'], [early ? `${S.month}月畫下句點` : '完整經營 12 個月', '#E5A952']];
+    g.font = `900 ${size}px ${F}`;
+    list.forEach(([t, c]) => {
+      const w = g.measureText(t).width + size * 1.2, h = size * 1.6;
+      g.fillStyle = c; rr(x, y, w, h, h / 2); g.fill(); g.strokeStyle = '#6E473B'; g.lineWidth = 2.5; g.stroke();
+      g.fillStyle = c === '#E5A952' ? '#6E473B' : '#F7F3E8'; g.fillText(t, x + size * .6, y + size * 1.15);
+      x += w + size * .5;
+    });
+  };
+  const textBlock = (X0, X1, yTitle, yStat, statGap, yRemark, yTag, big) => {
+    g.fillStyle = T.good ? '#6E473B' : '#5E544C'; let fs = big ? 66 : 62; const title = `《${E.t}》`;
+    do { g.font = `900 ${fs}px ${F}`; fs -= 2; } while (g.measureText(title).width > X1 - X0 + 10 && fs > 30);
+    g.fillText(title, X0 - 8, yTitle);
+    [['營運資金', S.money, null, '#E5A952'], ['偏鄉照護力', S.care, 100, '#7D8C69'], ['青創永續值', S.sus, 100, '#E5A952']].forEach(([n, v, max, c], i) => {
+      const y = yStat + i * statGap;
+      g.fillStyle = '#6E473B'; g.font = `700 ${big ? 32 : 29}px ${F}`; g.fillText(n, X0, y);
+      g.font = `900 ${big ? 36 : 34}px ${F}`; g.textAlign = 'right'; g.fillText(max ? `${v} / ${max}` : `${v} 金幣`, X1, y); g.textAlign = 'left';
+      const pw = X1 - X0, p = max ? v / max : Math.min(1, Math.max(0, v) / 1500);
+      g.fillStyle = '#E9E1CC'; rr(X0, y + 14, pw, 14, 7); g.fill();
+      g.fillStyle = c; rr(X0, y + 14, Math.max(14, pw * p), 14, 7); g.fill();
+      g.strokeStyle = '#6E473B'; g.lineWidth = 2; rr(X0, y + 14, pw, 14, 7); g.stroke();
+    });
+    g.fillStyle = '#6E473B'; g.font = `700 ${big ? 32 : 30}px ${F}`;
+    let line = '', y = yRemark; const lh = big ? 46 : 44;
+    for (const ch of E.c) { if (g.measureText(line + ch).width > X1 - X0) { g.fillText(line, X0, y); line = ch; y += lh; } else line += ch; }
+    if (line) g.fillText(line, X0, y);
+    g.fillStyle = T.accent === '#8A8070' ? '#B08A4E' : '#E5A952'; g.font = `900 ${big ? 36 : 32}px ${F}`; g.fillText('#玉見好日子  #看見花蓮玉里', X0, yTag);
+  };
+  if (portrait) {
+    pills(64, 120, 31);
+    g.fillStyle = T.accent; g.font = `900 30px ${F}`; g.fillText('玉見好日子・玉里地方創生體驗明信片', 64, 100);
+    stamp(W - 184, 46);
+    drawScene(g, 64, 190, W - 128, 470, S.endType);
+    clip(90, 668, W - 180);
+    textBlock(72, W - 72, 838, 900, 70, 1122, 1270, true);
+  } else {
+    drawScene(g, 56, 56, 500, 604, S.endType);
+    clip(76, 676, 460);
+    const X0 = 610, X1 = 1150;
+    g.fillStyle = T.accent; g.font = `900 22px ${F}`; g.fillText('玉見好日子・玉里地方創生體驗明信片', X0, 108);
+    g.setLineDash([8, 8]); g.strokeStyle = 'rgba(110,71,59,.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(X0, 132); g.lineTo(X1 - 150, 132); g.stroke(); g.setLineDash([]);
+    stamp(1020, 46);
+    pills(X0, 146, 20);
+    textBlock(X0, X1, 232, 296, 72, 540, 716, false);
+  }
+}
+
 const PC_NAME = '玉見好日子_創生明信片.png';
 function pcBlob() { return new Promise(res => { try { $('#pc').toBlob(b => res(b), 'image/png'); } catch (e) { res(null); } }); }
 $('#saveBtn').addEventListener('click', () => { SFX.play('open'); $('#saveView').classList.add('show'); });
@@ -1953,100 +2404,6 @@ $('#svDl').addEventListener('click', async () => {
   } catch (e) { SFX.play('nope'); toast('這個環境不能下載，請長按明信片儲存'); }
 });
 
-/* ---------------- Canvas 明信片（純向量，無外部圖片）---------------- */
-function drawPostcard(E) {
-  const cv = $('#pc'), g = cv.getContext('2d');
-  const portrait = window.innerWidth < 640 && window.innerHeight > window.innerWidth;
-  const W = portrait ? 900 : 1200, H = portrait ? 1320 : 800;
-  cv.width = W; cv.height = H;
-  cv.style.width = portrait ? 'min(92vw, calc((100dvh - 190px) * 0.68))' : 'min(94vw,760px)';
-  const F = '"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
-  g.clearRect(0, 0, W, H);
-  g.fillStyle = '#F7F3E8'; g.fillRect(0, 0, W, H);
-  g.fillStyle = 'rgba(110,71,59,.05)';
-  for (let y = 8; y < H; y += 16) for (let x = 8; x < W; x += 16) { g.beginPath(); g.arc(x, y, 1.2, 0, 7); g.fill(); }
-  const rr = (x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
-  g.lineCap = 'round'; g.lineJoin = 'round';
-  g.setLineDash([14, 10]); g.strokeStyle = '#6E473B'; g.lineWidth = 4; rr(24, 24, W - 48, H - 48, 28); g.stroke(); g.setLineDash([]);
-  // 插畫（依框大小等比例繪製）
-  const illust = (X, Y, w, h) => {
-    const P = (fx, fy) => [X + fx * w, Y + fy * h], m = Math.min(w, h);
-    g.save(); rr(X, Y, w, h, 24); g.clip();
-    g.fillStyle = '#F1EAD6'; g.fillRect(X, Y, w, h);
-    const [sx, sy] = P(.75, .2), sr = m * .1;
-    g.strokeStyle = '#E5A952'; g.lineWidth = m * .016;
-    for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; g.beginPath(); g.moveTo(sx + Math.cos(a) * sr * 1.32, sy + Math.sin(a) * sr * 1.32); g.lineTo(sx + Math.cos(a) * sr * 1.84, sy + Math.sin(a) * sr * 1.84); g.stroke(); }
-    g.fillStyle = '#E5A952'; g.strokeStyle = '#6E473B'; g.lineWidth = 6; g.beginPath(); g.arc(sx, sy, sr, 0, 7); g.fill(); g.stroke();
-    const mtn = (pts, fill) => { g.beginPath(); pts.forEach(([fx, fy], i) => { const [x, y] = P(fx, fy); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fillStyle = fill; g.fill(); g.lineWidth = 6; g.strokeStyle = '#6E473B'; g.stroke(); };
-    mtn([[-.03, .74], [.3, .36], [.5, .53], [.72, .33], [1.05, .74]], '#A6B092');
-    mtn([[-.03, .83], [.2, .6], [.43, .73], [.65, .57], [1.05, .83]], '#7D8C69');
-    g.fillStyle = '#EFE2BB'; g.fillRect(X, Y + h * .8, w, h * .2 + 2);
-    g.strokeStyle = '#E5A952'; g.lineWidth = 5;
-    for (let fy = .84; fy < 1; fy += .04) { g.beginPath(); g.moveTo(X + w * .04, Y + h * fy); g.quadraticCurveTo(X + w * .5, Y + h * (fy - .02), X + w * .96, Y + h * fy); g.stroke(); }
-    g.strokeStyle = '#B9C4A7'; g.lineWidth = m * .05; g.beginPath(); g.moveTo(...P(.83, 1.02)); g.bezierCurveTo(...P(.75, .93), ...P(.93, .87), ...P(.85, .81)); g.stroke();
-    const s = m * .34, [hx, hy] = P(.41, .88);
-    g.fillStyle = '#6E473B'; g.strokeStyle = '#6E473B'; g.lineWidth = 6;
-    g.beginPath(); g.moveTo(hx - s * .5, hy); g.lineTo(hx - s * .5, hy - s * .65); g.lineTo(hx, hy - s * 1.0); g.lineTo(hx + s * .5, hy - s * .65); g.lineTo(hx + s * .5, hy); g.closePath(); g.fill();
-    g.lineWidth = s * .09; g.beginPath(); g.moveTo(hx - s * .64, hy - s * .58); g.lineTo(hx, hy - s * 1.1); g.lineTo(hx + s * .64, hy - s * .58); g.stroke();
-    const ww = s * .4, wh = s * .34, wx = hx - ww / 2, wy = hy - s * .55;
-    g.fillStyle = '#E5A952'; rr(wx, wy, ww, wh, 6); g.fill(); g.strokeStyle = '#6E473B'; g.lineWidth = 5; g.stroke();
-    g.beginPath(); g.moveTo(hx, wy); g.lineTo(hx, wy + wh); g.moveTo(wx, wy + wh / 2); g.lineTo(wx + ww, wy + wh / 2); g.stroke();
-    g.restore();
-    g.strokeStyle = '#6E473B'; g.lineWidth = 4; rr(X, Y, w, h, 24); g.stroke();
-  };
-  const stamp = (x, y) => {
-    g.fillStyle = '#FFFDF6'; g.setLineDash([6, 6]); g.strokeStyle = '#B85D43'; g.lineWidth = 3; rr(x, y, 112, 120, 10); g.fill(); g.stroke(); g.setLineDash([]);
-    g.fillStyle = '#7D8C69'; g.beginPath(); g.moveTo(x + 14, y + 88); g.lineTo(x + 44, y + 42); g.lineTo(x + 62, y + 64); g.lineTo(x + 80, y + 36); g.lineTo(x + 100, y + 88); g.closePath(); g.fill();
-    g.fillStyle = '#E5A952'; g.beginPath(); g.arc(x + 86, y + 24, 11, 0, 7); g.fill();
-    g.fillStyle = '#B85D43'; g.font = `900 17px ${F}`; g.textAlign = 'center'; g.fillText('玉里郵便', x + 56, y + 110); g.textAlign = 'left';
-  };
-  const textBlock = (X0, X1, yTitle, yStat, statGap, yRemark, yTag, big) => {
-    g.fillStyle = '#6E473B'; let fs = big ? 66 : 62; const title = `《${E.t}》`;
-    do { g.font = `900 ${fs}px ${F}`; fs -= 2; } while (g.measureText(title).width > X1 - X0 + 10 && fs > 30);
-    g.fillText(title, X0 - 8, yTitle);
-    [['營運資金', S.money, null, '#E5A952'], ['偏鄉照護力', S.care, 100, '#7D8C69'], ['青創永續值', S.sus, 100, '#E5A952']].forEach(([n, v, max, c], i) => {
-      const y = yStat + i * statGap;
-      g.fillStyle = '#6E473B'; g.font = `700 ${big ? 32 : 29}px ${F}`; g.fillText(n, X0, y);
-      g.font = `900 ${big ? 36 : 34}px ${F}`; g.textAlign = 'right'; g.fillText(max ? `${v} / ${max}` : `${v} 金幣`, X1, y); g.textAlign = 'left';
-      const pw = X1 - X0, p = max ? v / max : Math.min(1, Math.max(0, v) / 1500);
-      g.fillStyle = '#E9E1CC'; rr(X0, y + 14, pw, 14, 7); g.fill();
-      g.fillStyle = c; rr(X0, y + 14, Math.max(14, pw * p), 14, 7); g.fill();
-      g.strokeStyle = '#6E473B'; g.lineWidth = 2; rr(X0, y + 14, pw, 14, 7); g.stroke();
-    });
-    g.fillStyle = '#6E473B'; g.font = `700 ${big ? 32 : 30}px ${F}`;
-    let line = '', y = yRemark; const lh = big ? 48 : 44;
-    for (const ch of E.c) { if (g.measureText(line + ch).width > X1 - X0) { g.fillText(line, X0, y); line = ch; y += lh; } else line += ch; }
-    if (line) g.fillText(line, X0, y);
-    g.fillStyle = '#E5A952'; g.font = `900 ${big ? 36 : 32}px ${F}`; g.fillText('#玉見好日子  #看見花蓮玉里', X0, yTag);
-  };
-  // 難度與經營月份標籤
-  const pills = (x, y, size) => {
-    const early = ['money', 'sus', 'care'].includes(S.endType);
-    const list = [[`${D().n}難度`, { easy: '#A6B092', normal: '#7D8C69', hard: '#B85D43' }[S.diff] || '#7D8C69'], [early ? `${S.month}月畫下句點` : '完整經營 12 個月', '#E5A952']];
-    g.font = `900 ${size}px ${F}`;
-    list.forEach(([t, c]) => {
-      const w = g.measureText(t).width + size * 1.2, h = size * 1.6;
-      g.fillStyle = c; rr(x, y, w, h, h / 2); g.fill(); g.strokeStyle = '#6E473B'; g.lineWidth = 2.5; g.stroke();
-      g.fillStyle = c === '#E5A952' ? '#6E473B' : '#F7F3E8'; g.fillText(t, x + size * .6, y + size * 1.15);
-      x += w + size * .5;
-    });
-  };
-  if (portrait) {
-    pills(64, 120, 31);
-    g.fillStyle = '#7D8C69'; g.font = `900 30px ${F}`; g.fillText('玉見好日子・玉里地方創生體驗明信片', 64, 100);
-    stamp(W - 170, 52);
-    illust(64, 190, W - 128, 520);
-    textBlock(72, W - 72, 810, 880, 78, 1140, 1262, true);
-  } else {
-    illust(56, 56, 500, 688);
-    const X0 = 610, X1 = 1150;
-    g.fillStyle = '#7D8C69'; g.font = `900 22px ${F}`; g.fillText('玉見好日子・玉里地方創生體驗明信片', X0, 108);
-    g.setLineDash([8, 8]); g.strokeStyle = 'rgba(110,71,59,.5)'; g.lineWidth = 2; g.beginPath(); g.moveTo(X0, 132); g.lineTo(X1 - 130, 132); g.stroke(); g.setLineDash([]);
-    stamp(1036, 62);
-    pills(X0, 146, 20);
-    textBlock(X0, X1, 232, 296, 72, 540, 716, false);
-  }
-}
 
 /* =========================================================
    第 0 回合：四步驟聚光燈新手引導
@@ -2494,7 +2851,7 @@ function finishMini(score, extra = {}) {
 /* ---------------- 開始 / 重來 ---------------- */
 function renderAll() { renderBar(); renderBuildings(); renderBubbles(); updateHUD(); }
 function resetGame() {
-  clearTimeout(rollTimer);
+  clearTimeout(rollTimer); clearEndTimers(); $('#endScreen').style.background = '';
   initState();
   Object.assign(tut, { active: false, step: 0, phase: '', target: null });
   document.body.classList.remove('tut-lock');
