@@ -41,6 +41,7 @@ button{font-family:inherit;color:inherit;cursor:pointer}
 #mapArea{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px}
 #mapWrap{position:relative}
 #mapWrap>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#mapSvgHost>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .layer{position:absolute;inset:0}
 
 #actRow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 12px 6px}
@@ -322,6 +323,7 @@ body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-even
 
 /* ===== v2.3：互動小遊戲 ===== */
 .mini .shape{background:#F7F3E8;border-color:#E5A952}
+body.mgOn #app{visibility:hidden}body.mgOn #app *{animation-play-state:paused!important}
 #mini{z-index:98;flex-direction:column;touch-action:none;display:none}
 .mhead2{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 6px;gap:10px}
 #mTitle{font-size:17px;font-weight:900}
@@ -338,7 +340,9 @@ body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-even
 .mskip{margin-top:12px;background:none;border:none;font-weight:900;text-decoration:underline;font-size:13px}
 .mcount{font-size:96px;font-weight:900;color:#E5A952;text-shadow:0 5px 0 #6E473B;animation:popIn .5s}
 .mgrid{display:grid;gap:8px;width:min(100%,400px)}
-.mgrid.g4{grid-template-columns:repeat(4,1fr)}.mgrid.g3{grid-template-columns:repeat(3,1fr)}
+.mgrid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.mgrid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mgrid>*{min-width:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+.mgrid>* svg{max-width:100%}
 .plot{aspect-ratio:1;border:2.5px solid #6E473B;border-radius:16px;background:#DCE2B6;padding:4px;position:relative;box-shadow:0 3px 0 rgba(110,71,59,.35);display:flex;align-items:center;justify-content:center;touch-action:manipulation}
 .plot svg{width:100%;height:100%;pointer-events:none;display:block}
 .p-ripe{background:#EFD99A;animation:ripeGlow .7s ease-in-out infinite alternate}
@@ -356,7 +360,8 @@ body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-even
 .mstars svg:nth-child(2){transform:translateY(-8px)}
 .rideWrap{position:relative;width:min(100%,420px);flex:1;min-height:0;border:3px solid #6E473B;border-radius:20px;overflow:hidden}
 .rideWrap.rshake{animation:shake .45s}
-#rideCv{width:100%;height:100%;display:block;touch-action:none}
+#rideCv,#fishCv,#trashCv,.rideWrap canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.rideWrap{touch-action:none;-webkit-tap-highlight-color:transparent}
 .rideHud{position:absolute;left:8px;top:8px;display:flex;align-items:center;gap:3px;background:rgba(255,253,246,.9);border:2px solid #6E473B;border-radius:12px;padding:3px 8px;font-size:12px;font-weight:900}
 .rideHud svg{width:18px;height:18px}
 .rideHud span{margin-left:6px}
@@ -683,7 +688,7 @@ body.tut-lock #app .tut-unlocked,body.tut-lock #app .tut-unlocked *{pointer-even
 /* =========================================================
    《玉見好日子：玉里地方創生模擬器》
    ========================================================= */
-const APP_VERSION = 'v2.13', APP_DATE = '2026-11-30';
+const APP_VERSION = 'v2.15', APP_DATE = '2026-11-30';
 const $ = s => document.querySelector(s);
 const rnd = (a, b) => a + Math.random() * (b - a);
 const ri = (a, b) => Math.floor(rnd(a, b + 1));
@@ -1265,7 +1270,7 @@ function spawnGift(k) {
 const monthLabel = m => m === 0 ? '創立初期' : `${m}月`;
 
 /* ---------------- 地圖 SVG ---------------- */
-function mapSVG() {
+function mapSVG(ext = 0) {
   const X = p => p * MAP_W / 100, Y = p => p * MAP_H / 100;
   let pad = '';
   for (let y = 26; y < 480; y += 19) {
@@ -1293,19 +1298,22 @@ function mapSVG() {
   const tinyHouse = (x, y, c) => `<g transform="translate(${x},${y})" stroke="#6E473B" stroke-width="1.8" stroke-linejoin="round"><path d="M-6 6V-1L0-6 6-1V6Z" fill="${c}"/></g>`;
   const ridges = [[30, 70], [55, 120], [25, 175], [60, 230], [30, 300], [58, 360], [28, 420], [55, 470]]
     .map(([x, y]) => `<path d="M${x - 16} ${y + 8}L${x} ${y - 10}L${x + 16} ${y + 8}" fill="none" stroke="#5F6E4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>`).join('');
+  const xr = ext > 26 ? [[-ext * .5, 95], [-ext * .4, 205], [-ext * .55, 330], [-ext * .45, 445]].map(([x, y]) => `<path d="M${x - 14} ${y + 8}L${x} ${y - 9}L${x + 14} ${y + 8}" fill="none" stroke="#5F6E4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>`
+    + `<path d="M${MAP_W - x - 13} ${y + 40}L${MAP_W - x} ${y + 24}L${MAP_W - x + 13} ${y + 40}" fill="none" stroke="#5F6E4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/>`).join('') : '';
   const ridgesE = [[350, 60], [335, 230], [352, 300], [338, 380], [352, 450]]
     .map(([x, y]) => `<path d="M${x - 13} ${y + 7}L${x} ${y - 8}L${x + 13} ${y + 7}" fill="none" stroke="#5F6E4E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>`).join('');
-  return `<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${MAP_W} ${MAP_H}" preserveAspectRatio="none" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif">
+  return `<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="${-ext} 0 ${MAP_W + ext * 2} ${MAP_H}" preserveAspectRatio="none" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif">
   <defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></defs>
-  <rect x="3" y="3" width="${MAP_W - 6}" height="${MAP_H - 6}" rx="24" fill="#F4EEDD" stroke="#6E473B" stroke-width="3"/>
+  <rect x="${3 - ext}" y="3" width="${MAP_W - 6 + ext * 2}" height="${MAP_H - 6}" rx="24" fill="#F4EEDD" stroke="#6E473B" stroke-width="3"/>
   <g filter="url(#rough)">
+    ${ext > 2 ? `<path d="M${6 - ext} 24Q${6 - ext} 6 ${24 - ext} 6H40V494H${24 - ext}Q${6 - ext} 494 ${6 - ext} 476Z" class="mtW"/>
+    <path d="M${374 + ext} 24Q${374 + ext} 6 ${356 + ext} 6H340V494H${356 + ext}Q${374 + ext} 494 ${374 + ext} 476Z" class="mtE"/>` : ''}
     <path d="M6 24Q6 6 24 6H72Q98 46 78 84Q102 124 82 164Q106 212 86 252Q110 300 88 340Q108 390 86 430Q100 468 84 494H24Q6 494 6 476Z" class="mtW"/>
     <path d="M374 24Q374 6 356 6H322Q300 52 318 92Q294 140 316 190Q298 242 318 292Q296 342 316 392Q298 442 318 494H356Q374 494 374 476Z" class="mtE"/>
-    ${ridges}${ridgesE}
+    ${ridges}${ridgesE}${xr}
     ${pad}
     <path d="M152 12C204 6 252 12 292 32C318 84 326 152 316 222C326 302 318 380 298 440C268 482 220 492 172 488C122 482 86 450 76 400C66 330 74 262 84 192C90 122 104 44 152 12Z" fill="none" stroke="#6E473B" stroke-width="2" stroke-dasharray="7 6" opacity=".7"/>
     <path d="M246 500C238 452 270 420 258 380C246 340 268 300 262 260C256 222 280 182 272 142C266 102 290 62 302 32C308 16 322 8 334 2" fill="none" stroke="#B9C4A7" stroke-width="15" stroke-linecap="round"/>
-    <path d="M246 500C238 452 270 420 258 380C246 340 268 300 262 260C256 222 280 182 272 142C266 102 290 62 302 32C308 16 322 8 334 2" fill="none" stroke="#F7F3E8" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" class="flow"/>
     <path id="road" d="M166 500C172 440 160 400 166 350C172 300 172 270 175 230C178 180 170 130 176 80C180 40 178 20 182 2" fill="none" stroke="#6E473B" stroke-width="3" stroke-dasharray="11 7" stroke-linecap="round" opacity=".85"/>
     <g transform="translate(304,128)" stroke="#6E473B" stroke-width="2.5" stroke-linejoin="round"><path d="M-30 18L0-16 30 18Z" fill="#7D8C69"/><path d="M-10-4L0-16 10-4 4 0 0-4-4 0Z" fill="#F7F3E8"/>
       <circle cx="-14" cy="12" r="3" fill="#E5A952" stroke-width="1.5"/><circle cx="-4" cy="9" r="3" fill="#E5A952" stroke-width="1.5"/><circle cx="8" cy="12" r="3" fill="#E5A952" stroke-width="1.5"/><circle cx="16" cy="14" r="3" fill="#E5A952" stroke-width="1.5"/></g>
@@ -1315,6 +1323,7 @@ function mapSVG() {
     ${tinyHouse(72, 192, '#E5A952')}${tinyHouse(104, 186, '#F7F3E8')}
     <g stroke="#7D8C69" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M196 56q6-5 12 0t12 0"/><path d="M200 66q6-5 12 0t12 0"/></g>
   </g>
+    <path d="M246 500C238 452 270 420 258 380C246 340 268 300 262 260C256 222 280 182 272 142C266 102 290 62 302 32C308 16 322 8 334 2" fill="none" stroke="#F7F3E8" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round" class="flow"/>
   <g transform="translate(166,350)"><rect x="-15" y="-10" width="30" height="20" rx="6" fill="#6E473B"/><text y="4.5" text-anchor="middle" font-size="11" font-weight="900" fill="#F7F3E8">台9</text></g>
   <text x="250" y="315" font-size="11" font-weight="900" fill="#5F6E4E" transform="rotate(-82 250 315)">秀姑巒溪</text>
   <text x="44" y="292" font-size="10" font-weight="900" fill="#F7F3E8" opacity=".9" transform="rotate(-90 44 292)">中央山脈</text>
@@ -1333,6 +1342,12 @@ function sizeMap() {
   const wrap = $('#mapWrap');
   wrap.style.width = w + 'px';
   wrap.style.height = (w * MAP_H / MAP_W) + 'px';
+  // 地圖比例固定，手機比較寬矮時兩側會留白：把兩側山脈往外延伸補滿（不拉伸地圖）
+  const side = Math.max(0, Math.floor((a.width - 4 - w) / 2));
+  const ext = side > 3 ? Math.min(160, Math.round(side * MAP_W / w)) : 0;
+  const host = $('#mapSvgHost');
+  host.style.left = -side + 'px'; host.style.right = -side + 'px';
+  if (host.dataset.ext !== String(ext)) { host.dataset.ext = ext; host.innerHTML = mapSVG(ext); }
 }
 function fillIcons(root = document) {
   root.querySelectorAll('[data-ic]').forEach(el => { el.innerHTML = ICON[el.dataset.ic]; el.style.display = 'inline-flex'; });
@@ -1762,7 +1777,7 @@ function openDev(b) {
     opts: ev.opts.map(o => {
       const cost = optCost(o), eff = adjEff(o.eff || {});
       return {
-        text: o.t, cost, gain: o.play ? Math.round((eff.money || 0) * .5) : (eff.money || 0), delayGain: !!o.play,
+        text: cost ? o.t.replace(/花費\s*\d+\s*金幣/, `花費 ${cost} 金幣`) : o.t, cost, gain: o.play ? Math.round((eff.money || 0) * .5) : (eff.money || 0), delayGain: !!o.play,
         upAdd: o.bld && S.lv[o.bld] < 4 && S.month > 0 ? Math.round(D().upP * (S.npc.youth >= 80 ? 0.7 : 1)) : 0, chips: effChips(cost, eff, o.bld, o.npc) + playChip(o),
         blocked: o.bld && S.lv[o.bld] >= 4 ? '此建築已達最高等級' : null,
         onPick: () => {
@@ -2256,7 +2271,7 @@ function drawScene(g, X, Y, w, h, key) {
   g.strokeStyle = '#6E473B'; g.lineWidth = lw * 1.4; rr(X, Y, w, h, Math.min(24, m * .06)); g.stroke();
 }
 function sceneCanvas(cv, key) {
-  const W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(2, window.devicePixelRatio || 1);
+  const W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(MG_DPR, window.devicePixelRatio || 1);
   cv.width = Math.max(10, W * dpr); cv.height = Math.max(10, H * dpr);
   const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); drawScene(g, 0, 0, W, H, key);
 }
@@ -2721,6 +2736,17 @@ function playEvent(game, title, mode, eff, after) {
 }
 const playChip = o => o.play ? `<span class="chip npc">小遊戲：${MINI[o.play].name}</span><span class="chip">成效依成績 ×0.5～×1.3</span>` : '';
 let MG = null;
+// 靜態背景只畫一次，之後每格直接貼上（省效能）
+function bakeBg(W, H, dpr, paint) {
+  const c = document.createElement('canvas'); c.width = W * dpr; c.height = H * dpr;
+  const g2 = c.getContext('2d'); g2.setTransform(dpr, 0, 0, dpr, 0, 0); paint(g2); return c;
+}
+const MG_DPR = matchMedia('(pointer:coarse)').matches ? 1.5 : 2; // 手機觸控螢幕降一點解析度，畫面仍清楚但省很多效能
+// 小遊戲全螢幕時，背後的地圖動畫全部暫停、不繪製，省手機效能與電量
+function pauseMap(on) {
+  document.body.classList.toggle('mgOn', on);
+  const sv = $('#mapSvgHost svg'); try { sv && (on ? sv.pauseAnimations() : sv.unpauseAnimations()); } catch (e) {}
+}
 function mFloat(x, y, text, color) {
   const d = document.createElement('div'); d.className = 'floatTxt';
   d.style.cssText = `position:fixed;left:${x}px;top:${y}px;color:${color}`; d.textContent = text;
@@ -2732,7 +2758,7 @@ function openMini(game, bid, practice, ctx) {
   const g = MINI[game];
   MG = { game, bid, practice, ctx, running: false, raf: 0, timers: [], cleanup: null };
   if (!practice) S.busy = true;
-  $('#mini').style.display = 'flex';
+  $('#mini').style.display = 'flex'; pauseMap(true);
   $('#mTitle').textContent = g.name; $('#mScore').textContent = ''; setTimeBar(1);
   const best = (MINI_BEST[game] || {}).best;
   $('#mStage').innerHTML = `<div class="mintro"><div class="mbig">${g.art}</div><h3>${g.name}</h3><p>${g.desc}</p>
@@ -2753,7 +2779,7 @@ function stopMini() {
 function closeMini() {
   if (!MG) return;
   stopMini(); if (!MG.practice) S.busy = false;
-  $('#mini').style.display = 'none'; MG = null;
+  $('#mini').style.display = 'none'; MG = null; pauseMap(false);
 }
 function countdown(cb) {
   let n = 3;
@@ -2844,7 +2870,7 @@ function runRide() {
     <button type="button" class="rbtn l" id="rL">${ICON.arrow}</button><button type="button" class="rbtn r" id="rR">${ICON.arrow}</button></div>
     <div class="mhint">點左右按鈕（或畫面左右兩側）換車道</div>`;
   const wrap = $('#rideWrap'), cv = $('#rideCv'), g = cv.getContext('2d');
-  const dpr = Math.min(2, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
+  const dpr = Math.min(MG_DPR, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
   cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
   const k = clamp(H / 560, .7, 1.3), roadL = W * .17, roadW = W * .66, laneW = roadW / 3, laneX = i => roadL + laneW * (i + .5), carY = H - 84;
   const R = { lane: 1, cx: laneX(1), hearts: 3, smiles: 0, inv: 0, obs: [], scroll: 0, el: 0, next: .45, sayT: 0, sayI: 0 };
@@ -3230,7 +3256,7 @@ function runFish() {
   const st = $('#mStage'), T = MINI.fish.time;
   st.innerHTML = `<div class="rideWrap" id="fishWrap"><canvas id="fishCv"></canvas><div class="rideHud" id="fishHud"></div></div><div class="mhint">用漁網點「大魚」撈起來，小魚要放生，撈到會扣愛心！</div>`;
   const wrap = $('#fishWrap'), cv = $('#fishCv'), g = cv.getContext('2d');
-  const dpr = Math.min(2, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
+  const dpr = Math.min(MG_DPR, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
   cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
   const k = clamp(Math.min(W, H) / 380, .7, 1.4);
   const F = { fish: [], score: 0, hearts: 3, el: 0, next: .2, splash: [], net: { x: W * .5, y: H * .7, t: 1, fish: null, ok: true } };
@@ -3261,10 +3287,13 @@ function runFish() {
     g.beginPath(); g.moveTo(-s * .05, -s * .18); g.lineTo(s * .12, -s * .32); g.lineTo(s * .2, -s * .16); g.closePath(); g.fill();
     g.restore();
   };
+  const bg = bakeBg(W, H, dpr, b => {
+    const gr = b.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#BFD3D2'); gr.addColorStop(1, '#8FAFB3');
+    b.fillStyle = gr; b.fillRect(0, 0, W, H);
+    pebbles.forEach(([x, y, r]) => { b.fillStyle = 'rgba(110,100,90,.35)'; b.beginPath(); b.ellipse(x, y, r, r * .6, 0, 0, 7); b.fill(); });
+  });
   const draw = () => {
-    const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#BFD3D2'); gr.addColorStop(1, '#8FAFB3');
-    g.fillStyle = gr; g.fillRect(0, 0, W, H);
-    pebbles.forEach(([x, y, r]) => { g.fillStyle = 'rgba(110,100,90,.35)'; g.beginPath(); g.ellipse(x, y, r, r * .6, 0, 0, 7); g.fill(); });
+    g.drawImage(bg, 0, 0, W, H);
     for (let i = 0; i < 6; i++) { const x = (i * 97 + F.el * 20) % (W + 60) - 30; g.strokeStyle = 'rgba(125,140,105,.55)'; g.lineWidth = 3 * k; g.beginPath(); g.moveTo(x, H); g.quadraticCurveTo(x + Math.sin(F.el * 2 + i) * 10, H - 40 * k, x + 4, H - 70 * k); g.stroke(); }
     F.fish.forEach(fishPath);
     g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 2;
@@ -3318,8 +3347,8 @@ function runFish() {
 function runTrash() {
   const st = $('#mStage'), T = MINI.trash.time;
   st.innerHTML = `<div class="rideWrap" id="trashWrap"><canvas id="trashCv"></canvas><div class="rideHud" id="trashHud"></div></div><div class="mhint">垃圾冒出來就快點掉，別讓它留在山上！</div>`;
-  const wrap = $('#trashWrap'), cv = $('#trashCv'), g = cv.getContext('2d');
-  const dpr = Math.min(2, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
+  const wrap = $('#trashWrap'), cv = $('#trashCv'); let g = cv.getContext('2d');
+  const dpr = Math.min(MG_DPR, window.devicePixelRatio || 1), W = wrap.clientWidth, H = wrap.clientHeight;
   cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
   const k = clamp(Math.min(W, H) / 380, .7, 1.4);
   const R = { items: [], got: 0, missed: 0, el: 0, next: .3, pops: [] };
@@ -3345,10 +3374,15 @@ function runTrash() {
     if (it.age > it.life - .4) { g.strokeStyle = 'rgba(184,93,67,.8)'; g.beginPath(); g.arc(0, 0, s * 1.1, 0, 7); g.stroke(); }
     g.restore();
   };
-  const draw = () => {
+  const bg = bakeBg(W, H, dpr, b => {
+    const g0 = g; g = b;
     const sk = g.createLinearGradient(0, 0, 0, H * .6); sk.addColorStop(0, '#F3E8CF'); sk.addColorStop(1, '#F7F1E2'); g.fillStyle = sk; g.fillRect(0, 0, W, H);
     g.fillStyle = '#E5A952'; g.beginPath(); g.arc(W * .8, H * .14, 22 * k, 0, 7); g.fill();
     fillRidge(R1, '#A6B092'); fillRidge(R2, '#8E9B78'); fillRidge(R3, '#7D8C69');
+    g = g0;
+  });
+  const draw = () => {
+    g.drawImage(bg, 0, 0, W, H);
     R.items.forEach(drawItem);
     R.pops.forEach(p => { g.fillStyle = `rgba(229,169,82,${1 - p.t * 2})`; for (let i = 0; i < 6; i++) { const a = i / 6 * 6.28; g.beginPath(); g.arc(p.x + Math.cos(a) * p.t * 60, p.y + Math.sin(a) * p.t * 60, 3, 0, 7); g.fill(); } });
   };
@@ -3478,7 +3512,7 @@ addEventListener('resize', () => { sizeMap(); placeRing(); });
 try { new ResizeObserver(() => { sizeMap(); placeRing(); }).observe($('#mapArea')); } catch (e) {}
 
 /* ---------------- 啟動 ---------------- */
-$('#mapSvgHost').innerHTML = mapSVG();
+$('#mapSvgHost').innerHTML = mapSVG(); $('#mapSvgHost').dataset.ext = '0';
 fillIcons(); tryLogoPng(); setSndIcon();
 document.querySelectorAll('.verTag').forEach(e => e.textContent = `${APP_VERSION}｜${APP_DATE}`);
 try { console.info(`玉見好日子 ${APP_VERSION} (${APP_DATE})`); } catch (e) {}
